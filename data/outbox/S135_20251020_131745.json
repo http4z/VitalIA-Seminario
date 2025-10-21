@@ -1,0 +1,92 @@
+{
+  "schema": "v1",
+  "exported_at_utc": "2025-10-20T19:17:45",
+  "exported_at_local": "2025-10-20T13:17:45",
+  "actor": "ui-calc",
+  "session": {
+    "id": 135,
+    "ts": "2025-10-20T13:17:45",
+    "departamento": "Quiché",
+    "municipio": "San Pedro Jocopilas",
+    "sexo": "H",
+    "edad": 40,
+    "peso_kg": 81.6466266,
+    "estatura_m": 1.8,
+    "imc": 25.19957611111111,
+    "glucosa": 190.0,
+    "hba1c": 7.0,
+    "ayunas": null,
+    "act_fisica": null,
+    "frutas_diario": null,
+    "medic_hta": null,
+    "glucosa_alta_previa": null,
+    "fam_diabetes": null
+  },
+  "prediction": {
+    "id": 132,
+    "sesion_id": 135,
+    "riesgo_diabetes": 0.3844873060007699,
+    "clase_diabetes": "MEDIO",
+    "riesgo_obesidad": 0.30881809898590806,
+    "clase_obesidad": "BAJO",
+    "prev_soob": 0.0361,
+    "tasa_diabetes": 0.0036325348775993684,
+    "pob_total": 40200,
+    "modelo_usado": null,
+    "explicacion": null,
+    "created_at_local": "2025-10-20T13:17:45"
+  },
+  "feature_vector": {
+    "inputs": {
+      "sexo": "H",
+      "edad": 40.0,
+      "peso_kg": null,
+      "estatura_m": null,
+      "imc": 25.19957611111111,
+      "glucosa": 190.0,
+      "hba1c": 7.0,
+      "fasting": false
+    },
+    "life": {
+      "act_fisica": "Sí",
+      "frutas": "Todos los días",
+      "med_hta": "Sí",
+      "glu_previa": "Sí",
+      "fam_dm": "No"
+    },
+    "priors": {
+      "prev_soob": 0.0361,
+      "tasa_diabetes": 0.0036325348775993684,
+      "pob_total": 40200.0,
+      "pob_h": 19904.0,
+      "pob_m": 20296.0
+    },
+    "model_names": {
+      "diabetes": "XGBoost (Calibrated Isotonic)",
+      "obesidad": "XGBoost (Calibrated Isotonic)"
+    },
+    "p_crudo": {
+      "diabetes": 0.4649215238264747,
+      "obesidad": 0.3152580364039253,
+      "ob_blend": 0.3152580364039253
+    },
+    "p_ajustado": {
+      "diabetes": 0.3844873060007699,
+      "obesidad": 0.30881809898590806
+    },
+    "p_mostrado": {
+      "diabetes": 0.3844873060007699,
+      "obesidad": 0.30881809898590806
+    },
+    "bands_effective": {
+      "diabetes": [
+        0.33,
+        0.66
+      ],
+      "obesidad": [
+        0.33,
+        0.66
+      ]
+    }
+  }
+}

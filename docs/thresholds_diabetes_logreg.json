@@ -1,0 +1,16 @@
+{
+  "target": "diabetes",
+  "algo": "logreg",
+  "created_at": "2025-10-19T18:38:44",
+  "decision_thresholds": {
+    "binary_optimal": {
+      "youden": 0.4482222228632084,
+      "f1": 0.8614
+    },
+    "bands": {
+      "p33": 0.000484620572811432,
+      "p66": 0.012853849310483691
+    }
+  },
+  "notes": "Umbrales con OOF; 'bands' definen BAJO/MEDIO/ALTO."
+}

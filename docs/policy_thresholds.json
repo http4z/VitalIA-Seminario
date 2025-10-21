@@ -1,0 +1,24 @@
+{
+  "bands_abs": {
+    "diabetes": {
+      "p33": 0.33,
+      "p66": 0.66
+    },
+    "obesidad": {
+      "p33": 0.33,
+      "p66": 0.66
+    }
+  },
+  "floors": {
+    "prediabetes": 0.08,
+    "diabetes": 0.25
+  },
+  "diabetes": {
+    "p33": 0.0,
+    "p66": 0.0
+  },
+  "obesidad": {
+    "p33": 0.0,
+    "p66": 0.0
+  }
+}

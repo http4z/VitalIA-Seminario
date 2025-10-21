@@ -1,0 +1,92 @@
+{
+  "schema": "v1",
+  "exported_at_utc": "2025-10-20T05:16:41",
+  "exported_at_local": "2025-10-19T23:16:41",
+  "actor": "ui-calc",
+  "session": {
+    "id": 90,
+    "ts": "2025-10-19T23:16:41",
+    "departamento": "Sololá",
+    "municipio": "Santa Catarina Ixtahuacán",
+    "sexo": "H",
+    "edad": 40,
+    "peso_kg": 113.3980925,
+    "estatura_m": 1.9,
+    "imc": 31.41221398891967,
+    "glucosa": 190.0,
+    "hba1c": 7.0,
+    "ayunas": null,
+    "act_fisica": null,
+    "frutas_diario": null,
+    "medic_hta": null,
+    "glucosa_alta_previa": null,
+    "fam_diabetes": null
+  },
+  "prediction": {
+    "id": 90,
+    "sesion_id": 90,
+    "riesgo_diabetes": 0.6525470964328111,
+    "clase_diabetes": "ALTO",
+    "riesgo_obesidad": 0.5587332748601089,
+    "clase_obesidad": "MEDIO",
+    "prev_soob": 0.046900000000000004,
+    "tasa_diabetes": 0.014430935364618296,
+    "pob_total": 65488,
+    "modelo_usado": null,
+    "explicacion": null,
+    "created_at_local": "2025-10-19T23:16:41"
+  },
+  "feature_vector": {
+    "inputs": {
+      "sexo": "H",
+      "edad": 40.0,
+      "peso_kg": null,
+      "estatura_m": null,
+      "imc": 31.41221398891967,
+      "glucosa": 190.0,
+      "hba1c": 7.0,
+      "fasting": true
+    },
+    "life": {
+      "act_fisica": "No",
+      "frutas": "No todos los días",
+      "med_hta": "Sí",
+      "glu_previa": "Sí",
+      "fam_dm": "Padres/hermanos/hijos"
+    },
+    "priors": {
+      "prev_soob": 0.046900000000000004,
+      "tasa_diabetes": 0.014430935364618296,
+      "pob_total": 65488.0,
+      "pob_h": 31403.0,
+      "pob_m": 34085.0
+    },
+    "model_names": {
+      "diabetes": "XGBoost (Calibrated Isotonic)",
+      "obesidad": "XGBoost (Calibrated Isotonic)"
+    },
+    "p_crudo": {
+      "diabetes": 0.5125609037107955,
+      "obesidad": 0.40999711607516326,
+      "ob_blend": 0.40999711607516326
+    },
+    "p_ajustado": {
+      "diabetes": 0.6525470964328111,
+      "obesidad": 0.5587332748601089
+    },
+    "p_mostrado": {
+      "diabetes": 0.6525470964328111,
+      "obesidad": 0.5587332748601089
+    },
+    "bands_effective": {
+      "diabetes": [
+        0.33,
+        0.66
+      ],
+      "obesidad": [
+        0.33,
+        0.66
+      ]
+    }
+  }
+}

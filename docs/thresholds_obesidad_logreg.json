@@ -1,0 +1,16 @@
+{
+  "target": "obesidad",
+  "algo": "logreg",
+  "created_at": "2025-10-19T18:38:59",
+  "decision_thresholds": {
+    "binary_optimal": {
+      "youden": 0.6502194878502503,
+      "f1": 0.7894
+    },
+    "bands": {
+      "p33": 1.03336726082507e-06,
+      "p66": 0.001306060201538313
+    }
+  },
+  "notes": "Umbrales con OOF; 'bands' definen BAJO/MEDIO/ALTO."
+}

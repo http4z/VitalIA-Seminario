@@ -1,0 +1,25 @@
+{
+  "target": "obesidad",
+  "algo": "logreg",
+  "created_at": "2025-10-19T18:38:59",
+  "num_cols": [
+    "edad",
+    "imc",
+    "glucosa",
+    "hba1c",
+    "prev_soob",
+    "tasa_diabetes",
+    "pob_total",
+    "pob_h",
+    "pob_m",
+    "ayunas",
+    "act_fisica",
+    "frutas_diario",
+    "medic_hta",
+    "glucosa_alta_previa"
+  ],
+  "cat_cols": [
+    "sexo",
+    "fam_diabetes"
+  ]
+}

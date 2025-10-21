@@ -1,0 +1,16 @@
+{
+  "target": "obesidad",
+  "algo": "xgb_cal_sigmoid",
+  "created_at": "2025-10-21T10:46:46",
+  "decision_thresholds": {
+    "binary_optimal": {
+      "youden": 0.20105764831090972,
+      "f1": 0.562
+    },
+    "bands": {
+      "p33": 0.0041172717579918685,
+      "p66": 0.004397813877222031
+    }
+  },
+  "notes": "Umbrales en OOF calibrado; 'bands' definen BAJO/MEDIO/ALTO."
+}

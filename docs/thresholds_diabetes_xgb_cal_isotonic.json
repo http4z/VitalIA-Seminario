@@ -1,0 +1,16 @@
+{
+  "target": "diabetes",
+  "algo": "xgb_cal_isotonic",
+  "created_at": "2025-10-21T10:46:37",
+  "decision_thresholds": {
+    "binary_optimal": {
+      "youden": 0.1872030776925385,
+      "f1": 0.301
+    },
+    "bands": {
+      "p33": 0.0,
+      "p66": 0.001
+    }
+  },
+  "notes": "Umbrales en OOF calibrado; 'bands' definen BAJO/MEDIO/ALTO."
+}

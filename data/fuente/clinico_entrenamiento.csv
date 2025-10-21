@@ -1,0 +1,2001 @@
+﻿departamento,municipio,sexo,edad,imc,glucosa,hba1c,ayunas,act_fisica,frutas_diario,medic_hta,glucosa_alta_previa,fam_diabetes,y_diabetes,y_obesidad,es_prediabetes
+Retalhuleu,Santa Cruz Muluá,M,50,23.8,96.2,5.27,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Chiantla,H,67,26.6,101.4,5.39,0,1,1,0,0,ninguno,0,0,0
+San Marcos,Tacaná,M,48,24.8,84.8,4.5,1,0,1,0,0,ninguno,0,0,0
+Quiché,Chinique,M,32,26.7,114.5,5.07,1,1,1,1,1,primer_grado,0,0,1
+Baja Verapaz,Salamá,H,51,23.2,113.5,5.45,1,0,1,0,0,ninguno,0,0,1
+Totonicapán,Santa María Chiquimula,M,34,26.6,179.9,6.48,0,1,1,0,0,ninguno,0,0,0
+Retalhuleu,Retalhuleu,H,63,25.7,132.4,5.84,0,1,0,0,0,ninguno,0,0,1
+Sacatepéquez,San Juan Alotenango,H,35,20.2,118.0,6.16,0,1,0,0,0,primer_grado,0,0,1
+Chimaltenango,San Martín Jilotepeque,H,33,24.4,86.8,5.08,0,1,0,0,0,parientes_segundo,0,0,0
+Huehuetenango,Huehuetenango,M,34,19.5,74.3,4.5,1,0,0,0,0,ninguno,0,0,0
+Guatemala,San Juan Sacatepéquez,H,28,24.4,108.1,5.21,0,1,0,0,0,primer_grado,0,0,0
+Suchitepéquez,Cuyotenango,H,30,22.5,96.8,5.88,1,1,0,0,0,ninguno,0,0,1
+Quetzaltenango,Coatepeque,H,18,26.7,106.9,6.0,0,0,1,0,0,primer_grado,0,0,1
+San Marcos,Malacatán,H,18,20.8,106.1,5.66,0,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Colotenango,H,52,26.2,119.2,5.14,0,0,1,1,0,ninguno,0,0,0
+Escuintla,Tiquisate,M,18,21.6,102.1,5.48,1,1,1,0,0,ninguno,0,0,1
+Jalapa,Mataquescuintla,H,51,23.6,99.4,5.46,1,1,1,0,0,primer_grado,0,0,0
+Alta Verapaz,Santa Catalina La Tinta,H,21,22.6,110.2,5.53,1,1,0,0,0,primer_grado,0,0,1
+San Marcos,Malacatán,H,41,25.7,108.1,5.29,1,1,0,0,0,parientes_segundo,0,0,1
+Petén,Sayaxché,H,37,23.0,249.6,7.91,0,0,0,0,0,ninguno,1,0,0
+Retalhuleu,Nuevo San Carlos,M,28,21.5,121.4,5.5,0,1,0,0,0,ninguno,0,0,0
+Guatemala,San José Pinula,H,36,25.0,97.7,4.9,1,1,0,0,0,ninguno,0,0,0
+Totonicapán,San Francisco El Alto,H,45,24.6,101.4,5.84,0,1,1,0,0,ninguno,0,0,1
+Santa Rosa,Taxisco,H,45,28.5,117.8,5.97,1,0,0,0,0,ninguno,0,0,1
+Sacatepéquez,Ciudad Vieja,H,36,23.7,196.6,6.98,1,0,0,0,0,parientes_segundo,1,0,0
+Escuintla,Iztapa,H,38,27.2,136.2,6.11,1,0,0,0,1,parientes_segundo,1,0,1
+Huehuetenango,La Libertad,M,44,24.9,101.2,5.5,1,0,1,0,0,primer_grado,0,0,1
+Alta Verapaz,San Juan Chamelco,H,50,24.9,241.1,8.7,0,0,1,0,0,ninguno,1,0,0
+Chiquimula,Chiquimula,M,18,31.8,119.3,5.99,0,1,0,0,0,ninguno,0,1,1
+Quetzaltenango,San Juan Ostuncalco,M,57,34.9,116.1,5.92,0,0,1,0,0,ninguno,0,1,1
+Quiché,Santo Tomás Chichicastenango,H,37,23.3,103.4,5.42,1,0,1,0,0,ninguno,0,0,1
+Totonicapán,San Cristóbal Totonicapán,M,18,24.2,104.4,5.27,1,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,Mixco,H,18,26.0,91.5,5.67,1,0,1,0,0,parientes_segundo,0,0,0
+Guatemala,San Juan Sacatepéquez,H,38,25.5,89.5,5.38,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Nentón,H,34,18.0,107.4,5.18,1,1,0,1,0,ninguno,0,0,1
+Escuintla,Escuintla,M,39,23.0,106.4,5.61,1,1,0,0,0,parientes_segundo,0,0,1
+Chimaltenango,San Martín Jilotepeque,M,40,22.4,111.5,5.84,0,1,0,0,0,ninguno,0,0,1
+Huehuetenango,San Ildefonso Ixtahuacán,H,20,21.7,87.1,4.5,1,0,1,0,0,ninguno,0,0,0
+Escuintla,Tiquisate,M,58,21.9,71.3,4.5,0,1,1,1,0,parientes_segundo,0,0,0
+Quetzaltenango,Quetzaltenango,M,28,30.6,90.9,5.3,1,0,1,0,0,ninguno,0,1,0
+Huehuetenango,Chiantla,H,49,25.2,201.5,6.49,1,1,1,0,1,ninguno,1,0,0
+San Marcos,Pajapita,M,40,18.0,124.0,5.15,0,0,1,0,0,parientes_segundo,0,0,0
+Quiché,Joyabaj,M,23,26.9,118.8,5.58,0,1,0,0,0,primer_grado,0,0,0
+Guatemala,Guatemala,M,56,23.9,92.3,5.37,0,0,0,0,0,ninguno,0,0,0
+San Marcos,Pajapita,M,41,28.6,115.1,5.8,0,1,1,0,0,ninguno,0,0,1
+San Marcos,Comitancillo,H,44,25.0,92.6,5.76,1,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,San Pedro Sacatepéquez,H,21,18.0,121.7,5.76,0,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,49,18.2,131.1,5.77,0,1,1,0,0,ninguno,0,0,1
+Quetzaltenango,San Juan Ostuncalco,H,78,19.9,103.4,4.94,1,1,1,0,0,ninguno,0,0,1
+Chimaltenango,Tecpán Guatemala,H,30,21.1,98.6,5.18,1,0,1,0,0,parientes_segundo,0,0,0
+Escuintla,Masagua,M,47,21.0,93.1,5.46,1,0,1,0,1,ninguno,0,0,0
+Alta Verapaz,Chisec,H,61,23.1,119.2,5.95,0,0,1,0,1,ninguno,0,0,1
+Sacatepéquez,San Lucas Sacatepéquez,H,53,28.1,239.6,7.94,0,0,0,0,0,ninguno,1,0,0
+Quetzaltenango,Quetzaltenango,M,18,19.6,115.8,5.82,0,1,1,0,0,ninguno,0,0,1
+Quiché,Joyabaj,H,24,29.7,81.8,5.46,1,0,1,0,0,primer_grado,0,0,0
+Sacatepéquez,Ciudad Vieja,H,42,20.5,160.0,6.45,1,0,1,0,0,ninguno,1,0,0
+Huehuetenango,Jacaltenango,M,19,30.3,101.8,5.85,1,1,1,0,1,ninguno,0,1,1
+Jutiapa,Asunción Mita,H,39,34.6,98.4,5.06,1,0,0,0,0,primer_grado,0,1,0
+Chimaltenango,Tecpán Guatemala,H,53,18.0,106.6,5.43,1,1,0,0,0,ninguno,0,0,1
+Chimaltenango,Patzicía,H,44,26.3,91.0,5.01,1,0,0,0,0,ninguno,0,0,0
+Quetzaltenango,Quetzaltenango,M,35,23.3,115.2,5.89,1,0,1,0,0,ninguno,0,0,1
+Huehuetenango,Nentón,H,66,22.1,98.0,4.95,1,0,1,0,0,parientes_segundo,0,0,0
+Jalapa,San Pedro Pinula,M,23,18.0,127.0,5.71,0,1,1,0,0,parientes_segundo,0,0,1
+Retalhuleu,Retalhuleu,H,21,24.2,107.7,4.83,1,0,1,0,0,parientes_segundo,0,0,1
+Petén,Sayaxché,H,22,26.3,101.3,5.57,1,1,1,0,0,ninguno,0,0,1
+Jalapa,Jalapa,M,32,23.7,153.6,6.74,1,0,0,0,0,ninguno,1,0,0
+Jalapa,Monjas,M,36,28.3,104.5,5.74,0,1,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,18,21.6,151.6,6.55,0,0,1,0,0,primer_grado,1,0,0
+Alta Verapaz,Panzós,H,21,22.8,108.2,5.78,1,0,1,0,0,ninguno,0,0,1
+Huehuetenango,Chiantla,M,48,23.2,117.4,5.9,0,1,1,0,0,parientes_segundo,0,0,1
+Escuintla,San José,M,39,18.0,98.8,5.53,0,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Villa Nueva,H,66,21.6,100.7,5.59,1,0,1,0,0,ninguno,0,0,1
+San Marcos,San Rafael Pie de la Cuesta,H,51,22.2,97.4,5.06,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Amatitlán,M,46,26.5,105.9,5.38,1,1,1,0,0,ninguno,0,0,1
+Alta Verapaz,San Pedro Carchá,H,36,22.3,119.9,5.72,1,1,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,37,22.1,92.3,5.08,1,1,1,0,0,primer_grado,0,0,0
+Guatemala,Guatemala,M,41,26.9,102.9,4.84,1,0,1,1,0,ninguno,0,0,1
+Quetzaltenango,Palestina de Los Altos,H,46,27.4,94.9,4.82,1,0,1,0,0,primer_grado,0,0,0
+Jalapa,Mataquescuintla,H,47,27.5,100.1,5.42,1,1,1,0,0,ninguno,0,0,1
+Sacatepéquez,Pastores,H,39,22.3,95.4,5.57,1,1,0,0,0,ninguno,0,0,0
+Quetzaltenango,Quetzaltenango,M,62,21.4,73.4,4.86,1,1,1,0,0,primer_grado,0,0,0
+Guatemala,Villa Nueva,H,18,24.9,93.0,6.18,1,1,1,0,0,primer_grado,0,0,1
+San Marcos,El Tumbador,M,38,25.4,105.0,5.11,1,0,1,0,0,ninguno,0,0,1
+Chiquimula,Olopa,H,61,20.8,118.2,5.82,1,1,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,Fray Bartolomé de Las Casas,M,44,19.6,130.0,6.33,0,1,1,0,0,primer_grado,0,0,1
+Baja Verapaz,Purulhá,H,54,31.8,87.3,5.49,1,0,0,0,0,parientes_segundo,0,1,0
+Quiché,San Bartolomé Jocotenango,H,28,20.5,104.2,5.65,1,0,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,La Democracia,H,57,27.2,96.8,5.66,1,0,1,1,0,ninguno,0,0,0
+Chiquimula,Ipala,M,18,25.7,93.1,5.23,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Santa Bárbara,H,32,22.6,104.1,6.0,1,1,0,0,0,parientes_segundo,0,0,1
+Chiquimula,Chiquimula,H,53,19.9,101.8,5.82,1,1,1,0,0,ninguno,0,0,1
+Quiché,Chiché,M,47,23.7,154.2,6.02,1,0,1,1,0,ninguno,1,0,1
+Huehuetenango,Cuilco,H,18,18.0,81.0,5.11,0,0,0,0,0,ninguno,0,0,0
+Guatemala,San Pedro Ayampuc,H,24,19.3,99.2,4.78,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,41,26.4,205.4,7.77,1,1,0,1,0,ninguno,1,0,0
+Petén,Sayaxché,H,59,32.7,105.2,5.51,1,1,1,0,0,ninguno,0,1,1
+Guatemala,San Juan Sacatepéquez,H,32,28.7,124.7,6.26,0,0,1,1,1,ninguno,0,0,1
+Baja Verapaz,Purulhá,H,55,22.7,97.0,5.25,1,0,1,0,0,ninguno,0,0,0
+Chimaltenango,Patzún,H,58,20.7,110.3,4.88,0,0,0,0,0,parientes_segundo,0,0,0
+Totonicapán,Momostenango,H,51,26.8,95.2,6.18,1,0,1,0,0,parientes_segundo,0,0,1
+Sololá,Santa Catarina Ixtahuacán,M,68,18.8,78.6,5.0,1,1,1,0,0,ninguno,0,0,0
+Quiché,Cunén,H,53,26.7,91.2,4.83,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,33,20.2,127.4,6.23,0,1,0,0,0,ninguno,0,0,1
+Totonicapán,San Cristóbal Totonicapán,M,33,27.4,96.0,5.98,0,1,0,0,0,parientes_segundo,0,0,1
+Sacatepéquez,Ciudad Vieja,M,55,30.8,111.6,5.48,0,0,1,0,0,parientes_segundo,0,1,0
+Quiché,Sacapulas,M,54,26.5,77.0,4.89,1,1,0,1,0,parientes_segundo,0,0,0
+Huehuetenango,Huehuetenango,M,31,31.6,111.1,5.62,0,0,0,0,0,parientes_segundo,0,1,0
+Guatemala,Guatemala,M,32,23.7,101.6,4.98,1,0,1,0,0,ninguno,0,0,1
+Baja Verapaz,Salamá,H,34,20.5,122.0,5.49,1,0,1,0,0,ninguno,0,0,1
+Sololá,San Juan La Laguna,H,50,27.5,107.5,6.1,1,0,0,0,0,ninguno,0,0,1
+Huehuetenango,Huehuetenango,M,58,21.6,117.8,5.61,0,1,1,0,0,ninguno,0,0,0
+Escuintla,Nueva Concepción,M,60,23.5,104.0,5.12,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,32,25.1,104.4,5.26,1,0,1,0,0,parientes_segundo,0,0,1
+Jutiapa,Jalpatagua,M,38,26.9,109.8,5.89,1,1,0,0,0,ninguno,0,0,1
+El Progreso,San Agustín Acasaguastlán,H,42,24.5,99.9,4.65,1,0,1,0,1,parientes_segundo,0,0,0
+San Marcos,Tacaná,M,30,25.4,104.7,5.51,1,1,0,0,0,ninguno,0,0,1
+Retalhuleu,Nuevo San Carlos,H,47,23.0,91.1,6.04,0,0,1,0,0,ninguno,0,0,1
+Quiché,San Andrés Sajcabajá,H,45,22.8,155.4,7.05,1,0,1,0,0,parientes_segundo,1,0,0
+Guatemala,Villa Nueva,H,39,18.0,98.7,5.52,1,1,0,0,0,ninguno,0,0,0
+Petén,San Luis,H,18,20.6,79.2,5.43,1,1,1,0,0,ninguno,0,0,0
+Jutiapa,Jutiapa,H,18,22.0,93.9,5.69,1,0,1,0,0,ninguno,0,0,0
+Quetzaltenango,Colomba Costa Cuca,H,27,18.0,143.4,6.08,1,0,1,0,0,parientes_segundo,1,0,1
+Baja Verapaz,Cubulco,H,44,20.6,80.9,5.32,1,0,0,0,0,ninguno,0,0,0
+Guatemala,Villa Nueva,H,28,21.9,91.4,5.81,1,1,1,0,0,primer_grado,0,0,1
+Alta Verapaz,San Juan Chamelco,H,40,25.1,111.2,5.1,1,0,1,0,0,primer_grado,0,0,1
+Huehuetenango,San Rafael Petzal,H,40,23.9,121.5,5.93,0,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,Mixco,H,55,24.5,110.7,5.66,1,0,1,0,1,ninguno,0,0,1
+Chimaltenango,Tecpán Guatemala,H,24,26.5,105.9,5.48,1,1,1,0,0,parientes_segundo,0,0,1
+Chimaltenango,Acatenango,H,48,31.4,76.8,4.93,0,0,1,0,1,ninguno,0,1,0
+Jutiapa,Jutiapa,H,31,24.7,101.6,5.45,1,0,1,0,0,primer_grado,0,0,1
+Chiquimula,San Jacinto,H,26,22.8,98.0,5.41,0,0,1,0,0,parientes_segundo,0,0,0
+Suchitepéquez,Cuyotenango,M,54,31.5,147.3,6.58,0,0,1,0,1,ninguno,1,1,0
+Jutiapa,Jutiapa,M,22,24.5,81.9,5.18,0,1,0,0,0,ninguno,0,0,0
+Guatemala,Palencia,M,62,23.5,93.2,5.16,1,1,1,0,0,parientes_segundo,0,0,0
+Jutiapa,Moyuta,M,39,22.9,124.9,5.49,0,1,1,0,0,primer_grado,0,0,0
+Alta Verapaz,Fray Bartolomé de Las Casas,M,30,26.5,85.1,4.91,1,1,1,0,0,ninguno,0,0,0
+Totonicapán,Momostenango,H,46,18.2,112.3,5.65,1,0,0,0,0,ninguno,0,0,1
+Huehuetenango,San Mateo Ixtatán,M,18,22.4,117.2,5.4,0,0,1,1,0,parientes_segundo,0,0,0
+Sacatepéquez,Magdalena Milpas Altas,M,34,18.0,96.9,5.61,1,0,1,0,0,parientes_segundo,0,0,0
+Baja Verapaz,Cubulco,M,50,23.1,192.3,7.15,0,0,1,0,0,parientes_segundo,1,0,0
+Huehuetenango,San Pedro Necta,M,37,24.1,106.1,5.85,1,1,1,0,1,ninguno,0,0,1
+Huehuetenango,San Pedro Soloma,M,21,28.0,99.1,5.1,1,1,1,0,0,parientes_segundo,0,0,0
+Suchitepéquez,San Antonio Suchitepéquez,M,63,19.1,79.1,4.67,1,1,1,0,0,parientes_segundo,0,0,0
+Jutiapa,Atescatempa,M,38,24.4,243.6,8.32,0,1,1,0,0,ninguno,1,0,0
+Huehuetenango,San Gaspar Ixchil,H,56,28.1,96.0,5.31,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,22,25.6,118.2,5.6,0,1,0,0,0,ninguno,0,0,0
+Guatemala,Mixco,H,25,23.8,75.9,5.15,1,1,0,0,1,ninguno,0,0,0
+Izabal,El Estor,M,41,25.2,136.5,6.23,0,0,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,Chiantla,M,61,25.8,103.0,4.96,1,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,Cobán,H,60,28.0,104.3,5.9,0,1,0,1,0,ninguno,0,0,1
+San Marcos,Malacatán,M,68,24.8,88.1,4.98,1,1,0,0,0,ninguno,0,0,0
+Sololá,Nahualá,H,51,20.0,82.8,5.62,1,0,0,0,0,primer_grado,0,0,0
+Chimaltenango,Tecpán Guatemala,M,49,28.4,121.0,5.25,0,1,1,0,1,parientes_segundo,0,0,0
+Jalapa,Jalapa,M,65,20.8,103.2,5.51,1,1,1,0,0,ninguno,0,0,1
+Chimaltenango,Chimaltenango,M,59,29.9,100.6,5.29,1,1,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,Quetzaltenango,M,18,29.5,111.2,4.85,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,23,23.0,108.4,5.72,0,0,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,Huitán,H,22,24.7,152.9,5.62,0,1,1,0,0,parientes_segundo,0,0,0
+Quiché,San Miguel Uspantán,H,58,18.0,125.8,5.7,0,1,1,0,0,ninguno,0,0,1
+Retalhuleu,San Andrés Villa Seca,H,19,22.9,249.3,8.41,0,1,0,0,0,primer_grado,1,0,0
+Chimaltenango,Chimaltenango,H,58,25.2,97.3,5.11,1,0,0,0,0,ninguno,0,0,0
+Sololá,Sololá,H,60,30.5,116.9,5.33,1,1,0,0,0,parientes_segundo,0,1,1
+Guatemala,Amatitlán,H,33,18.0,133.5,6.22,0,0,1,0,0,ninguno,0,0,1
+Alta Verapaz,San Cristóbal Verapaz,H,18,20.3,147.5,6.11,0,1,0,0,0,parientes_segundo,0,0,1
+Jalapa,Mataquescuintla,M,31,22.7,101.3,5.22,1,0,0,0,0,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,H,54,20.5,88.6,5.58,1,1,0,0,0,ninguno,0,0,0
+San Marcos,Nuevo Progreso,M,50,23.9,100.2,4.93,1,1,1,0,0,ninguno,0,0,1
+San Marcos,Concepción Tutuapa,H,50,27.3,163.4,6.32,0,1,1,0,0,primer_grado,0,0,1
+Guatemala,Mixco,H,56,26.5,92.1,5.5,1,0,1,0,0,ninguno,0,0,0
+Suchitepéquez,Santo Domingo Suchitepéquez,M,59,28.9,254.1,7.68,0,1,0,0,1,parientes_segundo,1,0,0
+Guatemala,Guatemala,H,48,26.6,102.2,6.0,0,0,0,0,0,ninguno,0,0,1
+Huehuetenango,Todos Santos Cuchumatán,H,33,21.2,107.7,5.4,1,0,1,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,27,24.4,97.8,5.61,1,0,1,0,0,ninguno,0,0,0
+Suchitepéquez,Río Bravo,H,62,33.0,98.8,5.62,1,1,1,0,1,ninguno,0,1,0
+Chiquimula,Jocotán,H,43,18.4,144.7,6.09,1,0,1,0,0,primer_grado,1,0,1
+Alta Verapaz,San Miguel Tucurú,M,51,23.7,80.6,4.82,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Aguacatán,H,47,21.9,95.6,5.25,1,0,0,0,0,ninguno,0,0,0
+Zacapa,Río Hondo,M,41,24.1,125.0,6.04,0,0,1,0,0,primer_grado,0,0,1
+Santa Rosa,Taxisco,H,67,30.1,94.4,4.89,1,0,1,0,1,ninguno,0,1,0
+Quiché,Santo Tomás Chichicastenango,M,24,29.5,107.8,5.06,1,0,1,0,0,ninguno,0,0,1
+Santa Rosa,Santa Rosa de Lima,M,38,33.9,153.7,6.83,1,0,1,0,0,ninguno,1,1,0
+Sololá,Concepción,M,18,21.7,115.7,5.37,0,1,1,0,0,parientes_segundo,0,0,0
+Izabal,El Estor,M,25,24.4,84.8,5.19,1,0,0,0,0,primer_grado,0,0,0
+Guatemala,Mixco,H,39,21.4,92.8,5.14,1,1,0,1,0,parientes_segundo,0,0,0
+Retalhuleu,San Martín Zapotitlán,M,25,26.7,116.0,5.57,0,0,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Palestina de Los Altos,H,36,20.2,99.4,5.83,1,0,0,0,0,ninguno,0,0,1
+Guatemala,San Miguel Petapa,M,33,23.7,95.0,5.22,1,1,0,0,0,ninguno,0,0,0
+Baja Verapaz,Salamá,M,43,24.6,80.9,4.87,1,1,1,0,0,ninguno,0,0,0
+Quiché,Santo Tomás Chichicastenango,H,52,25.3,137.8,5.93,0,1,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,23,22.7,114.4,5.42,0,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,Samayac,H,53,23.8,92.3,4.97,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Chinautla,M,43,24.1,104.0,5.24,0,0,1,0,0,ninguno,0,0,0
+Chimaltenango,San José Poaquil,M,52,18.0,204.8,7.81,0,1,1,0,0,ninguno,1,0,0
+San Marcos,Ocós,H,48,26.0,60.0,4.87,0,0,1,0,0,ninguno,0,0,0
+Chiquimula,Chiquimula,M,40,32.6,137.6,5.9,0,1,1,0,1,ninguno,0,1,1
+El Progreso,San Antonio La Paz,M,38,30.4,97.5,5.64,0,1,1,0,0,ninguno,0,1,0
+Petén,Dolores,H,43,18.0,90.3,4.61,1,1,0,0,0,ninguno,0,0,0
+Santa Rosa,Chiquimulilla,M,18,26.4,96.9,5.77,1,0,1,0,0,ninguno,0,0,1
+Escuintla,La Gomera,H,46,21.5,105.7,5.9,0,1,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,18,33.5,95.9,6.05,1,1,0,0,0,parientes_segundo,0,1,1
+Sacatepéquez,Antigua Guatemala,H,58,27.1,90.9,5.53,1,1,1,1,0,parientes_segundo,0,0,0
+Totonicapán,San Francisco El Alto,M,18,26.5,106.0,5.6,0,0,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,Santa Bárbara,M,50,22.1,95.9,5.72,0,1,1,0,0,parientes_segundo,0,0,1
+Chimaltenango,Tecpán Guatemala,H,44,26.1,114.3,5.38,0,0,1,0,0,primer_grado,0,0,0
+Alta Verapaz,Cobán,H,50,23.6,109.2,5.37,0,0,1,0,0,ninguno,0,0,0
+Guatemala,Amatitlán,M,40,25.8,90.5,5.15,1,0,0,0,0,parientes_segundo,0,0,0
+Chimaltenango,San Martín Jilotepeque,M,27,25.7,116.3,6.11,0,1,1,0,0,ninguno,0,0,1
+Quetzaltenango,San Francisco La Unión,H,41,22.4,97.1,4.99,0,1,1,0,0,ninguno,0,0,0
+Chimaltenango,San José Poaquil,H,32,20.9,95.7,4.93,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Santa Cruz Barillas,H,45,24.0,104.6,5.51,1,1,0,0,0,ninguno,0,0,1
+Quiché,Chicamán,M,46,18.0,118.1,5.92,0,0,1,0,1,parientes_segundo,0,0,1
+Jutiapa,Jutiapa,H,49,30.1,97.8,5.05,1,1,0,0,0,ninguno,0,1,0
+Escuintla,Masagua,M,52,25.4,109.2,5.74,1,1,1,0,1,parientes_segundo,0,0,1
+San Marcos,Comitancillo,H,39,18.7,106.3,5.93,1,1,0,0,0,parientes_segundo,0,0,1
+Quiché,Sacapulas,M,31,24.5,110.0,5.94,1,1,1,0,0,ninguno,0,0,1
+Quiché,Santa María Nebaj,H,29,19.1,108.7,5.62,1,1,1,0,0,ninguno,0,0,1
+Chimaltenango,San Martín Jilotepeque,H,52,19.6,112.7,5.54,0,0,1,0,0,ninguno,0,0,0
+Chimaltenango,San Juan Comalapa,M,76,25.9,110.6,6.14,1,1,0,0,1,ninguno,0,0,1
+Suchitepéquez,Mazatenango,M,69,23.0,109.4,5.51,0,0,1,0,1,primer_grado,0,0,0
+Guatemala,Villa Canales,H,49,20.0,83.5,5.37,1,0,1,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,H,55,22.8,101.5,6.05,1,1,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,San Pedro Soloma,M,54,23.8,107.2,5.76,1,1,1,0,0,ninguno,0,0,1
+Quetzaltenango,Quetzaltenango,M,34,22.7,126.7,5.47,0,1,1,0,0,parientes_segundo,0,0,0
+Suchitepéquez,Zunilito,H,35,21.2,142.5,5.67,0,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,M,58,20.9,109.0,5.4,1,1,1,0,0,ninguno,0,0,1
+Suchitepéquez,Cuyotenango,H,33,26.5,85.9,5.33,0,0,1,0,0,ninguno,0,0,0
+Alta Verapaz,Fray Bartolomé de Las Casas,M,27,22.6,143.3,6.28,1,0,1,0,0,ninguno,1,0,1
+Jalapa,Mataquescuintla,H,58,18.0,114.0,6.36,1,1,1,0,0,ninguno,0,0,1
+Petén,Sayaxché,H,46,21.2,95.5,5.41,0,0,1,0,0,primer_grado,0,0,0
+Chimaltenango,Chimaltenango,M,26,30.6,113.1,5.46,1,1,1,0,0,parientes_segundo,0,1,1
+Chimaltenango,Tecpán Guatemala,H,24,31.0,123.1,5.36,0,0,0,0,0,ninguno,0,1,0
+Guatemala,Villa Nueva,M,26,23.3,99.5,5.74,1,1,1,0,0,primer_grado,0,0,1
+Totonicapán,San Bartolo Aguas Calientes,H,43,26.9,98.5,5.31,0,0,0,0,0,ninguno,0,0,0
+Jutiapa,Santa Catarina Mita,M,44,22.5,87.3,4.58,1,0,1,0,0,ninguno,0,0,0
+Suchitepéquez,Patulul,M,47,23.6,154.7,6.33,1,1,1,0,0,primer_grado,1,0,1
+San Marcos,Comitancillo,M,40,21.0,101.6,5.02,1,1,1,0,0,primer_grado,0,0,1
+Huehuetenango,Malacatancito,H,31,22.0,108.1,5.34,0,1,1,0,0,parientes_segundo,0,0,0
+Sacatepéquez,San Bartolomé Milpas Altas,H,37,25.7,95.8,5.27,1,0,0,0,0,ninguno,0,0,0
+Alta Verapaz,Cobán,H,44,23.6,113.5,5.27,1,0,0,0,0,primer_grado,0,0,1
+Chimaltenango,Chimaltenango,M,21,18.0,149.4,6.06,1,0,1,0,0,parientes_segundo,1,0,1
+San Marcos,Nuevo Progreso,H,32,28.6,81.1,4.74,1,0,0,1,0,parientes_segundo,0,0,0
+Sacatepéquez,Sumpango,H,24,25.4,121.9,5.48,1,0,1,0,1,ninguno,0,0,1
+Guatemala,Amatitlán,H,27,25.3,93.7,4.87,0,1,1,0,0,ninguno,0,0,0
+Izabal,Los Amates,H,39,30.7,87.3,4.94,1,0,0,0,0,parientes_segundo,0,1,0
+Petén,La Libertad,H,18,25.8,76.9,4.61,1,0,1,0,0,parientes_segundo,0,0,0
+Santa Rosa,Barberena,H,50,23.8,96.4,5.48,1,1,1,0,0,ninguno,0,0,0
+Petén,Flores,H,40,25.7,117.6,5.73,1,0,0,0,1,ninguno,0,0,1
+Guatemala,Villa Nueva,M,48,27.8,94.6,5.66,1,1,0,1,0,parientes_segundo,0,0,0
+Guatemala,San Miguel Petapa,H,82,26.3,96.0,5.93,1,1,0,0,1,ninguno,0,0,1
+Guatemala,Villa Nueva,H,29,18.0,100.5,5.59,1,0,1,0,0,ninguno,0,0,1
+Quetzaltenango,Concepción Chiquirichapa,H,35,18.0,99.4,5.49,0,1,0,0,0,ninguno,0,0,0
+San Marcos,Tejutla,M,47,18.0,93.8,5.49,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Huehuetenango,H,40,24.3,108.2,5.65,0,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Fraijanes,M,64,20.6,98.7,5.33,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Amatitlán,M,70,26.2,108.3,5.48,0,0,0,0,0,ninguno,0,0,0
+Quiché,Santo Tomás Chichicastenango,M,35,31.6,106.2,5.09,0,1,0,0,0,primer_grado,0,1,0
+San Marcos,El Tumbador,M,41,21.5,98.9,5.61,1,1,0,0,0,parientes_segundo,0,0,0
+Chimaltenango,Chimaltenango,M,18,25.1,86.5,5.09,1,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,Santa Cruz Verapaz,H,33,18.2,94.1,5.74,1,0,1,0,0,ninguno,0,0,1
+Jutiapa,San José Acatempa,H,42,18.0,91.5,5.51,0,1,1,0,0,parientes_segundo,0,0,0
+Chimaltenango,Zaragoza,M,18,26.0,102.4,5.16,1,0,0,0,0,ninguno,0,0,1
+San Marcos,Malacatán,M,45,27.0,107.9,5.92,1,0,1,1,0,ninguno,0,0,1
+Guatemala,Guatemala,H,23,26.3,126.8,4.93,1,1,1,0,0,ninguno,1,0,0
+Chimaltenango,Tecpán Guatemala,H,56,26.3,104.3,6.09,1,0,0,0,0,ninguno,0,0,1
+Suchitepéquez,Chicacao,M,60,25.9,117.2,5.18,1,0,1,0,0,parientes_segundo,0,0,1
+Chiquimula,Jocotán,H,35,25.4,108.0,5.66,1,0,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,42,31.3,123.9,5.92,0,1,1,0,0,ninguno,0,1,1
+Chiquimula,Chiquimula,M,63,24.6,133.9,6.34,0,0,0,0,0,ninguno,0,0,1
+Chimaltenango,Patzicía,M,18,26.1,98.4,5.2,1,0,1,0,0,ninguno,0,0,0
+Alta Verapaz,Cobán,M,54,27.7,98.6,4.56,1,0,1,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,M,29,26.3,262.0,8.14,0,0,1,0,0,parientes_segundo,1,0,0
+El Progreso,Morazán,M,32,20.2,183.9,6.77,0,1,1,0,0,ninguno,1,0,0
+Alta Verapaz,San Pedro Carchá,M,21,25.3,75.6,4.5,0,0,1,0,0,ninguno,0,0,0
+Jutiapa,Moyuta,M,39,22.9,82.0,5.03,0,0,1,0,0,ninguno,0,0,0
+Quetzaltenango,San Juan Ostuncalco,M,43,21.9,102.5,5.01,1,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,Santa Catarina Pinula,H,54,33.0,128.1,6.07,0,1,0,0,1,ninguno,0,1,1
+Guatemala,Mixco,M,20,22.0,89.1,5.06,1,1,1,0,0,primer_grado,0,0,0
+Huehuetenango,Santa Cruz Barillas,H,51,20.3,159.5,7.1,1,0,0,0,0,parientes_segundo,1,0,0
+Santa Rosa,Chiquimulilla,M,42,27.5,114.2,5.51,1,1,0,0,1,parientes_segundo,0,0,1
+San Marcos,San Pedro Sacatepéquez,H,39,28.6,88.6,5.29,1,0,1,0,0,parientes_segundo,0,0,0
+Alta Verapaz,San Juan Chamelco,H,44,24.8,167.9,6.49,1,1,0,0,0,ninguno,1,0,0
+El Progreso,Sanarate,H,60,24.6,129.7,5.31,1,1,1,0,0,primer_grado,1,0,0
+Guatemala,Amatitlán,H,66,28.9,138.3,5.96,0,0,1,0,0,primer_grado,0,0,1
+Guatemala,Fraijanes,M,75,25.8,93.8,5.49,1,1,1,0,0,ninguno,0,0,0
+Jutiapa,Asunción Mita,H,54,18.3,82.2,5.23,1,0,0,0,0,parientes_segundo,0,0,0
+Guatemala,Villa Nueva,H,32,19.3,99.1,5.22,1,1,0,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,M,29,26.5,105.5,4.93,1,0,1,0,0,ninguno,0,0,1
+Guatemala,San Miguel Petapa,M,33,32.7,87.9,5.35,1,1,0,0,0,parientes_segundo,0,1,0
+Izabal,Livingston,H,31,25.4,99.4,5.48,1,0,1,0,0,primer_grado,0,0,0
+Baja Verapaz,Santa Cruz El Chol,H,29,22.6,88.7,5.43,1,0,0,0,0,ninguno,0,0,0
+San Marcos,San Antonio Sacatepéquez,M,28,26.5,71.7,4.73,0,1,0,0,0,parientes_segundo,0,0,0
+Alta Verapaz,San Pedro Carchá,M,59,28.5,84.8,4.5,1,1,0,0,0,parientes_segundo,0,0,0
+Suchitepéquez,Cuyotenango,M,61,23.9,115.6,5.81,1,1,0,0,0,ninguno,0,0,1
+Baja Verapaz,San Miguel Chicaj,H,31,27.8,124.7,5.78,0,0,0,1,0,parientes_segundo,0,0,1
+San Marcos,San Miguel Ixtahuacán,H,30,25.5,85.0,5.56,1,0,1,0,0,parientes_segundo,0,0,0
+Sololá,San Juan La Laguna,H,63,18.0,139.5,6.06,0,1,0,0,0,parientes_segundo,0,0,1
+Totonicapán,Totonicapán,M,54,27.3,82.2,5.0,1,1,0,0,0,primer_grado,0,0,0
+San Marcos,Catarina,H,37,18.9,136.4,6.14,1,0,0,0,0,ninguno,1,0,1
+Sacatepéquez,Ciudad Vieja,H,43,26.2,97.1,5.08,1,0,1,1,0,ninguno,0,0,0
+Quetzaltenango,Coatepeque,M,70,25.9,97.7,5.07,1,0,0,0,0,ninguno,0,0,0
+Sacatepéquez,Ciudad Vieja,M,50,18.6,94.5,5.21,0,1,1,0,0,ninguno,0,0,0
+Chimaltenango,San Pedro Yepocapa,M,22,23.4,101.7,5.05,1,0,1,0,0,ninguno,0,0,1
+Izabal,Morales,H,43,23.6,115.0,5.53,1,0,1,0,0,primer_grado,0,0,1
+Huehuetenango,Todos Santos Cuchumatán,H,50,19.0,87.2,5.79,1,1,1,0,0,ninguno,0,0,1
+San Marcos,Tacaná,H,44,25.0,176.0,7.07,0,1,0,0,0,parientes_segundo,1,0,0
+Huehuetenango,La Democracia,H,44,24.1,89.2,5.25,1,1,1,0,0,ninguno,0,0,0
+Guatemala,San Pedro Sacatepéquez,M,38,27.5,111.1,6.08,1,1,0,0,0,ninguno,0,0,1
+Quetzaltenango,Cantel,M,35,22.2,138.4,5.74,0,1,0,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,42,30.0,196.7,7.95,1,0,1,0,0,parientes_segundo,1,1,0
+Chimaltenango,Tecpán Guatemala,M,47,23.5,183.4,6.68,1,0,0,0,0,ninguno,1,0,0
+Huehuetenango,San Juan Atitán,M,41,29.7,121.8,6.43,1,1,1,0,1,primer_grado,0,0,1
+Guatemala,Villa Nueva,H,23,18.0,104.4,6.12,1,0,0,0,0,ninguno,0,0,1
+Guatemala,Amatitlán,H,26,26.5,161.0,5.82,0,1,0,1,0,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,H,56,23.1,171.1,7.13,1,0,1,0,0,ninguno,1,0,0
+Guatemala,San Juan Sacatepéquez,H,22,21.0,106.8,5.36,0,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Mixco,H,24,20.9,170.8,6.42,1,0,1,0,0,ninguno,1,0,0
+Guatemala,San Miguel Petapa,H,40,28.0,103.0,5.58,1,0,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,San Mateo,M,29,32.5,115.7,5.27,0,0,0,0,0,ninguno,0,1,0
+Guatemala,Guatemala,M,27,24.4,89.1,5.32,1,0,1,0,0,ninguno,0,0,0
+Suchitepéquez,San Miguel Panán,M,30,24.1,106.3,5.12,1,1,1,0,0,parientes_segundo,0,0,1
+Sololá,Sololá,H,42,30.2,112.3,5.62,1,0,1,1,0,ninguno,0,1,1
+Huehuetenango,San Mateo Ixtatán,H,55,24.4,103.0,5.86,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Mixco,H,42,31.9,97.1,5.42,0,0,0,1,0,ninguno,0,1,0
+Izabal,Morales,H,61,18.8,96.9,5.16,1,1,1,0,0,ninguno,0,0,0
+San Marcos,San Pedro Sacatepéquez,H,24,22.6,89.2,5.33,1,1,0,0,0,ninguno,0,0,0
+Quetzaltenango,Concepción Chiquirichapa,M,35,31.4,96.1,4.78,1,1,1,0,1,ninguno,0,1,0
+San Marcos,Comitancillo,H,18,27.5,111.5,5.25,1,1,0,0,0,ninguno,0,0,1
+Izabal,Morales,H,35,23.7,84.1,4.9,1,0,0,0,0,ninguno,0,0,0
+Petén,Sayaxché,M,45,26.2,128.0,6.12,0,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,51,27.3,87.0,5.25,1,0,1,0,0,ninguno,0,0,0
+Quiché,Santa Cruz del Quiché,M,47,29.4,88.7,5.32,1,1,1,0,0,ninguno,0,0,0
+Escuintla,Nueva Concepción,H,18,27.2,90.9,5.17,1,0,0,0,0,parientes_segundo,0,0,0
+Quiché,Chiché,M,18,21.0,102.8,5.11,1,1,1,0,0,parientes_segundo,0,0,1
+San Marcos,Tacaná,H,30,29.1,94.8,5.77,1,1,1,0,1,ninguno,0,0,1
+Chimaltenango,San Martín Jilotepeque,H,39,25.7,104.6,5.18,1,0,0,0,0,ninguno,0,0,1
+Petén,Poptún,M,49,24.6,99.6,5.48,1,1,1,0,0,ninguno,0,0,0
+Baja Verapaz,Salamá,M,50,23.8,95.6,5.22,1,1,1,0,0,ninguno,0,0,0
+Quiché,San Miguel Uspantán,H,57,19.3,176.5,6.91,0,1,1,0,0,ninguno,1,0,0
+Baja Verapaz,Cubulco,H,39,23.8,97.8,5.09,1,0,1,0,0,parientes_segundo,0,0,0
+Suchitepéquez,Río Bravo,H,42,29.6,101.2,5.73,1,0,0,0,0,parientes_segundo,0,0,1
+Chimaltenango,Santa Apolonia,H,48,27.9,78.2,5.43,1,1,0,1,0,ninguno,0,0,0
+Totonicapán,Momostenango,H,34,28.1,105.7,5.79,1,1,0,0,0,primer_grado,0,0,1
+San Marcos,Ayutla,M,60,24.9,86.7,5.16,1,1,0,0,1,ninguno,0,0,0
+Jutiapa,Quesada,H,59,18.0,90.6,5.02,1,1,1,0,0,primer_grado,0,0,0
+Sacatepéquez,Magdalena Milpas Altas,M,52,27.5,98.4,6.3,1,0,1,0,0,parientes_segundo,0,0,1
+Sacatepéquez,Santo Domingo Xenacoj,H,29,30.6,94.2,4.89,1,0,0,0,0,ninguno,0,1,0
+Suchitepéquez,San José La Máquina,M,31,19.4,99.9,5.65,1,0,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,24,29.4,174.4,6.8,0,0,0,0,0,ninguno,1,0,0
+Jutiapa,Moyuta,H,41,21.4,214.9,7.39,0,0,1,1,0,primer_grado,1,0,0
+Baja Verapaz,Salamá,H,43,19.0,125.0,5.86,0,0,0,0,0,ninguno,0,0,1
+Petén,Poptún,H,23,23.0,96.4,5.1,1,1,0,0,0,primer_grado,0,0,0
+Chiquimula,San José La Arada,M,48,21.3,141.0,6.23,0,1,0,0,0,ninguno,0,0,1
+Jalapa,San Pedro Pinula,H,48,22.2,92.1,5.31,1,0,0,0,0,ninguno,0,0,0
+Jutiapa,Comapa,M,26,24.9,103.0,6.33,1,1,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,La Libertad,M,63,34.7,135.9,6.36,0,0,1,0,0,ninguno,0,1,1
+Izabal,Livingston,M,52,27.1,109.8,5.7,0,0,1,0,0,ninguno,0,0,0
+Retalhuleu,Retalhuleu,H,60,26.1,115.3,5.82,1,0,1,0,0,primer_grado,0,0,1
+San Marcos,Ayutla,M,67,18.0,166.0,7.17,0,1,0,0,0,ninguno,1,0,0
+Huehuetenango,San Pedro Soloma,M,41,27.6,110.3,5.19,1,1,1,0,0,primer_grado,0,0,1
+Petén,Dolores,H,36,24.6,150.8,6.19,1,0,1,0,0,primer_grado,1,0,1
+Suchitepéquez,Mazatenango,M,18,24.5,102.1,4.71,1,1,1,0,0,ninguno,0,0,1
+Chimaltenango,San Andrés Itzapa,H,53,22.8,98.0,5.5,1,0,0,0,0,ninguno,0,0,0
+Chimaltenango,Patzún,H,18,25.5,133.0,6.23,0,0,1,0,0,ninguno,0,0,1
+Baja Verapaz,Purulhá,M,28,30.6,101.9,5.03,1,0,1,0,0,parientes_segundo,0,1,1
+Quetzaltenango,Génova,M,35,23.4,87.9,5.63,1,0,0,0,0,primer_grado,0,0,0
+Guatemala,Villa Nueva,M,45,18.0,134.3,5.71,0,1,1,0,0,primer_grado,0,0,1
+Retalhuleu,Santa Cruz Muluá,H,21,31.5,119.7,5.58,0,1,1,0,0,primer_grado,0,1,0
+Quetzaltenango,Quetzaltenango,M,33,27.1,92.1,5.24,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Mixco,H,38,23.5,82.5,5.58,0,1,0,0,0,ninguno,0,0,0
+Sololá,Nahualá,M,37,28.8,84.0,4.75,0,1,0,1,0,ninguno,0,0,0
+Retalhuleu,Retalhuleu,H,48,23.9,116.7,5.74,1,1,0,0,0,primer_grado,0,0,1
+Guatemala,Guatemala,H,39,26.2,84.1,5.33,1,1,1,0,1,ninguno,0,0,0
+Guatemala,San Juan Sacatepéquez,H,28,22.5,122.6,5.95,0,0,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,36,27.4,96.1,5.48,1,1,0,0,0,ninguno,0,0,0
+Chiquimula,Esquipulas,H,37,22.8,92.1,5.46,1,0,1,0,0,ninguno,0,0,0
+Chiquimula,Camotán,H,29,30.5,91.8,5.0,1,1,1,0,0,ninguno,0,1,0
+Suchitepéquez,Río Bravo,M,42,30.2,90.5,5.76,1,0,1,0,0,ninguno,0,1,1
+Huehuetenango,Chiantla,M,44,21.2,87.3,5.07,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,San Pedro Ayampuc,H,28,20.0,93.2,5.13,0,0,1,0,0,parientes_segundo,0,0,0
+Quiché,San Pedro Jocopilas,M,64,25.8,106.9,5.94,1,1,1,0,1,ninguno,0,0,1
+Jalapa,Jalapa,M,35,24.0,178.5,6.53,1,1,0,0,0,parientes_segundo,1,0,0
+Suchitepéquez,Río Bravo,H,18,25.2,83.0,5.15,1,1,0,0,0,ninguno,0,0,0
+Sacatepéquez,Ciudad Vieja,H,21,22.1,86.4,4.84,0,1,0,0,1,parientes_segundo,0,0,0
+Huehuetenango,San Juan Ixcoy,H,58,29.8,104.8,6.31,1,1,0,0,0,ninguno,0,0,1
+Guatemala,San Miguel Petapa,H,33,25.4,101.5,6.17,1,0,1,0,0,ninguno,0,0,1
+Zacapa,Gualán,M,24,26.8,91.2,5.14,1,0,0,0,0,ninguno,0,0,0
+Quiché,Sacapulas,M,42,25.3,100.3,5.53,1,1,1,0,0,ninguno,0,0,1
+Suchitepéquez,Santa Bárbara,H,40,18.3,93.4,5.22,1,1,1,0,0,parientes_segundo,0,0,0
+Chimaltenango,Patzún,M,50,30.6,84.0,4.93,1,0,0,0,1,parientes_segundo,0,1,0
+San Marcos,San Pedro Sacatepéquez,H,52,23.7,84.1,5.1,1,0,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Cabricán,H,32,24.1,101.6,5.35,1,1,1,0,0,ninguno,0,0,1
+Chimaltenango,San José Poaquil,M,40,18.0,111.4,5.01,1,0,1,0,0,ninguno,0,0,1
+Jutiapa,Jutiapa,H,25,25.6,101.0,5.45,1,0,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,San Mateo,H,44,20.5,220.4,7.49,0,0,1,0,0,ninguno,1,0,0
+Alta Verapaz,Cobán,M,60,19.0,134.8,6.08,0,1,1,0,0,ninguno,0,0,1
+Huehuetenango,Huehuetenango,M,49,25.2,97.4,5.27,1,1,0,0,0,ninguno,0,0,0
+San Marcos,Malacatán,H,39,19.6,91.1,5.05,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,49,27.1,93.1,5.52,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Jacaltenango,H,27,25.5,91.7,5.38,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Colotenango,M,24,22.9,118.8,6.17,0,0,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,58,33.6,104.1,5.59,1,0,1,0,0,parientes_segundo,0,1,1
+Sololá,Sololá,M,21,18.0,77.5,4.87,1,0,1,0,0,parientes_segundo,0,0,0
+Sacatepéquez,Jocotenango,M,34,23.8,99.0,5.54,0,1,1,0,0,parientes_segundo,0,0,0
+Chimaltenango,El Tejar,M,31,28.9,107.6,4.78,0,1,1,0,0,ninguno,0,0,0
+Zacapa,Zacapa,M,22,22.5,105.4,6.17,0,1,1,0,0,primer_grado,0,0,1
+Santa Rosa,Guazacapán,H,34,26.0,124.4,5.88,0,0,0,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,48,26.8,95.6,6.03,1,0,0,0,0,ninguno,0,0,1
+San Marcos,San José Ojetenam,H,33,29.2,100.2,5.04,1,1,1,0,0,ninguno,0,0,1
+Chimaltenango,Chimaltenango,H,18,29.2,95.7,4.87,1,0,0,0,0,parientes_segundo,0,0,0
+Zacapa,Zacapa,M,25,19.6,112.7,5.7,1,1,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,Quetzaltenango,M,35,25.4,85.0,5.2,1,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Colomba Costa Cuca,M,41,24.8,118.3,5.79,1,1,0,0,1,parientes_segundo,0,0,1
+Baja Verapaz,Rabinal,H,73,22.5,88.4,5.2,1,0,1,0,0,primer_grado,0,0,0
+Sololá,Nahualá,M,60,26.5,185.8,6.66,0,1,0,0,0,primer_grado,1,0,0
+Alta Verapaz,Panzós,H,37,26.9,96.3,4.75,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Chinautla,H,56,32.7,97.4,5.39,1,0,1,0,0,primer_grado,0,1,0
+Chimaltenango,Tecpán Guatemala,H,62,29.2,94.2,4.79,0,0,1,0,0,primer_grado,0,0,0
+Sacatepéquez,Antigua Guatemala,M,35,32.5,116.3,5.15,0,1,1,0,1,ninguno,0,1,0
+Escuintla,La Gomera,H,33,25.7,76.0,4.77,1,1,0,0,1,parientes_segundo,0,0,0
+Sololá,Santa Clara La Laguna,M,54,21.0,101.0,5.51,1,1,0,0,0,ninguno,0,0,1
+Quetzaltenango,Génova,H,23,23.1,219.8,8.19,0,1,1,0,0,ninguno,1,0,0
+Alta Verapaz,San Cristóbal Verapaz,H,18,25.9,97.5,5.64,1,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,Chisec,M,46,27.4,73.8,5.37,1,0,0,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,H,47,18.0,115.4,5.85,0,1,0,0,0,ninguno,0,0,1
+Petén,La Libertad,M,40,18.3,93.8,5.36,1,1,1,0,0,ninguno,0,0,0
+San Marcos,Catarina,M,26,21.2,86.9,5.98,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Chinautla,H,61,25.3,90.5,4.71,1,1,1,0,1,parientes_segundo,0,0,0
+San Marcos,San Pedro Sacatepéquez,M,34,18.0,81.6,4.86,1,1,1,0,0,primer_grado,0,0,0
+Alta Verapaz,San Pedro Carchá,M,41,28.2,99.2,5.21,1,1,1,0,0,primer_grado,0,0,0
+San Marcos,Ayutla,M,43,21.7,112.6,5.88,1,1,1,0,0,ninguno,0,0,1
+Suchitepéquez,Mazatenango,M,48,29.8,110.4,5.18,1,1,1,1,1,ninguno,0,0,1
+Retalhuleu,San Martín Zapotitlán,M,62,29.8,97.7,5.56,1,0,1,1,0,parientes_segundo,0,0,0
+Quiché,Cunén,H,43,24.6,94.7,5.45,0,0,1,0,0,ninguno,0,0,0
+San Marcos,San Lorenzo,H,40,25.0,237.8,8.1,0,1,0,0,0,primer_grado,1,0,0
+Alta Verapaz,San Cristóbal Verapaz,M,32,21.2,73.4,5.14,1,1,1,0,0,parientes_segundo,0,0,0
+Escuintla,Masagua,M,46,28.4,138.6,6.57,0,1,1,0,0,ninguno,1,0,0
+Chimaltenango,San Juan Comalapa,M,37,19.2,97.9,5.28,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Santa Cruz Barillas,M,29,21.0,118.4,5.86,1,1,1,0,0,ninguno,0,0,1
+Quiché,Santo Tomás Chichicastenango,H,36,24.0,93.1,4.96,1,1,0,0,0,ninguno,0,0,0
+Petén,Sayaxché,M,28,23.1,104.7,5.09,0,1,1,0,0,ninguno,0,0,0
+San Marcos,San Pedro Sacatepéquez,M,66,31.8,84.0,5.67,1,1,1,0,0,parientes_segundo,0,1,0
+Chiquimula,Chiquimula,H,31,22.0,100.2,5.06,1,1,0,0,0,parientes_segundo,0,0,1
+Quiché,Santa Cruz del Quiché,H,44,29.1,98.5,5.54,1,0,0,0,0,ninguno,0,0,0
+Escuintla,Guanagazapa,M,53,26.4,120.0,5.89,1,0,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,22,25.3,103.8,5.82,1,1,1,0,0,ninguno,0,0,1
+Quiché,Playa Grande Ixcán,H,25,33.1,88.3,4.55,1,1,1,1,1,ninguno,0,1,0
+Totonicapán,Totonicapán,H,39,33.1,92.1,5.51,0,1,0,0,0,parientes_segundo,0,1,0
+Petén,Melchor de Mencos,H,18,20.6,78.6,4.93,1,1,1,0,0,parientes_segundo,0,0,0
+Alta Verapaz,San Pedro Carchá,M,19,20.9,74.9,4.68,1,1,0,0,0,parientes_segundo,0,0,0
+Petén,Poptún,M,53,24.0,125.4,5.71,0,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,San Juan Chamelco,M,50,24.2,111.0,5.9,0,0,1,0,0,ninguno,0,0,1
+Santa Rosa,Pueblo Nuevo Viñas,M,30,18.0,117.4,5.91,0,0,1,0,0,parientes_segundo,0,0,1
+Quiché,Playa Grande Ixcán,H,50,23.4,88.3,5.09,1,0,1,0,0,parientes_segundo,0,0,0
+El Progreso,Guastatoya,M,64,22.7,93.4,4.82,1,0,1,0,0,parientes_segundo,0,0,0
+Baja Verapaz,Rabinal,M,37,25.1,88.7,4.76,0,1,0,0,0,ninguno,0,0,0
+Escuintla,Escuintla,M,32,25.5,89.8,5.42,1,1,0,0,0,primer_grado,0,0,0
+Totonicapán,Totonicapán,M,61,27.3,88.2,4.68,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Jacaltenango,H,32,31.1,115.0,5.57,1,0,0,0,0,ninguno,0,1,1
+Sacatepéquez,San Antonio Aguas Calientes,H,44,18.1,122.0,6.67,1,1,1,0,0,parientes_segundo,1,0,1
+Quetzaltenango,Cabricán,H,59,23.7,100.7,5.51,1,0,0,0,0,ninguno,0,0,1
+Jutiapa,Atescatempa,M,43,23.2,99.6,5.59,1,1,1,0,0,parientes_segundo,0,0,0
+Chimaltenango,Zaragoza,M,76,22.5,119.8,5.32,1,1,0,0,0,ninguno,0,0,1
+Suchitepéquez,San José La Máquina,H,36,19.6,97.0,4.86,1,1,0,0,1,ninguno,0,0,0
+Guatemala,Guatemala,M,50,29.5,103.2,5.68,1,0,1,0,0,ninguno,0,0,1
+Jutiapa,El Progreso,H,40,27.0,124.6,5.68,0,1,0,0,0,parientes_segundo,0,0,0
+Quiché,Cunén,M,45,18.6,88.4,5.54,1,1,0,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Colomba Costa Cuca,M,40,20.0,84.1,5.1,1,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,San Antonio Suchitepéquez,H,47,24.6,189.3,8.19,1,0,0,0,0,ninguno,1,0,0
+Chiquimula,Camotán,M,41,24.3,89.8,4.99,1,0,0,0,0,ninguno,0,0,0
+Huehuetenango,Santa Cruz Barillas,H,66,21.8,149.1,6.36,0,1,0,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,H,64,21.7,89.1,4.87,1,0,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,San Ildefonso Ixtahuacán,M,22,25.4,74.5,5.28,1,1,1,0,0,ninguno,0,0,0
+Chimaltenango,Patzún,M,27,31.4,89.5,5.34,1,0,0,0,0,ninguno,0,1,0
+Chimaltenango,San Pedro Yepocapa,M,24,25.8,170.2,6.3,1,1,1,1,0,ninguno,1,0,1
+Guatemala,Guatemala,H,50,29.7,106.0,5.37,1,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,H,53,19.9,87.3,5.63,0,0,1,0,0,parientes_segundo,0,0,0
+Guatemala,Villa Nueva,H,43,20.9,109.2,5.98,1,0,0,0,0,parientes_segundo,0,0,1
+Petén,Las Cruces,H,47,34.1,116.4,5.17,0,1,1,0,0,parientes_segundo,0,1,0
+Petén,Sayaxché,H,75,19.6,108.3,5.36,1,0,1,0,0,primer_grado,0,0,1
+Guatemala,Villa Nueva,M,56,29.9,103.0,6.07,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,M,30,23.1,131.9,5.89,0,1,0,1,0,parientes_segundo,0,0,1
+Escuintla,Santa Lucía Cotzumalguapa,H,46,24.1,127.8,5.94,1,0,1,0,1,parientes_segundo,1,0,1
+Jutiapa,Jutiapa,H,44,22.8,95.9,5.66,0,0,0,0,0,ninguno,0,0,0
+Guatemala,Mixco,H,54,29.4,100.3,4.91,1,1,0,0,0,parientes_segundo,0,0,1
+Alta Verapaz,San Cristóbal Verapaz,M,48,20.7,135.7,5.69,1,0,0,0,0,parientes_segundo,1,0,0
+Guatemala,Villa Nueva,H,33,27.4,149.0,6.14,1,1,0,0,0,parientes_segundo,1,0,1
+Huehuetenango,San Ildefonso Ixtahuacán,M,39,21.9,96.3,5.73,1,0,1,0,0,ninguno,0,0,1
+Escuintla,Siquinalá,M,30,26.1,166.1,6.92,0,1,0,0,0,ninguno,1,0,0
+Jutiapa,Comapa,H,68,22.1,109.5,5.8,1,1,1,0,0,primer_grado,0,0,1
+Jalapa,San Pedro Pinula,M,37,27.7,84.4,5.05,1,1,0,0,0,ninguno,0,0,0
+Quiché,Joyabaj,M,19,31.7,158.4,6.82,0,1,1,0,0,ninguno,1,1,0
+Quetzaltenango,Coatepeque,H,40,20.5,132.3,5.9,0,0,0,0,0,ninguno,0,0,1
+Quetzaltenango,Concepción Chiquirichapa,H,45,24.4,115.1,5.85,0,0,0,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,41,22.9,87.9,5.48,0,1,1,0,0,parientes_segundo,0,0,0
+Sacatepéquez,San Lucas Sacatepéquez,M,73,24.0,85.4,5.71,1,1,0,0,0,parientes_segundo,0,0,1
+Jalapa,Jalapa,M,50,26.6,106.2,5.47,1,1,1,0,0,primer_grado,0,0,1
+Guatemala,Villa Nueva,M,22,29.8,92.3,5.11,0,1,1,0,0,ninguno,0,0,0
+Petén,San Luis,H,42,24.8,95.3,5.74,1,1,1,0,0,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,M,44,25.5,164.3,7.01,1,0,1,0,0,ninguno,1,0,0
+Huehuetenango,Santiago Chimaltenango,M,52,27.4,123.4,5.61,0,0,1,1,0,ninguno,0,0,0
+Quiché,Santa Cruz del Quiché,H,36,28.2,107.1,5.12,1,1,0,1,0,parientes_segundo,0,0,1
+Santa Rosa,San Juan Tecuaco,M,35,20.1,85.5,5.54,0,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,Chicacao,M,43,22.0,88.3,4.59,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Santa Cruz Barillas,M,42,18.0,86.0,4.53,0,1,0,0,0,primer_grado,0,0,0
+Izabal,El Estor,H,18,26.9,100.5,5.29,1,1,0,0,0,ninguno,0,0,1
+San Marcos,Ayutla,H,50,20.1,90.6,5.21,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,19,29.8,110.2,5.15,0,1,0,0,0,parientes_segundo,0,0,0
+San Marcos,San José Ojetenam,M,42,20.4,86.6,5.18,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,San Rafael Petzal,M,47,25.1,86.3,5.19,1,0,1,0,1,parientes_segundo,0,0,0
+Chimaltenango,Patzún,M,69,29.1,112.4,5.4,0,1,1,0,0,parientes_segundo,0,0,0
+Alta Verapaz,Santa María Cahabón,H,30,18.0,116.8,6.35,0,0,0,0,0,ninguno,0,0,1
+San Marcos,San Miguel Ixtahuacán,H,33,32.1,102.1,5.53,0,0,1,0,0,ninguno,0,1,0
+Alta Verapaz,San Pedro Carchá,H,47,28.4,98.2,5.7,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,63,20.7,97.1,4.78,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Mixco,H,18,21.2,110.2,5.01,1,1,1,0,0,ninguno,0,0,1
+El Progreso,El Jícaro,M,48,22.1,92.1,5.36,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,H,42,26.6,91.9,5.84,1,1,0,0,1,ninguno,0,0,1
+Quiché,Santo Tomás Chichicastenango,H,53,20.8,109.4,5.16,1,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,Cobán,M,43,21.7,104.9,5.48,1,0,1,0,0,ninguno,0,0,1
+San Marcos,Malacatán,H,18,27.2,96.4,4.84,1,1,1,0,0,ninguno,0,0,0
+San Marcos,Tacaná,H,41,19.9,79.4,4.72,1,1,0,0,0,ninguno,0,0,0
+Guatemala,San Miguel Petapa,M,33,26.3,86.9,5.17,1,1,1,0,0,ninguno,0,0,0
+Chiquimula,Chiquimula,H,60,25.7,117.5,5.48,1,0,1,0,1,primer_grado,0,0,1
+Petén,El Chal,M,36,18.0,126.6,5.36,0,0,1,0,0,ninguno,0,0,0
+Chimaltenango,Patzún,M,44,24.0,94.5,4.78,0,0,1,0,0,parientes_segundo,0,0,0
+Guatemala,San Juan Sacatepéquez,H,34,20.9,84.5,4.5,1,0,0,0,0,ninguno,0,0,0
+Totonicapán,Momostenango,M,32,24.6,121.3,5.89,0,0,1,0,0,parientes_segundo,0,0,1
+Zacapa,Usumatlán,M,46,30.3,113.9,5.8,0,0,1,0,0,ninguno,0,1,1
+Retalhuleu,San Martín Zapotitlán,M,53,30.1,95.4,5.46,1,1,1,0,1,parientes_segundo,0,1,0
+Guatemala,Guatemala,M,45,21.5,89.9,4.84,1,1,1,0,0,ninguno,0,0,0
+Quetzaltenango,Zunil,M,53,21.2,111.0,5.89,1,0,1,0,0,ninguno,0,0,1
+Quiché,Joyabaj,M,30,27.1,79.3,5.21,1,1,0,1,0,ninguno,0,0,0
+Guatemala,San Pedro Sacatepéquez,M,36,29.4,106.2,5.45,1,0,0,0,0,ninguno,0,0,1
+Quetzaltenango,Cantel,H,71,18.7,91.4,5.13,1,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,Cobán,M,27,30.1,120.8,5.49,0,1,1,0,0,ninguno,0,1,0
+Escuintla,Palín,M,56,21.7,83.4,5.11,1,1,1,0,0,primer_grado,0,0,0
+Izabal,Livingston,M,48,29.3,97.4,5.86,1,0,1,1,0,ninguno,0,0,1
+Chiquimula,Jocotán,H,45,33.3,175.3,7.09,0,0,0,0,0,ninguno,1,1,0
+Chiquimula,Jocotán,H,37,18.0,131.3,5.81,0,1,1,0,0,parientes_segundo,0,0,1
+San Marcos,San José el Rodeo,M,18,25.5,101.8,5.56,0,1,0,0,0,parientes_segundo,0,0,0
+Zacapa,Huité,M,27,26.6,216.2,7.05,0,1,0,0,0,ninguno,1,0,0
+Jalapa,Mataquescuintla,H,63,18.0,98.1,5.56,0,1,1,1,0,ninguno,0,0,0
+San Marcos,San Marcos,H,34,28.3,100.2,5.05,1,0,0,0,0,ninguno,0,0,1
+Zacapa,La Unión,H,44,19.5,123.4,6.0,0,1,1,0,0,ninguno,0,0,1
+Chimaltenango,Tecpán Guatemala,M,53,30.2,97.7,6.34,1,1,1,0,0,ninguno,0,1,1
+Huehuetenango,Cuilco,H,27,27.2,69.1,4.58,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Santa Catarina Pinula,M,18,27.6,77.6,5.96,1,0,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,Tactic,H,19,22.0,92.4,5.37,1,1,0,0,0,ninguno,0,0,0
+Retalhuleu,El Asintal,H,45,22.0,108.6,5.23,1,0,0,0,0,ninguno,0,0,1
+Huehuetenango,Aguacatán,H,58,26.0,113.9,5.31,1,1,1,0,0,ninguno,0,0,1
+Huehuetenango,Nentón,M,37,21.7,90.9,6.0,1,1,0,0,0,ninguno,0,0,1
+Chiquimula,Chiquimula,M,19,27.3,93.3,5.39,1,0,1,0,0,ninguno,0,0,0
+El Progreso,Sanarate,M,18,22.8,86.6,4.9,1,1,0,0,0,parientes_segundo,0,0,0
+Sololá,Santa Catarina Ixtahuacán,M,57,32.1,168.8,6.51,0,0,1,0,1,ninguno,1,1,0
+Alta Verapaz,San Miguel Tucurú,H,21,23.1,114.1,5.74,1,1,1,0,0,primer_grado,0,0,1
+Guatemala,Amatitlán,M,55,21.2,101.3,5.36,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,45,21.9,110.3,5.65,1,0,0,0,0,ninguno,0,0,1
+Huehuetenango,San Pedro Soloma,H,47,22.6,79.6,5.59,0,0,1,0,0,ninguno,0,0,0
+Jutiapa,Jutiapa,H,27,27.6,107.6,5.08,1,1,0,0,0,parientes_segundo,0,0,1
+Huehuetenango,San Rafael La Independencia,H,21,27.4,94.7,5.47,1,0,1,0,0,ninguno,0,0,0
+Baja Verapaz,Cubulco,H,29,26.9,86.6,5.07,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Chinautla,M,24,18.0,73.7,4.69,0,1,1,0,0,ninguno,0,0,0
+San Marcos,San Miguel Ixtahuacán,M,28,27.6,106.8,5.84,0,1,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,Cabricán,H,25,26.5,108.1,4.97,0,0,0,0,0,primer_grado,0,0,0
+Quetzaltenango,Colomba Costa Cuca,M,50,20.8,135.8,5.16,0,1,1,0,0,ninguno,0,0,0
+Quetzaltenango,Quetzaltenango,M,33,23.7,95.1,5.33,1,0,0,0,0,ninguno,0,0,0
+Retalhuleu,Retalhuleu,H,57,25.0,108.8,5.45,1,0,0,0,0,ninguno,0,0,1
+Alta Verapaz,San Pedro Carchá,H,18,21.1,91.0,4.7,1,1,1,0,0,ninguno,0,0,0
+Guatemala,San Juan Sacatepéquez,M,48,24.4,117.0,5.05,1,1,1,0,0,primer_grado,0,0,1
+Izabal,Puerto Barrios,M,26,22.6,90.5,5.84,0,1,0,0,0,ninguno,0,0,1
+Guatemala,Mixco,H,74,25.9,94.3,5.4,0,1,0,0,0,parientes_segundo,0,0,0
+San Marcos,San Miguel Ixtahuacán,M,44,18.0,76.8,4.93,1,0,1,0,0,primer_grado,0,0,0
+Huehuetenango,San Mateo Ixtatán,M,48,29.2,91.4,5.95,1,1,1,0,0,parientes_segundo,0,0,1
+Retalhuleu,San Andrés Villa Seca,M,18,24.0,92.2,5.56,1,1,1,0,0,ninguno,0,0,0
+San Marcos,San Pedro Sacatepéquez,H,76,26.1,114.1,6.21,1,0,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,Santa Cruz Barillas,M,55,30.6,76.8,4.51,1,1,1,0,0,ninguno,0,1,0
+Sololá,Santa Catarina Ixtahuacán,M,59,25.4,97.3,4.87,1,0,1,1,0,ninguno,0,0,0
+Jutiapa,Jutiapa,M,39,31.3,100.1,5.56,1,1,0,0,0,primer_grado,0,1,1
+San Marcos,San Pedro Sacatepéquez,H,50,29.3,113.6,5.73,1,1,0,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,22,22.6,81.7,5.45,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Santa Ana Huista,H,41,29.2,137.4,5.44,0,0,0,0,0,ninguno,0,0,0
+Izabal,Morales,M,44,28.1,121.5,5.97,1,0,1,0,0,ninguno,0,0,1
+Chimaltenango,Chimaltenango,H,26,26.2,102.3,5.73,1,0,0,0,0,parientes_segundo,0,0,1
+Guatemala,Villa Canales,H,31,19.0,113.9,5.92,1,0,1,1,0,parientes_segundo,0,0,1
+Sololá,Sololá,H,43,22.6,301.5,8.82,0,0,1,0,0,parientes_segundo,1,0,0
+Petén,Sayaxché,H,56,32.9,104.7,5.61,1,0,1,0,0,ninguno,0,1,1
+El Progreso,San Agustín Acasaguastlán,H,42,24.5,125.8,5.53,0,0,1,0,0,ninguno,0,0,0
+Guatemala,Mixco,H,18,25.1,170.9,6.51,1,0,0,0,0,ninguno,1,0,0
+Escuintla,Escuintla,H,21,22.9,100.2,4.98,1,0,0,0,0,ninguno,0,0,1
+Alta Verapaz,Fray Bartolomé de Las Casas,H,47,29.0,84.9,4.8,1,0,1,0,0,parientes_segundo,0,0,0
+Suchitepéquez,Mazatenango,M,41,23.0,128.9,5.78,0,1,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,Cuilco,M,83,32.6,147.5,6.02,0,1,0,1,0,primer_grado,0,1,1
+Guatemala,Guatemala,M,60,23.6,87.3,4.85,0,0,1,0,0,parientes_segundo,0,0,0
+Jutiapa,Zapotitlán,H,39,25.2,102.0,4.92,0,1,0,0,0,ninguno,0,0,0
+Alta Verapaz,Chisec,H,52,23.2,84.4,5.74,1,1,0,1,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,28,24.7,96.0,5.09,1,0,1,0,0,parientes_segundo,0,0,0
+Quiché,Joyabaj,H,18,28.0,95.9,5.38,1,1,1,0,0,primer_grado,0,0,0
+Petén,Sayaxché,H,54,28.4,89.4,4.53,1,1,1,0,0,ninguno,0,0,0
+Totonicapán,Totonicapán,M,52,22.5,102.2,5.86,1,1,1,0,0,parientes_segundo,0,0,1
+Petén,San Benito,M,46,18.0,117.3,5.71,0,1,1,0,0,ninguno,0,0,1
+Huehuetenango,San Juan Atitán,H,57,26.7,98.7,5.16,0,0,1,0,0,parientes_segundo,0,0,0
+Retalhuleu,Retalhuleu,M,38,22.7,95.4,5.11,0,0,1,0,0,primer_grado,0,0,0
+Sololá,San Lucas Tolimán,H,50,24.3,107.9,5.79,1,0,1,0,0,primer_grado,0,0,1
+Quiché,San Antonio Ilotenango,M,35,28.7,103.9,4.5,0,0,1,0,0,ninguno,0,0,0
+Totonicapán,Momostenango,H,60,24.9,129.6,5.58,0,0,0,0,0,ninguno,0,0,0
+Sacatepéquez,Jocotenango,H,57,22.0,131.3,5.86,0,1,1,0,0,parientes_segundo,0,0,1
+San Marcos,Tejutla,M,53,22.0,148.1,6.16,1,0,0,0,0,parientes_segundo,1,0,1
+Chimaltenango,Patzicía,H,52,18.0,91.0,6.05,1,1,1,0,0,primer_grado,0,0,1
+Quiché,Santa Cruz del Quiché,M,32,24.4,96.8,5.16,0,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Chiantla,H,43,23.2,165.7,6.87,0,0,1,0,0,parientes_segundo,1,0,0
+Jalapa,Jalapa,M,24,27.1,76.1,5.54,1,0,0,0,0,parientes_segundo,0,0,0
+Quetzaltenango,El Palmar,M,46,18.7,92.8,5.44,1,1,1,0,0,ninguno,0,0,0
+Totonicapán,San Francisco El Alto,M,64,22.0,99.8,5.1,1,0,1,0,0,ninguno,0,0,0
+Totonicapán,Totonicapán,M,59,23.8,98.4,4.86,1,1,1,1,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,H,33,20.3,118.3,5.93,0,1,0,0,0,ninguno,0,0,1
+Quiché,Santa Cruz del Quiché,M,52,22.8,98.3,5.89,1,1,1,0,0,parientes_segundo,0,0,1
+Quiché,Santo Tomás Chichicastenango,H,40,25.2,109.9,5.71,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,64,27.0,109.2,5.94,0,1,0,0,0,ninguno,0,0,1
+Chimaltenango,San Juan Comalapa,M,45,25.0,83.9,5.96,1,1,1,0,0,ninguno,0,0,1
+Alta Verapaz,San Juan Chamelco,M,59,29.8,90.8,5.47,1,1,1,0,0,primer_grado,0,0,0
+Sacatepéquez,Antigua Guatemala,M,49,35.2,110.5,5.14,1,1,0,0,0,parientes_segundo,0,1,1
+Huehuetenango,San Pedro Soloma,M,64,25.4,75.3,4.91,1,0,1,0,0,parientes_segundo,0,0,0
+Zacapa,Cabañas,H,20,25.0,109.9,6.0,0,0,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,La Libertad,M,46,25.4,91.9,5.11,0,0,1,0,0,ninguno,0,0,0
+Totonicapán,Totonicapán,M,46,18.5,104.7,5.95,0,1,1,0,0,primer_grado,0,0,1
+Guatemala,Villa Nueva,H,40,24.5,94.5,5.22,1,0,0,1,0,parientes_segundo,0,0,0
+Sacatepéquez,Santiago Sacatepéquez,M,45,22.0,87.2,5.23,0,0,1,0,0,ninguno,0,0,0
+Baja Verapaz,Cubulco,H,41,26.7,107.3,5.35,1,1,0,0,1,ninguno,0,0,1
+Jalapa,Mataquescuintla,H,37,21.5,130.9,5.95,0,1,1,0,0,ninguno,0,0,1
+San Marcos,Catarina,H,39,24.9,107.1,5.54,1,1,0,0,0,parientes_segundo,0,0,1
+Suchitepéquez,Cuyotenango,H,37,25.5,101.6,4.81,1,1,0,0,0,ninguno,0,0,1
+San Marcos,La Reforma,M,30,25.2,101.9,5.22,1,1,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,San Cristóbal Verapaz,M,21,23.0,137.9,5.59,0,1,0,1,0,primer_grado,0,0,0
+Guatemala,San Miguel Petapa,M,39,28.8,102.6,5.24,0,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,M,18,32.6,84.6,4.78,1,0,0,0,0,ninguno,0,1,0
+Chimaltenango,Chimaltenango,H,18,18.9,108.7,5.85,1,1,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,Salcajá,H,37,23.1,113.0,5.93,0,1,1,0,0,ninguno,0,0,1
+Quiché,Playa Grande Ixcán,H,22,18.0,115.9,5.82,1,0,0,0,0,parientes_segundo,0,0,1
+Retalhuleu,San Sebastián,M,75,25.1,83.0,4.59,1,1,0,0,0,ninguno,0,0,0
+San Marcos,Tejutla,H,51,19.7,98.3,5.28,0,1,1,1,0,ninguno,0,0,0
+Quiché,Santa María Nebaj,M,73,31.1,83.6,4.57,1,1,1,1,0,ninguno,0,1,0
+San Marcos,Ayutla,M,42,24.6,129.0,5.81,0,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,San Pedro Carchá,M,69,24.9,98.9,5.55,1,1,1,1,0,ninguno,0,0,0
+Guatemala,Amatitlán,M,66,26.9,131.9,6.26,0,1,1,0,0,ninguno,0,0,1
+Petén,San Benito,H,18,23.5,90.1,5.33,1,1,0,0,0,ninguno,0,0,0
+San Marcos,Tacaná,M,45,24.0,89.9,5.6,0,0,1,0,0,primer_grado,0,0,0
+Alta Verapaz,Chisec,M,44,19.1,97.1,5.38,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Todos Santos Cuchumatán,M,36,28.5,107.3,5.39,0,1,1,0,0,ninguno,0,0,0
+Quetzaltenango,San Carlos Sija,M,54,18.0,108.9,5.81,0,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,Panzós,M,46,18.7,111.7,5.87,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Villa Canales,M,48,33.5,99.3,5.14,1,0,0,0,0,ninguno,0,1,0
+Sololá,Nahualá,H,24,25.2,104.2,5.55,1,0,0,0,0,parientes_segundo,0,0,1
+Quetzaltenango,Quetzaltenango,M,29,20.8,112.8,5.47,1,1,0,0,0,ninguno,0,0,1
+Guatemala,Amatitlán,M,43,21.7,99.3,4.63,1,1,1,0,0,parientes_segundo,0,0,0
+San Marcos,San Rafael Pie de la Cuesta,H,63,20.3,88.8,5.29,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Palencia,M,26,27.0,101.8,4.92,1,0,1,0,0,ninguno,0,0,1
+San Marcos,San Rafael Pie de la Cuesta,H,64,19.7,96.1,5.39,0,0,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,62,30.6,86.7,4.56,1,1,0,0,0,parientes_segundo,0,1,0
+Jutiapa,Moyuta,H,32,18.0,104.1,5.16,1,0,0,0,0,primer_grado,0,0,1
+Guatemala,Villa Canales,H,55,23.3,95.6,5.11,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,41,30.5,99.0,5.74,1,0,1,0,1,primer_grado,0,1,1
+Santa Rosa,San Rafael Las Flores,H,49,31.0,135.8,5.8,1,0,0,0,0,ninguno,1,1,1
+Escuintla,Escuintla,H,62,27.7,116.9,5.27,0,1,1,0,0,ninguno,0,0,0
+Baja Verapaz,Cubulco,H,23,26.4,77.2,5.06,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Mixco,M,55,30.9,72.5,4.77,1,1,1,1,0,ninguno,0,1,0
+Quiché,Sacapulas,M,69,25.4,80.0,5.26,1,1,0,0,0,ninguno,0,0,0
+San Marcos,Concepción Tutuapa,M,64,30.4,112.5,5.21,1,0,0,0,0,ninguno,0,1,1
+Zacapa,Zacapa,H,35,25.9,97.4,5.37,0,1,1,0,1,parientes_segundo,0,0,0
+Guatemala,Guatemala,M,35,25.9,83.5,5.91,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,H,54,23.4,102.3,5.3,1,1,0,0,0,primer_grado,0,0,1
+Chimaltenango,Santa Apolonia,M,56,20.8,189.6,7.02,1,1,1,1,0,ninguno,1,0,0
+Jutiapa,Conguaco,H,18,18.0,114.7,5.02,1,1,1,0,0,primer_grado,0,0,1
+Zacapa,Zacapa,H,47,30.6,88.6,4.84,1,1,1,0,0,ninguno,0,1,0
+Quiché,Joyabaj,H,43,21.1,92.6,5.37,1,1,1,0,0,parientes_segundo,0,0,0
+Jutiapa,Santa Catarina Mita,M,18,27.1,100.3,5.23,0,0,0,0,0,ninguno,0,0,0
+Guatemala,Santa Catarina Pinula,M,37,24.4,110.8,5.75,1,1,1,0,0,ninguno,0,0,1
+Sololá,Santiago Atitlán,H,59,19.4,94.6,5.39,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,San Sebastián Huehuetenango,M,18,29.9,108.2,5.03,0,1,0,0,0,parientes_segundo,0,0,0
+Chimaltenango,San Pedro Yepocapa,M,62,24.1,103.9,5.77,1,1,1,0,1,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,H,18,24.0,111.4,5.11,1,0,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,Santa Cruz Verapaz,M,29,20.0,83.2,4.77,0,0,0,0,0,primer_grado,0,0,0
+Escuintla,Masagua,M,52,32.8,73.0,4.93,0,1,0,0,0,ninguno,0,1,0
+Alta Verapaz,Cobán,H,43,21.8,126.5,6.37,0,0,0,0,0,ninguno,0,0,1
+Huehuetenango,Huehuetenango,M,19,18.0,96.7,4.93,0,0,0,0,0,ninguno,0,0,0
+Petén,Sayaxché,H,36,25.4,100.8,5.41,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,27,24.2,148.4,6.27,0,1,1,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,H,18,25.7,123.2,5.99,1,1,0,0,0,parientes_segundo,0,0,1
+Totonicapán,Momostenango,M,53,18.0,98.9,5.73,1,1,0,0,0,ninguno,0,0,1
+Quiché,Zacualpa,H,51,23.4,145.5,6.02,0,0,0,1,0,ninguno,0,0,1
+Izabal,Puerto Barrios,M,57,27.7,100.9,5.71,0,0,1,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,30,21.3,152.1,6.74,0,1,1,0,0,ninguno,1,0,0
+Sololá,Nahualá,H,50,28.4,108.0,6.11,1,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,Amatitlán,M,48,24.9,169.7,6.77,0,0,0,1,1,primer_grado,1,0,0
+Guatemala,Mixco,M,34,31.3,88.7,5.19,1,0,0,1,0,ninguno,0,1,0
+Sololá,Santa Catarina Ixtahuacán,M,35,28.5,126.9,5.66,0,1,1,0,0,ninguno,0,0,0
+Izabal,Los Amates,H,48,30.5,98.4,4.8,0,0,1,0,1,parientes_segundo,0,1,0
+Quiché,Santo Tomás Chichicastenango,M,18,37.9,105.7,5.35,1,1,1,1,0,parientes_segundo,0,1,1
+Jutiapa,Moyuta,H,25,23.0,63.5,4.72,0,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,El Palmar,H,46,28.5,108.2,5.45,1,0,0,1,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,28,27.1,124.1,5.98,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Chinautla,M,44,30.0,122.4,5.23,0,0,1,0,0,ninguno,0,1,0
+Guatemala,Mixco,M,51,24.6,104.0,5.35,1,1,1,0,0,parientes_segundo,0,0,1
+Chiquimula,Chiquimula,H,25,22.4,103.9,6.11,1,1,0,0,0,parientes_segundo,0,0,1
+Santa Rosa,Chiquimulilla,M,50,30.2,93.4,5.57,1,1,1,0,0,parientes_segundo,0,1,0
+Guatemala,Guatemala,M,34,26.5,90.6,5.39,1,1,1,0,0,ninguno,0,0,0
+Jalapa,San Luis Jilotepeque,H,33,22.4,86.3,5.23,1,1,1,0,0,parientes_segundo,0,0,0
+Sacatepéquez,Santa María de Jesús,M,69,27.2,86.9,4.98,1,1,1,1,0,ninguno,0,0,0
+Sacatepéquez,Pastores,H,59,27.8,85.8,4.5,1,1,1,1,0,ninguno,0,0,0
+Huehuetenango,Chiantla,H,49,30.4,98.7,5.48,1,1,0,1,0,ninguno,0,1,0
+Huehuetenango,San Ildefonso Ixtahuacán,M,52,27.2,92.7,4.5,1,1,1,0,0,ninguno,0,0,0
+Zacapa,Teculután,M,40,26.5,99.3,5.21,1,0,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Salcajá,H,47,18.4,99.9,5.34,1,1,0,0,0,ninguno,0,0,0
+San Marcos,El Tumbador,H,55,31.1,110.6,5.37,0,0,1,0,0,parientes_segundo,0,1,0
+Sololá,San Juan La Laguna,H,43,24.2,84.4,5.82,1,0,0,0,0,ninguno,0,0,1
+Sacatepéquez,San Lucas Sacatepéquez,M,57,19.3,84.1,5.69,1,1,1,1,0,ninguno,0,0,0
+Escuintla,Escuintla,H,75,18.0,92.7,5.57,1,1,0,1,0,ninguno,0,0,0
+Jalapa,San Manuel Chaparrón,M,44,27.7,87.2,4.79,1,1,0,0,0,ninguno,0,0,0
+Baja Verapaz,Santa Cruz El Chol,M,29,33.8,117.8,6.33,0,1,0,1,0,parientes_segundo,0,1,1
+Quetzaltenango,El Palmar,H,42,24.7,86.2,5.31,1,0,0,0,1,ninguno,0,0,0
+Suchitepéquez,Santo Tomas La Unión,M,18,23.3,112.0,5.23,1,1,1,1,0,ninguno,0,0,1
+Huehuetenango,Santiago Chimaltenango,M,37,27.6,105.9,5.46,0,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Aguacatán,M,45,29.4,79.7,5.31,1,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,San Cristóbal Verapaz,H,18,23.1,89.4,4.94,0,1,1,0,0,ninguno,0,0,0
+Totonicapán,Momostenango,H,58,27.3,115.2,5.66,1,0,1,0,0,primer_grado,0,0,1
+Chimaltenango,Acatenango,H,41,24.9,97.9,5.41,1,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,San Juan Chamelco,M,53,29.3,102.3,5.0,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Fraijanes,M,68,25.7,126.5,5.72,1,0,1,0,0,primer_grado,1,0,1
+Alta Verapaz,Santa Catalina La Tinta,H,26,25.3,104.9,5.07,1,1,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,Huehuetenango,H,18,30.4,154.7,6.63,0,0,0,0,0,ninguno,1,1,0
+Huehuetenango,Todos Santos Cuchumatán,M,59,18.0,103.7,5.09,1,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,H,33,27.8,122.7,5.85,0,1,0,0,0,primer_grado,0,0,1
+Alta Verapaz,San Pedro Carchá,H,82,25.5,101.2,4.87,1,0,1,0,1,ninguno,0,0,1
+Chimaltenango,El Tejar,M,48,24.4,111.6,5.15,1,1,0,0,0,ninguno,0,0,1
+Guatemala,San Pedro Ayampuc,H,39,24.9,103.6,4.99,0,1,0,0,0,parientes_segundo,0,0,0
+Alta Verapaz,San Pedro Carchá,H,38,24.0,84.2,4.95,1,0,1,0,0,parientes_segundo,0,0,0
+Quiché,Cunén,H,39,20.7,116.8,5.71,1,0,0,0,0,primer_grado,0,0,1
+Escuintla,Palín,H,37,18.0,103.5,5.53,0,0,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,50,24.2,126.4,5.2,1,1,1,0,0,primer_grado,1,0,0
+Guatemala,Santa Catarina Pinula,M,58,25.3,93.4,5.16,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Villa Nueva,M,59,29.1,134.8,5.7,0,0,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,Chahal,H,46,19.8,123.8,5.96,1,1,0,1,0,primer_grado,0,0,1
+Chimaltenango,Parramos,M,42,23.7,86.5,5.0,1,1,1,0,0,ninguno,0,0,0
+San Marcos,Tajumulco,H,38,18.0,174.1,6.65,0,0,1,0,1,ninguno,1,0,0
+Alta Verapaz,Chahal,M,56,23.1,78.0,4.68,1,1,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,Santa Cruz Barillas,H,45,20.5,82.7,5.63,0,1,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,San Pedro Soloma,M,66,18.8,111.6,5.1,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Mixco,H,46,25.8,88.4,4.99,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Villa Nueva,H,65,28.1,111.9,5.59,1,0,1,0,0,ninguno,0,0,1
+Sacatepéquez,Ciudad Vieja,M,18,24.4,90.0,5.07,0,0,1,0,0,ninguno,0,0,0
+San Marcos,San Marcos,H,43,28.4,126.5,5.55,0,1,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,29,26.3,113.7,4.95,1,1,1,0,0,primer_grado,0,0,1
+Guatemala,Mixco,M,35,20.3,93.3,4.98,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Chinautla,M,66,21.6,114.8,5.27,1,1,0,0,0,parientes_segundo,0,0,1
+Huehuetenango,San Juan Ixcoy,H,43,24.9,96.8,5.87,0,1,0,0,0,ninguno,0,0,1
+Quetzaltenango,San Juan Ostuncalco,M,47,29.8,104.7,6.22,0,0,1,1,0,primer_grado,0,0,1
+Escuintla,Tiquisate,M,81,26.3,149.0,6.2,0,1,1,1,0,parientes_segundo,0,0,1
+Guatemala,Mixco,M,44,18.5,115.9,5.13,1,1,0,0,0,ninguno,0,0,1
+Suchitepéquez,Mazatenango,M,31,24.6,104.5,5.68,0,0,0,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,M,46,31.5,125.0,5.45,1,1,1,0,0,ninguno,0,1,1
+Huehuetenango,La Democracia,H,49,24.0,110.6,5.34,1,0,1,0,0,ninguno,0,0,1
+Quiché,Playa Grande Ixcán,M,30,21.6,95.7,5.04,1,1,1,0,0,parientes_segundo,0,0,0
+Chiquimula,Chiquimula,M,26,20.7,114.1,5.42,1,1,1,0,0,ninguno,0,0,1
+Alta Verapaz,San Pedro Carchá,H,44,27.5,118.6,5.55,1,0,0,0,0,ninguno,0,0,1
+Chimaltenango,Tecpán Guatemala,H,39,23.1,98.3,4.85,1,0,0,0,0,parientes_segundo,0,0,0
+Sololá,Sololá,H,38,20.8,127.2,5.58,1,1,1,0,0,ninguno,1,0,0
+Alta Verapaz,Cobán,M,71,27.4,237.4,8.17,0,1,1,0,0,ninguno,1,0,0
+Escuintla,Escuintla,H,26,31.5,97.3,5.28,1,0,0,0,0,ninguno,0,1,0
+Alta Verapaz,Panzós,M,18,28.4,97.9,5.35,1,1,1,0,0,ninguno,0,0,0
+Chimaltenango,El Tejar,M,32,24.3,95.0,4.5,1,1,0,0,0,parientes_segundo,0,0,0
+Petén,San Benito,M,61,23.7,96.5,5.61,1,0,1,1,0,ninguno,0,0,0
+Guatemala,Chinautla,H,36,24.4,181.2,6.56,1,0,1,0,0,ninguno,1,0,0
+Jutiapa,Asunción Mita,M,44,26.2,112.7,5.96,0,1,1,0,0,ninguno,0,0,1
+Jutiapa,Moyuta,M,54,28.9,182.0,6.87,1,1,1,0,0,parientes_segundo,1,0,0
+San Marcos,San Pedro Sacatepéquez,H,36,23.3,102.5,5.19,1,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,Chisec,M,39,23.8,102.1,4.79,0,1,1,0,0,ninguno,0,0,0
+San Marcos,San Rafael Pie de la Cuesta,H,40,21.4,120.4,6.47,1,1,1,0,0,ninguno,0,0,1
+Petén,San Benito,M,52,25.5,120.5,5.99,0,1,1,0,0,ninguno,0,0,1
+Chiquimula,Jocotán,M,53,29.1,90.3,5.47,1,1,1,0,0,ninguno,0,0,0
+Retalhuleu,San Sebastián,H,26,29.8,77.9,5.58,0,1,1,0,0,ninguno,0,0,0
+San Marcos,Sipacapa,H,46,27.6,81.2,5.08,1,0,0,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,H,40,18.0,98.6,5.79,1,1,1,0,0,ninguno,0,0,1
+Sololá,Sololá,H,59,24.9,117.5,5.49,1,0,1,1,0,parientes_segundo,0,0,1
+Huehuetenango,Huehuetenango,M,46,29.0,88.1,5.38,1,0,1,0,0,parientes_segundo,0,0,0
+Petén,Flores,H,49,25.5,132.5,5.7,0,0,1,0,0,ninguno,0,0,1
+Totonicapán,Totonicapán,H,23,21.6,89.1,4.97,1,0,0,0,0,parientes_segundo,0,0,0
+Guatemala,San Juan Sacatepéquez,M,57,28.2,93.6,5.26,1,0,1,0,0,ninguno,0,0,0
+San Marcos,El Quetzal,M,36,24.9,127.9,5.4,0,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Mixco,M,37,29.0,119.4,5.81,0,0,0,0,0,parientes_segundo,0,0,1
+San Marcos,Ayutla,M,24,21.0,91.3,5.07,1,1,0,0,0,parientes_segundo,0,0,0
+Petén,El Chal,H,46,30.9,106.1,4.75,1,0,0,0,1,ninguno,0,1,1
+Escuintla,Santa Lucía Cotzumalguapa,M,43,28.2,60.0,4.5,0,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Villa Nueva,H,85,19.6,105.3,5.32,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Mixco,M,61,28.2,87.1,5.41,0,1,0,0,0,ninguno,0,0,0
+Alta Verapaz,Senahú,M,43,28.8,130.2,5.98,0,0,1,0,0,ninguno,0,0,1
+Alta Verapaz,Panzós,M,41,18.4,93.3,5.73,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,43,32.2,106.6,5.64,1,1,1,0,0,parientes_segundo,0,1,1
+Alta Verapaz,Cobán,M,66,25.7,97.1,5.09,1,1,0,0,0,primer_grado,0,0,0
+Chiquimula,Jocotán,H,52,19.6,94.1,5.21,1,1,1,0,0,ninguno,0,0,0
+Quiché,San Miguel Uspantán,M,41,25.5,128.9,5.74,0,0,1,0,0,ninguno,0,0,1
+Quiché,Patzité,M,27,26.5,96.6,5.45,1,0,1,0,0,parientes_segundo,0,0,0
+Quiché,Santa María Nebaj,M,51,28.4,82.1,5.04,1,1,1,1,1,primer_grado,0,0,0
+Guatemala,Mixco,M,63,26.0,98.4,5.09,1,1,0,0,0,parientes_segundo,0,0,0
+Santa Rosa,Santa Rosa de Lima,H,44,24.8,103.5,5.41,1,1,1,0,0,ninguno,0,0,1
+Jutiapa,Quesada,M,35,24.5,104.9,5.59,1,1,1,0,0,ninguno,0,0,1
+Chimaltenango,San Juan Comalapa,H,18,28.1,81.5,4.65,1,0,0,0,0,parientes_segundo,0,0,0
+Chimaltenango,Tecpán Guatemala,H,57,34.1,158.6,6.51,0,0,0,0,0,ninguno,1,1,0
+Quiché,Chicamán,H,40,23.2,79.8,4.5,1,1,1,1,0,primer_grado,0,0,0
+El Progreso,El Jícaro,M,21,28.3,89.6,5.54,1,1,0,0,0,primer_grado,0,0,0
+Huehuetenango,Santa Cruz Barillas,H,39,24.2,108.8,5.68,1,1,1,0,0,primer_grado,0,0,1
+Zacapa,Río Hondo,H,47,28.0,97.2,5.86,1,0,0,0,0,ninguno,0,0,1
+Alta Verapaz,Chisec,H,38,20.2,234.4,7.37,0,0,1,0,0,parientes_segundo,1,0,0
+Alta Verapaz,Cobán,M,54,24.2,148.1,6.6,1,0,1,0,0,parientes_segundo,1,0,0
+Zacapa,San Diego,M,39,26.5,117.0,5.97,0,1,1,0,0,ninguno,0,0,1
+Jutiapa,Jutiapa,H,25,30.5,87.3,5.05,1,0,1,0,0,ninguno,0,1,0
+Chimaltenango,San Juan Comalapa,H,43,20.9,87.3,4.98,1,1,1,0,0,ninguno,0,0,0
+Sololá,Nahualá,M,61,27.4,80.5,4.61,1,1,1,0,1,ninguno,0,0,0
+Santa Rosa,Nueva Santa Rosa,H,27,19.3,238.1,7.36,0,1,0,0,0,primer_grado,1,0,0
+Izabal,Morales,M,34,32.8,88.3,4.87,0,1,1,0,0,parientes_segundo,0,1,0
+Petén,San Benito,H,29,26.9,110.4,5.09,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,42,25.2,88.2,5.69,1,1,0,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,H,57,21.5,87.5,4.59,1,0,0,0,0,ninguno,0,0,0
+Jutiapa,San José Acatempa,M,49,27.9,162.4,6.52,1,1,0,0,1,ninguno,1,0,0
+Guatemala,Guatemala,H,18,25.6,104.4,5.57,1,0,1,0,0,ninguno,0,0,1
+Quetzaltenango,Quetzaltenango,M,31,21.3,138.6,6.16,0,0,1,0,0,parientes_segundo,0,0,1
+San Marcos,San José el Rodeo,M,41,18.3,105.1,5.59,1,1,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,Cobán,M,18,24.6,136.9,6.34,0,1,1,0,0,parientes_segundo,0,0,1
+Jutiapa,Santa Catarina Mita,H,31,28.4,105.3,5.28,0,1,1,0,0,primer_grado,0,0,0
+Guatemala,Amatitlán,H,58,25.2,84.5,5.09,1,1,0,0,0,ninguno,0,0,0
+Santa Rosa,Chiquimulilla,M,61,24.1,108.7,5.39,1,0,1,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,46,28.0,142.5,6.56,0,0,0,0,0,ninguno,1,0,0
+Petén,Las Cruces,H,49,24.9,102.5,6.12,1,0,1,1,0,ninguno,0,0,1
+Jalapa,Jalapa,H,63,20.2,101.5,4.95,1,1,0,0,1,ninguno,0,0,1
+Guatemala,Villa Canales,H,47,25.3,114.8,4.9,0,0,1,1,0,ninguno,0,0,0
+Quetzaltenango,San Francisco La Unión,M,36,25.3,116.8,5.84,1,0,0,0,0,ninguno,0,0,1
+Quiché,San Miguel Uspantán,M,21,24.5,119.1,6.06,0,1,1,0,0,ninguno,0,0,1
+Jalapa,San Pedro Pinula,M,29,18.0,83.2,5.72,1,0,1,0,0,ninguno,0,0,1
+Retalhuleu,Nuevo San Carlos,M,28,21.9,94.2,5.49,1,1,1,0,0,primer_grado,0,0,0
+Totonicapán,Totonicapán,H,85,28.4,98.4,5.8,1,1,0,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,H,29,23.0,96.6,5.86,1,1,0,0,0,ninguno,0,0,1
+Huehuetenango,Todos Santos Cuchumatán,H,30,24.9,105.5,5.95,1,1,0,0,0,primer_grado,0,0,1
+Alta Verapaz,Cobán,M,38,23.2,77.9,5.25,1,0,0,0,0,ninguno,0,0,0
+Sacatepéquez,Sumpango,H,48,28.5,96.3,4.82,1,1,0,1,0,ninguno,0,0,0
+Izabal,El Estor,H,34,28.5,101.4,5.36,1,1,0,0,0,primer_grado,0,0,1
+Guatemala,Villa Nueva,H,40,28.8,110.8,5.64,1,1,1,0,0,ninguno,0,0,1
+Baja Verapaz,Salamá,H,55,20.9,88.3,5.09,1,1,0,0,0,ninguno,0,0,0
+Santa Rosa,Santa María Ixhuatán,M,20,25.2,89.5,5.14,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Villa Canales,H,37,20.8,92.9,5.76,1,1,1,0,0,ninguno,0,0,1
+Quetzaltenango,San Juan Ostuncalco,H,32,18.9,97.9,5.04,1,0,1,0,0,parientes_segundo,0,0,0
+Chiquimula,Camotán,M,65,24.5,96.0,5.55,1,1,1,0,0,ninguno,0,0,0
+Totonicapán,Momostenango,H,54,21.2,101.0,5.47,1,0,0,0,0,parientes_segundo,0,0,1
+El Progreso,San Antonio La Paz,H,50,23.8,83.7,4.75,1,1,0,0,0,parientes_segundo,0,0,0
+Escuintla,Masagua,H,64,22.0,101.7,4.99,0,0,1,0,0,primer_grado,0,0,0
+San Marcos,Tacaná,M,41,21.2,99.0,4.73,1,0,0,0,0,ninguno,0,0,0
+Sololá,Santa María Visitación,H,59,23.1,87.6,5.29,1,1,1,0,0,ninguno,0,0,0
+Escuintla,San José,M,28,28.9,152.1,6.26,0,1,1,0,0,primer_grado,0,0,1
+Huehuetenango,Nentón,M,50,24.4,93.6,4.94,1,0,1,0,0,parientes_segundo,0,0,0
+Quiché,Santa Cruz del Quiché,M,45,18.0,112.1,4.9,1,1,1,0,0,ninguno,0,0,1
+Santa Rosa,Cuilapa,H,49,29.2,81.0,5.15,1,0,1,0,0,ninguno,0,0,0
+Guatemala,San Miguel Petapa,M,61,30.7,92.2,5.14,1,1,1,1,0,parientes_segundo,0,1,0
+Huehuetenango,Unión Cantinil,H,46,22.3,82.3,4.77,1,1,1,0,0,ninguno,0,0,0
+Quiché,Santa María Nebaj,H,37,32.1,96.5,4.94,1,1,1,0,0,ninguno,0,1,0
+Quiché,San Pedro Jocopilas,M,23,27.9,149.7,6.15,1,0,0,0,0,primer_grado,1,0,1
+Sacatepéquez,Pastores,H,61,21.3,105.5,5.6,1,1,1,0,0,ninguno,0,0,1
+Jutiapa,Asunción Mita,H,22,29.2,96.7,5.17,1,0,1,0,0,ninguno,0,0,0
+Chimaltenango,Chimaltenango,H,20,23.6,107.7,5.06,1,0,1,0,0,parientes_segundo,0,0,1
+Sololá,San Lucas Tolimán,H,27,18.9,93.8,5.21,1,1,1,0,0,primer_grado,0,0,0
+San Marcos,Tejutla,H,37,23.4,108.3,5.86,1,1,1,0,0,ninguno,0,0,1
+Sacatepéquez,Sumpango,M,35,23.2,98.3,5.32,1,1,1,0,0,parientes_segundo,0,0,0
+Baja Verapaz,San Miguel Chicaj,M,58,20.4,103.2,5.42,1,1,0,0,0,ninguno,0,0,1
+Escuintla,Nueva Concepción,H,48,24.2,102.2,5.26,1,0,0,0,0,ninguno,0,0,1
+Quiché,Santo Tomás Chichicastenango,M,40,28.8,120.2,5.39,1,1,0,0,0,primer_grado,0,0,1
+Alta Verapaz,Fray Bartolomé de Las Casas,H,46,19.2,135.3,5.65,0,1,0,0,0,ninguno,0,0,0
+Totonicapán,Totonicapán,H,42,20.0,121.0,5.14,0,0,1,1,0,ninguno,0,0,0
+Guatemala,San Miguel Petapa,H,41,25.9,205.5,7.65,1,0,1,0,0,parientes_segundo,1,0,0
+Quiché,San Andrés Sajcabajá,H,35,18.2,66.2,4.89,1,0,1,1,0,ninguno,0,0,0
+Santa Rosa,Santa Cruz Naranjo,H,42,26.4,94.2,5.27,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Villa Canales,H,45,25.4,136.0,6.09,0,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,Mixco,H,42,20.3,84.2,5.17,1,0,1,0,0,ninguno,0,0,0
+Petén,La Libertad,M,48,23.6,86.7,4.84,1,1,0,0,0,parientes_segundo,0,0,0
+Jutiapa,Jutiapa,H,47,26.2,113.2,5.46,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Villa Nueva,H,18,26.6,109.7,5.35,1,1,1,0,0,ninguno,0,0,1
+Petén,Flores,H,44,25.1,109.2,6.38,0,0,0,0,0,parientes_segundo,0,0,1
+Suchitepéquez,Río Bravo,M,44,26.2,91.3,5.54,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Malacatancito,H,35,25.8,113.9,5.65,1,1,0,1,0,parientes_segundo,0,0,1
+Escuintla,La Gomera,M,45,23.2,120.7,6.19,0,0,0,0,0,primer_grado,0,0,1
+Guatemala,San Miguel Petapa,H,55,22.8,80.9,5.43,1,0,0,0,0,parientes_segundo,0,0,0
+Guatemala,Santa Catarina Pinula,H,46,20.7,84.2,4.57,1,1,1,1,0,ninguno,0,0,0
+Chimaltenango,San Martín Jilotepeque,M,29,29.4,92.3,5.12,0,0,1,0,0,ninguno,0,0,0
+Chiquimula,Jocotán,H,18,25.1,136.0,5.98,0,1,0,0,0,primer_grado,0,0,1
+Quetzaltenango,San Martín Sacatepéquez,H,23,25.2,116.2,5.85,1,0,0,1,0,ninguno,0,0,1
+Guatemala,Mixco,H,18,20.7,128.3,5.77,0,1,0,0,0,parientes_segundo,0,0,1
+Suchitepéquez,Santo Tomas La Unión,M,41,34.0,102.6,5.35,1,1,1,0,1,parientes_segundo,0,1,1
+Guatemala,Chinautla,M,27,30.0,91.6,5.03,1,1,1,0,0,ninguno,0,0,0
+Baja Verapaz,San Jerónimo,M,54,26.8,112.5,5.93,0,1,1,0,0,ninguno,0,0,1
+Retalhuleu,Champerico,M,29,21.8,98.1,4.8,1,0,1,0,0,parientes_segundo,0,0,0
+Santa Rosa,Nueva Santa Rosa,H,40,18.0,76.6,4.77,0,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,M,59,24.3,93.9,4.58,1,1,0,0,0,ninguno,0,0,0
+Escuintla,Masagua,H,56,25.4,184.4,6.5,1,0,1,0,0,parientes_segundo,1,0,0
+Escuintla,Escuintla,M,26,18.0,158.9,6.51,1,0,1,0,1,parientes_segundo,1,0,0
+Izabal,El Estor,H,37,24.8,93.6,5.34,1,0,0,0,0,ninguno,0,0,0
+Huehuetenango,Nentón,M,40,20.7,124.6,5.67,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,58,30.4,92.0,5.59,1,1,1,0,0,parientes_segundo,0,1,0
+Alta Verapaz,San Miguel Tucurú,H,32,21.3,96.8,5.76,1,1,0,0,0,parientes_segundo,0,0,1
+Huehuetenango,San Mateo Ixtatán,M,61,29.3,102.3,5.36,1,0,1,0,0,primer_grado,0,0,1
+Totonicapán,Momostenango,H,72,23.2,101.4,5.45,1,0,1,0,0,ninguno,0,0,1
+Quetzaltenango,Concepción Chiquirichapa,H,34,26.5,111.1,5.38,1,0,0,0,1,primer_grado,0,0,1
+Huehuetenango,San Sebastián Coatán,M,61,29.9,93.0,5.43,1,0,0,0,0,parientes_segundo,0,0,0
+Chimaltenango,El Tejar,H,30,20.5,128.6,5.44,1,1,0,0,1,parientes_segundo,1,0,0
+Guatemala,Guatemala,M,30,25.4,91.1,5.81,1,0,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,47,21.3,89.8,5.55,1,1,1,0,0,ninguno,0,0,0
+Retalhuleu,Retalhuleu,M,44,20.0,109.7,5.09,1,1,0,0,0,ninguno,0,0,1
+Santa Rosa,Cuilapa,H,56,22.2,101.9,5.1,1,1,0,0,0,ninguno,0,0,1
+Sololá,San Antonio Palopó,M,34,22.0,76.0,5.06,1,1,0,0,0,ninguno,0,0,0
+Totonicapán,Totonicapán,M,24,24.0,104.3,5.3,1,0,0,0,0,primer_grado,0,0,1
+Totonicapán,Totonicapán,H,39,22.7,75.6,5.09,1,1,0,0,0,ninguno,0,0,0
+Suchitepéquez,Santo Domingo Suchitepéquez,H,43,26.5,86.7,4.97,1,0,0,0,0,primer_grado,0,0,0
+Alta Verapaz,Santa María Cahabón,H,47,24.0,84.1,5.59,0,0,1,0,0,ninguno,0,0,0
+Chimaltenango,Santa Cruz Balanyá,M,27,21.1,97.3,5.29,1,0,0,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,H,36,25.8,110.6,6.38,0,0,1,0,0,ninguno,0,0,1
+Jalapa,Jalapa,M,36,23.0,94.7,5.45,1,1,1,0,1,parientes_segundo,0,0,0
+Baja Verapaz,Salamá,M,19,23.5,100.1,4.87,1,1,0,0,0,ninguno,0,0,1
+San Marcos,San Pablo,H,21,18.0,107.9,6.21,0,1,0,0,0,primer_grado,0,0,1
+Petén,Poptún,H,43,25.1,93.2,5.6,1,1,1,1,0,ninguno,0,0,0
+Izabal,Puerto Barrios,M,23,33.2,109.0,5.63,1,0,1,0,0,ninguno,0,1,1
+Chiquimula,Jocotán,H,40,21.2,102.7,5.62,1,1,1,0,0,primer_grado,0,0,1
+Guatemala,Guatemala,M,32,18.5,144.4,5.72,1,1,1,0,0,ninguno,1,0,1
+Chiquimula,Esquipulas,M,45,19.1,132.7,5.3,1,1,1,0,0,parientes_segundo,1,0,0
+San Marcos,San Pedro Sacatepéquez,H,28,26.8,84.5,5.05,0,1,0,0,0,ninguno,0,0,0
+Jutiapa,Jutiapa,H,22,27.6,95.8,5.75,1,0,1,0,0,ninguno,0,0,1
+Quiché,Santa Cruz del Quiché,M,43,23.4,106.5,5.59,1,1,0,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,18,25.2,111.9,6.15,1,0,1,0,0,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,H,46,25.8,78.5,5.42,1,0,0,0,0,parientes_segundo,0,0,0
+Guatemala,Villa Nueva,M,47,28.2,116.7,5.65,0,0,1,1,0,ninguno,0,0,0
+Retalhuleu,Nuevo San Carlos,M,54,23.9,94.1,5.65,1,1,0,0,0,parientes_segundo,0,0,0
+Retalhuleu,San Sebastián,M,43,28.0,148.8,6.75,0,0,1,0,0,primer_grado,1,0,0
+Escuintla,Nueva Concepción,H,62,27.4,96.4,5.25,1,1,0,0,1,ninguno,0,0,0
+Suchitepéquez,San Antonio Suchitepéquez,H,37,24.1,101.0,5.28,1,1,0,0,0,ninguno,0,0,1
+Chimaltenango,San Andrés Itzapa,H,40,30.3,77.8,4.99,1,0,0,1,0,ninguno,0,1,0
+Sololá,Nahualá,H,43,32.7,134.8,5.12,0,0,1,0,0,parientes_segundo,0,1,0
+Baja Verapaz,San Miguel Chicaj,H,44,21.3,92.4,5.3,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,31,19.6,123.4,6.01,1,0,0,0,0,parientes_segundo,0,0,1
+San Marcos,San Pablo,H,27,23.1,104.4,5.47,0,1,1,0,0,ninguno,0,0,0
+El Progreso,San Antonio La Paz,M,49,30.3,99.0,5.44,1,1,1,1,0,parientes_segundo,0,1,0
+Guatemala,Villa Nueva,H,67,23.5,152.4,6.27,1,0,0,0,0,parientes_segundo,1,0,1
+Huehuetenango,Huehuetenango,H,23,31.7,154.7,5.63,0,0,1,0,0,ninguno,0,1,0
+Guatemala,Chuarrancho,H,32,24.8,118.1,6.25,1,0,0,0,0,ninguno,0,0,1
+Quiché,Playa Grande Ixcán,H,28,26.5,120.8,5.58,1,0,0,0,0,ninguno,0,0,1
+San Marcos,San Pedro Sacatepéquez,M,33,32.6,99.8,5.12,1,0,0,0,0,ninguno,0,1,0
+Santa Rosa,Chiquimulilla,M,44,22.8,123.8,6.24,0,0,0,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,39,29.1,106.9,5.81,1,0,0,0,0,parientes_segundo,0,0,1
+Izabal,Los Amates,H,38,28.9,138.7,6.13,0,1,0,0,0,ninguno,0,0,1
+Guatemala,Fraijanes,M,52,26.4,165.1,6.78,0,0,0,0,0,ninguno,1,0,0
+Guatemala,Chinautla,H,54,18.4,110.6,5.13,1,1,1,0,0,ninguno,0,0,1
+Chiquimula,Ipala,M,54,18.7,125.0,5.76,1,0,1,0,0,ninguno,0,0,1
+Suchitepéquez,San Antonio Suchitepéquez,H,62,18.7,152.4,6.74,0,1,0,0,0,primer_grado,1,0,0
+Santa Rosa,Santa Cruz Naranjo,H,45,19.6,102.6,5.15,1,1,1,0,0,ninguno,0,0,1
+Sacatepéquez,Antigua Guatemala,H,36,29.0,94.4,4.89,1,0,1,0,0,ninguno,0,0,0
+Izabal,El Estor,H,34,23.4,101.7,5.4,1,1,0,0,0,ninguno,0,0,1
+Huehuetenango,San Pedro Soloma,H,20,28.7,164.4,6.54,0,1,1,1,0,primer_grado,1,0,0
+Izabal,Los Amates,M,33,18.0,93.0,5.44,1,0,0,0,0,parientes_segundo,0,0,0
+Izabal,Morales,M,27,24.5,92.6,4.72,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Aguacatán,M,45,24.5,96.5,4.5,1,1,1,0,0,parientes_segundo,0,0,0
+Chimaltenango,San Martín Jilotepeque,H,45,24.9,102.9,5.72,1,1,0,0,0,parientes_segundo,0,0,1
+Chimaltenango,San Juan Comalapa,M,37,22.6,120.8,5.34,0,1,1,0,0,parientes_segundo,0,0,0
+Suchitepéquez,Santo Domingo Suchitepéquez,H,18,22.7,94.5,5.03,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,San Mateo Ixtatán,M,40,23.2,125.5,5.04,0,1,1,0,0,parientes_segundo,0,0,0
+Suchitepéquez,Santo Domingo Suchitepéquez,H,56,21.6,98.4,5.67,0,1,1,0,0,parientes_segundo,0,0,0
+Chiquimula,Jocotán,H,60,29.6,98.6,5.44,1,1,1,0,0,ninguno,0,0,0
+Jalapa,Jalapa,M,35,24.5,114.3,5.71,0,1,1,0,0,ninguno,0,0,1
+Escuintla,Palín,H,35,22.1,118.7,5.78,0,0,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,54,19.7,135.8,5.26,0,0,0,0,0,ninguno,0,0,0
+Alta Verapaz,Panzós,M,67,26.1,156.5,6.01,0,1,1,0,0,ninguno,0,0,1
+Chimaltenango,Patzún,H,57,28.4,130.2,5.73,1,1,1,0,0,parientes_segundo,1,0,1
+Sololá,Sololá,M,53,24.8,131.9,5.65,0,0,0,1,0,parientes_segundo,0,0,0
+Guatemala,Mixco,M,52,21.1,131.5,5.81,1,1,1,0,0,ninguno,1,0,1
+Petén,La Libertad,M,40,25.4,60.1,4.71,0,1,1,0,0,ninguno,0,0,0
+Huehuetenango,La Libertad,M,45,19.8,104.6,5.78,1,1,0,1,0,parientes_segundo,0,0,1
+Guatemala,Villa Canales,M,31,30.9,102.1,4.86,1,1,1,0,0,ninguno,0,1,1
+Izabal,Morales,M,40,30.5,120.1,5.7,0,0,0,0,0,ninguno,0,1,0
+Escuintla,Escuintla,M,61,25.3,157.7,6.63,1,0,0,0,0,parientes_segundo,1,0,0
+Zacapa,Gualán,M,50,24.7,114.6,5.28,1,0,0,0,0,ninguno,0,0,1
+San Marcos,Ixchiguán,H,46,24.1,94.6,5.18,0,1,0,0,0,ninguno,0,0,0
+Quiché,Santa María Nebaj,H,62,20.9,108.7,5.66,0,1,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,Nentón,M,29,24.6,107.3,5.48,1,1,0,0,0,parientes_segundo,0,0,1
+Chiquimula,Chiquimula,H,35,27.4,91.7,5.43,0,1,1,0,0,ninguno,0,0,0
+Sololá,Sololá,H,48,23.8,60.0,4.65,0,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Mixco,H,43,25.5,96.9,5.18,0,0,0,0,0,primer_grado,0,0,0
+Alta Verapaz,San Pedro Carchá,M,24,21.6,118.3,5.26,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Mixco,H,44,25.9,102.0,5.46,1,0,1,1,0,parientes_segundo,0,0,1
+Sacatepéquez,Santiago Sacatepéquez,M,22,20.5,109.9,5.55,0,1,1,0,0,ninguno,0,0,0
+Petén,San Francisco,M,65,29.6,100.5,5.0,0,1,1,0,0,ninguno,0,0,0
+Quiché,Zacualpa,M,18,25.6,90.4,5.37,1,0,1,0,0,ninguno,0,0,0
+Sacatepéquez,Santiago Sacatepéquez,H,63,23.6,100.1,5.79,1,0,0,1,0,ninguno,0,0,1
+Escuintla,San José,M,75,25.9,99.7,5.1,1,1,1,0,1,ninguno,0,0,0
+Suchitepéquez,Chicacao,M,36,22.7,92.1,4.94,0,1,0,0,0,parientes_segundo,0,0,0
+Huehuetenango,Chiantla,H,57,32.0,110.7,5.27,0,1,0,0,0,ninguno,0,1,0
+Quetzaltenango,Cantel,M,27,22.5,141.5,5.5,1,1,0,0,0,primer_grado,1,0,0
+Alta Verapaz,Chisec,H,39,24.5,101.1,6.06,1,1,1,0,0,ninguno,0,0,1
+Zacapa,San Diego,M,27,29.0,110.0,5.36,1,1,0,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,H,40,20.6,116.2,5.33,0,0,0,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,M,69,22.6,78.2,4.55,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Jacaltenango,M,61,25.7,110.1,5.39,1,0,0,0,1,parientes_segundo,0,0,1
+Chimaltenango,San Martín Jilotepeque,H,20,23.0,113.5,5.34,1,0,0,0,0,parientes_segundo,0,0,1
+Chiquimula,Chiquimula,M,29,20.3,251.2,8.56,0,1,1,1,0,ninguno,1,0,0
+Petén,Sayaxché,H,37,22.4,100.7,4.92,1,1,0,1,0,ninguno,0,0,1
+Guatemala,Santa Catarina Pinula,M,77,24.4,100.9,4.82,1,1,1,0,1,ninguno,0,0,1
+Suchitepéquez,Chicacao,M,73,29.4,118.3,5.86,1,0,0,1,0,ninguno,0,0,1
+Guatemala,Mixco,H,25,26.1,101.6,5.33,0,0,1,0,0,ninguno,0,0,0
+Quiché,San Miguel Uspantán,H,50,23.4,92.6,5.13,1,0,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,La Democracia,M,27,22.8,95.1,5.45,1,1,1,1,0,ninguno,0,0,0
+Quetzaltenango,La Esperanza,H,24,29.7,102.0,5.42,1,1,1,0,0,ninguno,0,0,1
+Petén,Dolores,M,31,30.4,101.3,5.35,1,1,0,0,0,parientes_segundo,0,1,1
+Huehuetenango,San Antonio Huista,M,40,19.5,264.2,7.8,0,1,1,0,0,primer_grado,1,0,0
+Suchitepéquez,San Pablo Jocopilas,M,63,29.4,134.7,5.38,0,0,0,0,0,ninguno,0,0,0
+Guatemala,Mixco,H,18,23.8,102.2,5.13,1,1,1,0,0,ninguno,0,0,1
+El Progreso,San Agustín Acasaguastlán,M,68,22.1,111.0,5.16,0,1,0,0,0,ninguno,0,0,0
+Quetzaltenango,San Francisco La Unión,M,44,18.0,101.3,5.46,1,1,1,0,0,parientes_segundo,0,0,1
+San Marcos,San Pablo,H,18,22.0,94.3,4.61,0,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,San Cristóbal Verapaz,H,47,27.2,104.0,5.26,1,0,1,0,0,ninguno,0,0,1
+Huehuetenango,Huehuetenango,H,27,22.5,102.9,5.33,1,1,0,0,0,ninguno,0,0,1
+Santa Rosa,Taxisco,H,43,21.7,89.8,5.14,0,0,0,0,0,primer_grado,0,0,0
+Quiché,Santo Tomás Chichicastenango,M,23,28.1,106.2,5.59,0,0,0,0,0,ninguno,0,0,0
+Zacapa,Río Hondo,H,50,23.8,130.0,5.77,0,0,1,0,0,parientes_segundo,0,0,1
+Izabal,Morales,M,34,25.4,84.8,4.83,1,0,1,0,0,ninguno,0,0,0
+Quetzaltenango,La Esperanza,H,56,27.5,95.2,5.69,0,0,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,54,26.7,120.7,5.6,0,0,1,0,0,ninguno,0,0,0
+Suchitepéquez,San Lorenzo,H,52,23.6,109.6,6.01,1,1,0,0,1,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,M,45,18.0,103.3,5.29,1,1,1,0,0,ninguno,0,0,1
+Quiché,Santa María Nebaj,M,35,21.9,113.6,5.58,1,1,1,1,0,ninguno,0,0,1
+Guatemala,Villa Canales,H,52,25.1,107.9,5.43,1,1,0,1,0,ninguno,0,0,1
+Jalapa,San Luis Jilotepeque,M,41,22.2,111.7,5.63,0,1,1,0,0,ninguno,0,0,0
+Quiché,San Antonio Ilotenango,H,54,23.6,94.7,5.1,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Santa Cruz Barillas,H,61,20.1,110.0,5.55,1,1,1,0,0,ninguno,0,0,1
+Sololá,Santa Catarina Ixtahuacán,H,22,25.2,85.8,5.62,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Villa Nueva,M,41,27.4,145.9,6.53,0,0,1,0,0,ninguno,1,0,0
+Quetzaltenango,Coatepeque,M,53,18.0,94.7,5.61,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Mixco,M,48,21.7,175.3,6.23,0,0,1,0,0,primer_grado,0,0,1
+Guatemala,Villa Nueva,H,18,18.0,88.6,4.72,1,1,0,0,0,parientes_segundo,0,0,0
+Huehuetenango,Chiantla,H,21,26.5,108.8,5.57,1,0,0,0,0,ninguno,0,0,1
+Chimaltenango,San Juan Comalapa,M,41,19.7,141.1,6.35,0,0,0,1,0,primer_grado,0,0,1
+Baja Verapaz,Rabinal,H,37,20.2,111.4,5.36,1,1,0,0,0,primer_grado,0,0,1
+Quetzaltenango,Quetzaltenango,M,56,25.5,117.0,5.4,0,1,1,1,0,ninguno,0,0,0
+Quetzaltenango,Flores Costa Cuca,M,55,18.0,94.0,5.72,1,1,1,0,0,ninguno,0,0,1
+Quetzaltenango,Quetzaltenango,M,31,27.1,106.7,5.7,1,1,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,Cobán,M,41,19.5,111.5,5.92,1,1,0,0,0,primer_grado,0,0,1
+Guatemala,Mixco,M,60,25.6,275.9,8.35,0,0,0,1,0,parientes_segundo,1,0,0
+Escuintla,La Gomera,H,68,21.8,94.7,5.06,1,1,1,0,0,parientes_segundo,0,0,0
+Sacatepéquez,Antigua Guatemala,M,62,23.7,103.9,5.74,1,0,1,0,0,parientes_segundo,0,0,1
+San Marcos,Tacaná,M,26,19.4,96.3,5.18,1,1,1,0,0,primer_grado,0,0,0
+Guatemala,Fraijanes,H,25,21.5,97.4,5.08,0,0,1,0,0,ninguno,0,0,0
+Quetzaltenango,Quetzaltenango,M,38,23.4,123.3,5.44,0,1,0,0,0,ninguno,0,0,0
+Chimaltenango,San Martín Jilotepeque,H,47,20.8,123.9,5.59,0,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,M,37,23.2,102.3,5.69,1,1,1,0,0,ninguno,0,0,1
+Chimaltenango,Tecpán Guatemala,M,43,23.7,86.6,4.57,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,41,21.0,102.9,5.61,0,0,1,0,0,ninguno,0,0,0
+Quetzaltenango,Salcajá,M,52,28.6,89.0,4.89,0,1,1,0,0,ninguno,0,0,0
+Sololá,Santa Clara La Laguna,M,53,26.5,119.6,5.62,0,1,0,0,0,ninguno,0,0,0
+Escuintla,Nueva Concepción,H,50,22.8,153.1,6.25,0,0,1,0,0,ninguno,0,0,1
+Izabal,Puerto Barrios,H,39,27.0,111.1,5.46,0,0,0,1,0,ninguno,0,0,0
+Quiché,Joyabaj,H,54,19.2,96.1,5.17,1,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,Santo Domingo Suchitepéquez,M,47,18.0,113.6,5.43,1,1,1,0,0,ninguno,0,0,1
+Petén,Las Cruces,H,18,22.1,82.7,4.83,0,1,1,0,0,primer_grado,0,0,0
+Guatemala,Guatemala,H,40,20.8,116.4,6.1,1,1,1,0,0,parientes_segundo,0,0,1
+Petén,San Luis,M,40,22.7,90.0,5.17,1,1,1,0,0,primer_grado,0,0,0
+Guatemala,Mixco,H,33,28.7,109.5,5.47,1,0,1,0,0,ninguno,0,0,1
+Totonicapán,Santa María Chiquimula,H,79,25.7,103.5,5.18,1,0,0,0,0,ninguno,0,0,1
+Guatemala,Villa Canales,H,39,27.2,114.6,5.46,0,0,0,0,0,parientes_segundo,0,0,0
+Quetzaltenango,San Martín Sacatepéquez,H,40,25.1,98.5,5.09,0,1,0,0,0,parientes_segundo,0,0,0
+Alta Verapaz,Fray Bartolomé de Las Casas,M,37,20.6,100.2,5.61,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Villa Canales,H,38,25.7,93.4,4.96,1,0,0,0,0,parientes_segundo,0,0,0
+Santa Rosa,Chiquimulilla,H,51,26.0,203.3,6.41,1,1,0,0,0,parientes_segundo,1,0,0
+Petén,Las Cruces,M,68,18.4,82.7,5.05,0,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Concepción Huista,M,37,36.2,97.2,5.19,1,1,1,0,0,ninguno,0,1,0
+Suchitepéquez,Río Bravo,M,61,24.0,112.5,5.36,1,1,1,0,0,ninguno,0,0,1
+San Marcos,Sibinal,M,36,28.9,100.5,5.67,1,0,0,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,48,25.2,102.1,4.5,1,1,1,0,0,parientes_segundo,0,0,1
+Jalapa,Jalapa,H,55,26.2,111.0,6.09,1,1,1,0,1,ninguno,0,0,1
+Huehuetenango,San Pedro Soloma,M,30,27.2,103.7,5.78,0,1,0,0,0,parientes_segundo,0,0,1
+Petén,Sayaxché,M,57,26.6,115.6,5.4,1,1,1,1,0,parientes_segundo,0,0,1
+Guatemala,Mixco,H,45,26.6,92.1,5.04,1,0,0,0,0,primer_grado,0,0,0
+Guatemala,Chinautla,H,53,23.7,84.5,5.24,1,1,0,0,0,ninguno,0,0,0
+Sololá,Santa María Visitación,H,59,27.1,112.7,5.75,1,0,0,0,0,ninguno,0,0,1
+Suchitepéquez,Chicacao,M,25,25.2,96.4,5.05,1,1,0,0,0,ninguno,0,0,0
+San Marcos,San Miguel Ixtahuacán,M,49,18.0,123.3,5.19,0,1,1,0,0,parientes_segundo,0,0,0
+Totonicapán,Totonicapán,M,18,23.4,114.2,6.34,1,0,1,1,0,ninguno,0,0,1
+Quiché,Santo Tomás Chichicastenango,H,59,21.6,133.1,6.27,0,1,0,1,0,parientes_segundo,0,0,1
+Retalhuleu,Retalhuleu,H,53,30.9,103.9,5.47,1,0,0,0,0,ninguno,0,1,1
+Retalhuleu,Retalhuleu,H,57,21.7,131.7,5.97,0,1,1,0,0,ninguno,0,0,1
+Huehuetenango,San Mateo Ixtatán,M,36,26.2,87.4,5.33,1,0,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,Huehuetenango,M,44,27.1,98.9,5.58,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Chinautla,M,31,22.6,84.0,4.5,1,1,1,0,0,ninguno,0,0,0
+Quetzaltenango,Coatepeque,M,44,26.9,129.9,5.75,1,0,1,0,0,parientes_segundo,1,0,1
+Guatemala,Guatemala,M,36,26.6,95.6,5.1,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,53,23.7,127.0,5.77,0,1,0,0,0,parientes_segundo,0,0,1
+Jutiapa,Jutiapa,H,55,25.5,111.0,5.81,1,0,0,0,1,ninguno,0,0,1
+Guatemala,Villa Nueva,H,44,30.8,114.8,4.98,0,0,1,0,0,ninguno,0,1,0
+Escuintla,Santa Lucía Cotzumalguapa,H,29,25.9,120.7,5.24,0,0,1,0,0,ninguno,0,0,0
+San Marcos,El Tumbador,H,40,24.2,88.5,4.89,1,0,1,0,0,ninguno,0,0,0
+San Marcos,Tacaná,H,28,27.8,155.7,6.4,0,0,1,0,0,parientes_segundo,0,0,1
+Chiquimula,Olopa,H,31,18.0,155.9,6.64,1,0,1,0,0,ninguno,1,0,0
+Alta Verapaz,Chisec,M,36,18.0,86.2,5.66,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Mixco,H,25,23.2,92.0,5.1,1,1,1,0,0,ninguno,0,0,0
+Sacatepéquez,Sumpango,M,19,26.2,111.8,5.84,0,1,1,0,0,ninguno,0,0,1
+San Marcos,San Marcos,M,30,24.0,161.4,6.69,1,0,1,0,0,parientes_segundo,1,0,0
+Chimaltenango,Tecpán Guatemala,M,20,29.6,72.1,5.03,1,0,1,0,0,ninguno,0,0,0
+Retalhuleu,Santa Cruz Muluá,M,25,18.8,83.4,5.03,1,1,1,0,0,parientes_segundo,0,0,0
+Chimaltenango,Patzún,H,46,30.4,95.1,5.11,1,1,0,1,0,parientes_segundo,0,1,0
+Guatemala,Santa Catarina Pinula,M,73,21.6,102.8,5.02,1,1,1,0,0,ninguno,0,0,1
+Zacapa,Zacapa,H,66,24.9,98.5,4.92,1,0,1,0,0,parientes_segundo,0,0,0
+Escuintla,Escuintla,M,21,27.3,90.1,5.28,0,0,1,0,0,ninguno,0,0,0
+Chiquimula,Chiquimula,H,42,27.1,84.3,5.04,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Villa Nueva,H,57,25.6,100.5,5.2,1,0,0,0,0,ninguno,0,0,1
+Petén,San Benito,M,41,33.5,93.7,5.46,0,0,0,0,1,ninguno,0,1,0
+Suchitepéquez,Patulul,M,39,22.4,99.1,5.25,0,0,1,0,0,ninguno,0,0,0
+Totonicapán,Totonicapán,H,56,26.9,86.2,4.77,1,1,0,0,0,ninguno,0,0,0
+Alta Verapaz,Santa María Cahabón,M,47,30.7,126.4,5.72,1,0,0,0,0,parientes_segundo,1,1,1
+Chimaltenango,Santa Cruz Balanyá,H,52,30.0,102.2,5.67,1,0,1,1,1,ninguno,0,1,1
+Sacatepéquez,Santa Lucía Milpas Altas,M,59,19.5,135.2,5.62,0,0,0,0,0,primer_grado,0,0,0
+Guatemala,Guatemala,H,30,20.4,97.8,5.37,1,1,1,0,0,ninguno,0,0,0
+Santa Rosa,Pueblo Nuevo Viñas,H,53,27.9,104.4,5.4,1,0,0,0,0,parientes_segundo,0,0,1
+Quetzaltenango,Quetzaltenango,H,32,24.8,93.8,4.96,1,0,1,0,0,ninguno,0,0,0
+Chimaltenango,El Tejar,H,22,21.3,91.7,5.09,1,1,1,0,0,ninguno,0,0,0
+San Marcos,Pajapita,H,46,20.4,94.1,4.68,1,1,0,0,0,ninguno,0,0,0
+El Progreso,San Agustín Acasaguastlán,H,29,28.9,273.6,8.5,0,0,0,0,1,primer_grado,1,0,0
+Guatemala,Villa Nueva,H,36,21.4,120.6,5.23,1,0,1,0,0,primer_grado,0,0,1
+Jalapa,Jalapa,H,43,28.7,112.7,5.94,1,1,0,0,0,ninguno,0,0,1
+Huehuetenango,Santa Bárbara,M,30,27.4,129.4,5.84,0,1,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,San Mateo,H,46,23.9,87.4,4.91,1,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Concepción Chiquirichapa,M,60,20.7,97.3,5.7,1,0,0,0,0,ninguno,0,0,0
+Zacapa,Río Hondo,M,37,25.9,102.8,5.03,1,0,1,0,0,ninguno,0,0,1
+Zacapa,Zacapa,H,51,20.0,129.9,5.62,0,1,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,Todos Santos Cuchumatán,M,52,29.2,85.4,4.5,1,1,0,0,0,parientes_segundo,0,0,0
+Baja Verapaz,Salamá,H,59,25.4,128.4,6.31,0,1,1,0,0,ninguno,0,0,1
+Quiché,San Miguel Uspantán,H,39,21.3,79.1,5.62,1,1,1,0,0,ninguno,0,0,0
+Totonicapán,Santa María Chiquimula,M,51,31.2,89.0,4.56,1,0,1,1,0,ninguno,0,1,0
+Guatemala,Mixco,M,51,25.3,139.4,5.76,1,1,0,0,0,primer_grado,1,0,1
+Huehuetenango,La Democracia,M,52,18.4,102.6,5.41,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,H,60,23.8,91.6,5.01,1,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,M,59,28.9,90.6,5.16,0,1,0,0,0,ninguno,0,0,0
+Quetzaltenango,Quetzaltenango,M,56,21.3,92.7,5.17,1,0,1,0,0,parientes_segundo,0,0,0
+Guatemala,San José Pinula,H,40,28.5,114.2,5.74,1,0,1,0,0,parientes_segundo,0,0,1
+Sacatepéquez,San Lucas Sacatepéquez,H,41,22.0,111.0,5.2,0,0,0,0,0,ninguno,0,0,0
+San Marcos,Pajapita,M,52,24.7,104.1,5.48,1,1,0,0,0,ninguno,0,0,1
+San Marcos,La Blanca,H,47,18.0,86.9,4.71,1,0,1,0,1,parientes_segundo,0,0,0
+Guatemala,Villa Nueva,M,22,26.3,94.1,5.09,1,1,0,1,0,ninguno,0,0,0
+Guatemala,Mixco,M,27,25.1,95.5,4.65,1,0,0,0,0,ninguno,0,0,0
+Quiché,Santo Tomás Chichicastenango,M,46,19.8,154.1,6.17,0,0,1,0,0,primer_grado,0,0,1
+San Marcos,Catarina,M,51,19.6,102.8,5.19,0,1,0,0,0,ninguno,0,0,0
+Huehuetenango,San Pedro Soloma,M,48,27.8,79.9,5.31,1,0,0,0,0,ninguno,0,0,0
+Santa Rosa,Taxisco,H,80,29.8,107.2,5.45,0,1,0,1,0,ninguno,0,0,0
+Chimaltenango,Tecpán Guatemala,H,18,22.4,102.5,5.43,1,0,0,0,0,parientes_segundo,0,0,1
+Santa Rosa,Guazacapán,H,34,26.8,100.4,5.34,0,1,0,0,0,parientes_segundo,0,0,0
+Baja Verapaz,Salamá,H,62,25.4,135.3,5.23,0,1,0,0,0,ninguno,0,0,0
+Chiquimula,Chiquimula,H,45,20.3,98.2,4.61,1,1,0,0,0,parientes_segundo,0,0,0
+Izabal,Morales,H,68,19.3,110.9,5.43,1,1,0,0,0,primer_grado,0,0,1
+Alta Verapaz,Santa Cruz Verapaz,H,66,24.0,109.7,5.61,0,1,0,0,1,parientes_segundo,0,0,0
+Alta Verapaz,San Pedro Carchá,H,52,24.0,97.3,5.21,1,1,0,0,0,ninguno,0,0,0
+Alta Verapaz,Chahal,H,55,25.3,147.9,5.9,1,0,0,1,0,ninguno,1,0,1
+Huehuetenango,Chiantla,M,69,29.2,141.9,6.01,1,1,1,1,1,primer_grado,1,0,1
+Retalhuleu,Santa Cruz Muluá,H,46,20.7,103.0,5.28,1,1,1,0,0,ninguno,0,0,1
+Alta Verapaz,San Agustín Lanquín,M,42,27.0,83.5,5.32,1,0,1,0,0,ninguno,0,0,0
+Quetzaltenango,Concepción Chiquirichapa,M,48,24.1,93.1,5.47,1,0,1,0,0,ninguno,0,0,0
+San Marcos,Malacatán,H,45,21.9,113.9,5.4,0,1,0,0,0,parientes_segundo,0,0,0
+Chiquimula,Olopa,M,18,27.3,82.2,5.0,1,1,0,0,0,ninguno,0,0,0
+Chiquimula,Camotán,M,40,23.4,92.5,5.3,1,0,0,0,0,ninguno,0,0,0
+San Marcos,Tacaná,M,52,26.9,109.8,5.67,1,0,1,0,0,parientes_segundo,0,0,1
+San Marcos,Malacatán,H,67,24.3,91.8,5.77,1,1,0,0,1,ninguno,0,0,1
+Izabal,Puerto Barrios,H,45,26.8,81.3,4.99,1,0,1,1,0,ninguno,0,0,0
+San Marcos,Ixchiguán,H,57,19.8,88.2,5.54,1,1,1,0,0,ninguno,0,0,0
+Baja Verapaz,Rabinal,M,36,18.0,78.9,4.55,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Santa Catarina Pinula,M,30,27.1,82.0,4.79,1,0,1,0,0,primer_grado,0,0,0
+Quiché,Santa María Nebaj,M,42,23.5,101.7,4.62,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,52,37.3,80.5,5.04,1,0,0,1,0,parientes_segundo,0,1,0
+Quiché,Zacualpa,M,18,27.0,114.0,5.82,0,1,1,0,0,ninguno,0,0,1
+Huehuetenango,Santa Cruz Barillas,M,48,23.1,98.1,4.5,1,1,1,0,0,ninguno,0,0,0
+Quiché,Santo Tomás Chichicastenango,H,56,31.3,91.5,5.25,0,1,1,0,0,ninguno,0,1,0
+Huehuetenango,La Libertad,M,27,19.9,95.3,5.47,1,1,1,0,0,ninguno,0,0,0
+Guatemala,San Juan Sacatepéquez,H,29,22.3,89.7,5.35,1,1,0,0,0,ninguno,0,0,0
+Escuintla,Santa Lucía Cotzumalguapa,H,52,23.9,95.2,4.83,1,0,0,0,0,ninguno,0,0,0
+Escuintla,Palín,H,26,25.8,97.3,5.56,1,0,1,1,0,primer_grado,0,0,0
+Quiché,Zacualpa,M,49,18.4,85.6,5.08,1,0,1,0,0,ninguno,0,0,0
+Chimaltenango,Patzún,H,54,20.7,112.0,5.76,0,1,1,0,1,primer_grado,0,0,1
+Baja Verapaz,Granados,H,45,20.5,123.3,5.71,0,1,0,0,0,ninguno,0,0,1
+El Progreso,San Agustín Acasaguastlán,H,37,18.0,103.4,5.53,1,0,1,0,0,ninguno,0,0,1
+El Progreso,San Agustín Acasaguastlán,H,44,31.0,129.1,6.25,0,1,1,0,1,parientes_segundo,0,1,1
+San Marcos,Malacatán,H,38,28.7,88.0,5.05,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Villa Canales,M,18,29.2,91.1,5.28,1,1,1,0,0,ninguno,0,0,0
+Zacapa,La Unión,M,48,22.2,122.3,6.18,0,1,1,0,0,ninguno,0,0,1
+Chimaltenango,Santa Apolonia,H,30,26.2,89.9,5.11,1,0,1,0,0,ninguno,0,0,0
+Quetzaltenango,El Palmar,H,18,18.0,101.9,4.98,1,0,0,0,0,parientes_segundo,0,0,1
+Huehuetenango,Cuilco,H,44,29.6,100.4,5.58,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Santa Catarina Pinula,H,36,27.1,68.8,5.28,1,0,1,0,0,primer_grado,0,0,0
+Santa Rosa,Chiquimulilla,M,36,25.2,97.5,5.75,1,1,1,0,0,ninguno,0,0,1
+Totonicapán,Santa María Chiquimula,M,42,27.2,77.6,5.19,1,0,1,0,0,ninguno,0,0,0
+Santa Rosa,Chiquimulilla,M,27,21.7,91.6,4.5,1,0,0,0,0,parientes_segundo,0,0,0
+Escuintla,Escuintla,H,53,21.8,160.8,6.21,0,0,0,0,0,ninguno,0,0,1
+Escuintla,Santa Lucía Cotzumalguapa,M,52,23.8,136.5,5.79,0,1,1,0,1,primer_grado,0,0,1
+Quetzaltenango,Flores Costa Cuca,H,42,27.7,93.9,5.25,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,H,55,24.2,91.5,5.78,1,0,0,0,0,ninguno,0,0,1
+Quiché,Santa Cruz del Quiché,M,37,23.0,116.2,5.25,1,1,0,0,0,ninguno,0,0,1
+Jalapa,San Pedro Pinula,M,58,24.8,121.8,6.52,1,1,1,1,0,parientes_segundo,1,0,1
+Jalapa,Jalapa,M,33,20.0,100.0,5.21,1,1,1,0,0,ninguno,0,0,1
+San Marcos,Malacatán,M,63,25.5,102.2,5.11,1,1,1,0,0,ninguno,0,0,1
+Quiché,Playa Grande Ixcán,H,38,20.2,89.3,5.44,0,1,0,0,0,ninguno,0,0,0
+Alta Verapaz,Fray Bartolomé de Las Casas,M,18,19.4,87.3,5.43,1,1,1,1,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,H,60,23.9,86.9,5.33,1,1,1,0,0,ninguno,0,0,0
+Petén,Flores,H,23,20.8,97.8,5.03,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,San Pedro Necta,H,36,24.6,82.7,5.2,0,0,1,0,0,primer_grado,0,0,0
+Guatemala,Guatemala,H,50,23.3,94.6,4.88,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Villa Nueva,H,26,28.6,111.1,5.26,0,1,0,0,0,primer_grado,0,0,0
+Retalhuleu,Nuevo San Carlos,H,29,25.2,130.0,5.85,0,1,1,0,0,parientes_segundo,0,0,1
+San Marcos,Malacatán,M,41,27.5,79.6,4.69,1,1,0,0,0,ninguno,0,0,0
+Jalapa,San Luis Jilotepeque,M,42,22.8,90.2,5.53,1,0,0,0,0,ninguno,0,0,0
+Guatemala,San Pedro Sacatepéquez,M,18,27.1,120.0,5.5,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,39,21.6,108.5,5.42,1,1,0,1,0,parientes_segundo,0,0,1
+Izabal,El Estor,M,67,21.6,79.9,4.67,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,55,19.9,91.6,5.55,1,1,0,0,0,primer_grado,0,0,0
+Jalapa,San Pedro Pinula,H,32,25.0,116.5,5.4,0,1,0,0,0,ninguno,0,0,0
+Quetzaltenango,San Carlos Sija,H,23,18.3,89.1,5.54,1,1,1,0,0,parientes_segundo,0,0,0
+Alta Verapaz,Santa Cruz Verapaz,H,46,28.6,115.1,5.98,1,1,1,1,0,ninguno,0,0,1
+Alta Verapaz,Chahal,H,28,18.0,89.6,5.0,1,1,1,0,0,ninguno,0,0,0
+Escuintla,San José,M,54,18.0,90.2,5.17,1,1,1,0,0,parientes_segundo,0,0,0
+Sololá,Nahualá,M,40,22.2,84.7,4.9,1,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Coatepeque,M,37,28.4,95.1,5.44,1,1,1,0,0,ninguno,0,0,0
+Chiquimula,San Juan Ermita,H,78,20.3,119.3,5.62,1,1,0,1,1,parientes_segundo,0,0,1
+Santa Rosa,Santa Rosa de Lima,M,19,29.9,97.7,5.15,1,1,1,0,1,ninguno,0,0,0
+Huehuetenango,Nentón,M,42,22.9,86.1,5.11,1,1,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,San Ildefonso Ixtahuacán,H,34,20.1,122.2,5.19,0,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,Río Bravo,M,58,29.6,103.4,5.37,1,1,1,0,0,ninguno,0,0,1
+Alta Verapaz,San Pedro Carchá,H,18,26.3,85.5,5.31,0,1,0,0,0,parientes_segundo,0,0,0
+Escuintla,San Vicente Pacaya,H,28,27.7,104.9,5.48,1,0,1,0,0,ninguno,0,0,1
+Jutiapa,Jutiapa,H,42,22.3,142.2,6.43,0,0,1,0,0,ninguno,0,0,0
+Escuintla,La Democracia,M,20,24.4,90.2,5.03,1,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,San Juan Olintepeque,H,53,25.6,97.7,5.14,1,1,1,0,0,parientes_segundo,0,0,0
+Escuintla,San José,H,54,23.9,103.5,5.01,1,0,0,1,0,parientes_segundo,0,0,1
+Baja Verapaz,San Miguel Chicaj,H,24,26.5,99.7,5.19,0,0,0,0,0,ninguno,0,0,0
+Escuintla,Palín,M,38,30.0,91.7,5.88,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,H,43,25.1,97.4,5.39,1,1,0,0,0,parientes_segundo,0,0,0
+El Progreso,San Agustín Acasaguastlán,H,59,18.0,70.5,4.6,0,1,1,0,0,ninguno,0,0,0
+Chimaltenango,San Pedro Yepocapa,H,18,27.0,92.9,4.86,1,0,0,0,0,ninguno,0,0,0
+San Marcos,Tacaná,M,32,20.2,109.6,4.95,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,23,21.8,107.4,5.18,0,1,1,0,0,ninguno,0,0,0
+Guatemala,San Juan Sacatepéquez,M,43,23.7,96.2,5.54,1,1,0,1,0,primer_grado,0,0,0
+Alta Verapaz,San Pedro Carchá,H,31,20.0,71.0,4.67,0,1,0,0,0,ninguno,0,0,0
+Guatemala,San Juan Sacatepéquez,H,44,27.9,134.0,5.62,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,41,34.2,138.0,5.73,0,0,0,0,0,primer_grado,0,1,1
+Petén,Las Cruces,H,37,30.5,112.5,5.79,0,0,0,0,0,primer_grado,0,1,1
+Escuintla,Nueva Concepción,M,64,25.2,95.1,5.22,1,1,1,0,0,ninguno,0,0,0
+Santa Rosa,Santa María Ixhuatán,M,18,26.6,90.4,4.95,1,1,0,0,0,primer_grado,0,0,0
+Suchitepéquez,Mazatenango,H,65,30.4,99.3,5.22,1,0,0,0,0,ninguno,0,1,0
+Baja Verapaz,San Miguel Chicaj,M,27,24.4,82.8,5.8,0,1,1,0,0,parientes_segundo,0,0,1
+Chimaltenango,Chimaltenango,M,28,27.0,89.8,5.58,1,1,1,0,0,ninguno,0,0,0
+Chimaltenango,Patzicía,H,51,21.6,227.7,8.15,0,1,0,0,0,ninguno,1,0,0
+Petén,San Benito,H,52,18.7,97.4,4.68,1,0,0,0,0,ninguno,0,0,0
+Chimaltenango,San José Poaquil,H,41,25.4,103.2,5.34,1,0,1,0,0,parientes_segundo,0,0,1
+San Marcos,San Pedro Sacatepéquez,M,32,18.7,88.2,4.9,1,0,1,0,0,ninguno,0,0,0
+Retalhuleu,Champerico,H,37,26.4,116.8,5.83,0,0,1,0,0,ninguno,0,0,1
+San Marcos,La Blanca,H,33,19.6,96.3,5.64,1,1,0,0,0,parientes_segundo,0,0,0
+Izabal,Livingston,M,19,21.3,96.8,5.4,1,1,0,0,0,ninguno,0,0,0
+Zacapa,Zacapa,H,58,20.1,98.6,5.01,1,1,1,0,0,primer_grado,0,0,0
+Alta Verapaz,San Miguel Tucurú,H,57,18.4,77.9,4.71,1,0,0,0,0,ninguno,0,0,0
+Guatemala,Villa Canales,M,36,29.0,143.5,6.34,0,1,0,1,0,ninguno,0,0,1
+Guatemala,Mixco,H,65,21.8,85.8,5.34,1,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,San Miguel Panán,H,52,21.9,81.3,5.05,1,0,1,0,0,ninguno,0,0,0
+Jutiapa,El Progreso,H,30,19.2,95.3,5.3,1,1,0,0,0,ninguno,0,0,0
+San Marcos,Comitancillo,H,21,24.5,86.0,5.11,1,1,1,0,0,ninguno,0,0,0
+Chiquimula,San Jacinto,H,52,22.4,90.0,5.25,1,1,1,0,0,parientes_segundo,0,0,0
+Totonicapán,Totonicapán,M,37,25.7,83.1,5.29,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Santa Ana Huista,M,31,21.0,91.0,5.4,1,0,0,0,0,ninguno,0,0,0
+Huehuetenango,San Rafael Petzal,H,60,28.1,83.8,5.06,1,1,1,0,1,parientes_segundo,0,0,0
+Totonicapán,San Francisco El Alto,M,55,26.8,102.6,5.37,1,0,0,1,0,ninguno,0,0,1
+Guatemala,San Pedro Ayampuc,M,18,18.0,118.6,5.64,0,0,0,0,0,parientes_segundo,0,0,0
+Guatemala,Villa Canales,M,26,26.4,99.8,5.06,1,0,1,0,0,primer_grado,0,0,0
+Jutiapa,Jutiapa,M,40,27.8,96.5,5.0,1,0,1,0,0,ninguno,0,0,0
+Chimaltenango,San Martín Jilotepeque,M,72,18.0,92.0,5.39,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Mixco,M,61,21.7,131.3,5.65,0,0,0,1,0,primer_grado,0,0,0
+Escuintla,Guanagazapa,H,52,20.7,167.7,6.84,1,0,1,0,0,parientes_segundo,1,0,0
+Chimaltenango,Acatenango,M,48,32.8,101.3,5.34,0,0,0,1,1,primer_grado,0,1,0
+San Marcos,Tejutla,H,54,32.4,94.3,5.52,0,1,0,0,0,ninguno,0,1,0
+Jutiapa,Jutiapa,H,32,24.7,108.7,5.72,0,0,0,0,0,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,M,34,30.9,75.3,5.19,0,0,0,0,1,ninguno,0,1,0
+Guatemala,Villa Nueva,H,18,22.5,104.0,5.25,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,H,43,23.4,225.8,7.75,0,0,1,0,0,primer_grado,1,0,0
+Petén,Sayaxché,H,56,18.9,150.8,6.51,0,1,1,0,0,ninguno,1,0,0
+Suchitepéquez,Cuyotenango,H,56,23.0,172.7,6.1,1,1,0,0,0,primer_grado,1,0,1
+Suchitepéquez,Patulul,M,40,23.5,74.6,5.48,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Santa Catarina Pinula,M,65,29.7,112.5,6.36,0,0,0,0,0,primer_grado,0,0,1
+Guatemala,Mixco,H,50,26.7,90.4,5.5,1,0,1,0,0,primer_grado,0,0,0
+Huehuetenango,Huehuetenango,H,21,22.5,125.6,6.08,0,1,0,0,0,ninguno,0,0,1
+Jutiapa,Agua Blanca,H,50,24.4,87.4,5.32,1,0,1,1,0,primer_grado,0,0,0
+Huehuetenango,La Democracia,H,58,23.7,101.7,5.26,0,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Huitán,M,33,27.0,97.5,5.26,1,1,1,0,0,ninguno,0,0,0
+Jalapa,Jalapa,M,55,18.0,121.4,6.06,0,0,0,0,0,parientes_segundo,0,0,1
+Guatemala,Mixco,M,33,24.2,101.2,5.02,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,24,24.4,82.2,4.65,0,0,1,0,0,ninguno,0,0,0
+Guatemala,San Miguel Petapa,M,35,26.3,125.4,5.66,1,1,0,0,0,ninguno,0,0,0
+Baja Verapaz,Salamá,M,64,22.0,98.2,5.54,1,0,0,1,0,ninguno,0,0,0
+Chiquimula,Jocotán,M,18,27.9,107.6,5.17,1,1,1,0,0,ninguno,0,0,1
+Quiché,San Juan Cotzal,H,21,27.1,89.3,5.07,1,1,0,0,0,ninguno,0,0,0
+Guatemala,San Raymundo,H,50,30.7,135.7,5.94,0,1,0,1,0,parientes_segundo,0,1,1
+Escuintla,San José,M,64,18.0,88.9,4.79,1,1,1,0,0,parientes_segundo,0,0,0
+Jalapa,San Pedro Pinula,H,45,23.8,105.4,4.58,1,0,0,0,0,primer_grado,0,0,1
+Retalhuleu,El Asintal,H,53,31.7,89.8,4.8,0,0,0,1,0,primer_grado,0,1,0
+Guatemala,Guatemala,M,22,33.1,96.7,5.37,1,1,1,0,0,primer_grado,0,1,0
+San Marcos,Malacatán,M,23,19.5,108.8,5.67,1,1,1,1,0,parientes_segundo,0,0,1
+Suchitepéquez,Mazatenango,H,56,21.3,99.9,5.51,1,0,1,0,0,ninguno,0,0,0
+Jutiapa,Yupiltepeque,H,48,18.6,92.5,5.42,1,0,1,0,0,primer_grado,0,0,0
+Quetzaltenango,Quetzaltenango,H,31,23.4,110.9,5.32,0,1,0,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,M,62,27.1,111.5,5.25,1,1,1,0,1,ninguno,0,0,1
+Suchitepéquez,San José La Máquina,H,52,19.4,97.0,5.42,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Santa Catarina Pinula,M,34,21.7,113.5,5.51,1,1,1,0,0,ninguno,0,0,1
+Suchitepéquez,Chicacao,M,46,27.0,116.3,5.95,0,1,1,0,0,parientes_segundo,0,0,1
+Jutiapa,Jalpatagua,M,47,19.0,100.8,5.49,1,1,1,0,0,ninguno,0,0,1
+Alta Verapaz,Chisec,M,43,21.9,157.1,6.82,0,0,1,0,0,parientes_segundo,1,0,0
+Alta Verapaz,San Cristóbal Verapaz,H,34,18.0,93.1,5.05,1,1,1,0,0,ninguno,0,0,0
+Quetzaltenango,San Juan Ostuncalco,H,63,25.4,88.1,5.5,1,1,1,0,0,ninguno,0,0,0
+Jalapa,San Pedro Pinula,M,37,22.9,118.0,6.38,0,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,Fray Bartolomé de Las Casas,H,38,26.3,108.3,5.51,1,0,0,0,1,ninguno,0,0,1
+Quiché,Santo Tomás Chichicastenango,H,65,18.0,97.1,5.46,1,1,1,0,0,parientes_segundo,0,0,0
+San Marcos,San Pedro Sacatepéquez,H,31,26.8,115.1,5.29,1,1,1,0,0,ninguno,0,0,1
+Huehuetenango,San Sebastián Huehuetenango,H,31,21.4,111.3,5.86,0,1,1,0,0,ninguno,0,0,1
+Huehuetenango,La Libertad,M,18,36.1,95.2,5.65,1,0,1,0,0,ninguno,0,1,0
+Alta Verapaz,Chisec,M,31,23.6,169.1,6.41,1,0,1,0,0,parientes_segundo,1,0,0
+Sacatepéquez,San Juan Alotenango,M,60,21.6,101.8,5.58,1,1,0,0,0,primer_grado,0,0,1
+Guatemala,Mixco,M,28,23.3,95.9,5.36,0,1,0,0,0,parientes_segundo,0,0,0
+Santa Rosa,Cuilapa,M,31,33.7,103.8,5.55,1,1,1,0,1,parientes_segundo,0,1,1
+Guatemala,San Miguel Petapa,H,29,29.7,100.2,5.63,1,0,0,0,0,primer_grado,0,0,1
+Jalapa,San Pedro Pinula,M,27,30.4,100.5,5.53,1,0,1,1,1,ninguno,0,1,1
+Guatemala,Guatemala,M,45,28.7,103.8,5.36,1,1,1,1,0,ninguno,0,0,1
+Chiquimula,Esquipulas,H,24,21.3,99.5,5.62,1,1,1,0,0,ninguno,0,0,0
+Sacatepéquez,Antigua Guatemala,M,47,31.2,107.3,5.86,0,0,1,0,0,ninguno,0,1,1
+Huehuetenango,San Sebastián Huehuetenango,H,18,25.5,100.5,5.16,1,0,0,1,0,ninguno,0,0,1
+Izabal,Morales,H,45,19.2,87.7,5.12,1,1,1,0,0,ninguno,0,0,0
+Totonicapán,San Andrés Xecul,H,39,23.8,113.1,4.96,1,1,0,0,0,ninguno,0,0,1
+Totonicapán,Momostenango,H,71,24.9,82.7,5.23,1,1,1,0,1,ninguno,0,0,0
+San Marcos,Sipacapa,H,60,22.3,101.7,5.8,1,0,0,0,1,ninguno,0,0,1
+Escuintla,Escuintla,M,51,31.1,113.8,5.5,1,0,1,0,0,ninguno,0,1,1
+Jutiapa,Quesada,M,54,19.0,98.1,5.35,1,0,1,0,0,parientes_segundo,0,0,0
+Santa Rosa,Cuilapa,H,53,28.4,92.9,5.14,0,0,1,0,0,parientes_segundo,0,0,0
+Guatemala,San Miguel Petapa,M,46,29.6,81.6,4.88,1,1,0,0,0,ninguno,0,0,0
+Baja Verapaz,San Miguel Chicaj,H,56,22.3,94.0,5.31,1,1,1,1,0,ninguno,0,0,0
+San Marcos,Concepción Tutuapa,M,65,23.1,124.6,5.51,0,1,1,1,0,ninguno,0,0,0
+Huehuetenango,San Mateo Ixtatán,H,28,19.3,89.3,5.06,1,0,0,0,0,ninguno,0,0,0
+Jalapa,San Pedro Pinula,H,31,21.5,96.4,4.96,1,0,1,0,0,ninguno,0,0,0
+Totonicapán,Totonicapán,M,29,23.5,98.4,5.52,1,1,1,0,0,ninguno,0,0,0
+Petén,La Libertad,M,38,22.4,120.3,5.79,0,1,1,0,0,parientes_segundo,0,0,1
+Guatemala,Villa Nueva,M,43,27.4,85.4,4.93,1,0,1,0,0,parientes_segundo,0,0,0
+Guatemala,San Juan Sacatepéquez,M,39,25.4,94.7,5.26,1,0,1,0,1,parientes_segundo,0,0,0
+Guatemala,Villa Nueva,M,44,21.9,108.9,5.42,1,0,1,0,0,parientes_segundo,0,0,1
+Chimaltenango,Patzún,H,24,28.6,81.9,5.41,1,1,1,1,0,parientes_segundo,0,0,0
+Sacatepéquez,Santo Domingo Xenacoj,H,45,24.2,86.5,4.94,1,0,1,0,0,parientes_segundo,0,0,0
+San Marcos,San José Ojetenam,H,26,27.7,103.6,5.63,1,0,1,0,0,primer_grado,0,0,1
+Guatemala,Guatemala,H,21,29.7,109.6,5.27,0,0,0,0,1,parientes_segundo,0,0,0
+Guatemala,Guatemala,H,40,26.2,99.8,5.62,0,0,0,0,0,parientes_segundo,0,0,0
+Santa Rosa,Chiquimulilla,M,41,26.5,95.8,5.63,1,0,1,0,0,parientes_segundo,0,0,0
+Alta Verapaz,Fray Bartolomé de Las Casas,H,51,21.8,174.7,7.06,1,0,1,0,0,ninguno,1,0,0
+Izabal,El Estor,M,37,25.8,96.5,5.79,1,1,0,0,0,ninguno,0,0,1
+Huehuetenango,La Democracia,H,51,25.0,105.2,5.54,1,1,1,0,0,ninguno,0,0,1
+Quiché,Chajul,M,36,34.3,87.1,5.54,1,1,1,0,1,ninguno,0,1,0
+Chiquimula,Jocotán,M,30,25.0,127.5,6.4,1,0,0,0,0,ninguno,1,0,0
+Quetzaltenango,Quetzaltenango,H,52,19.2,131.9,5.52,0,0,1,0,0,ninguno,0,0,0
+Guatemala,San Miguel Petapa,H,30,26.2,89.8,4.95,1,1,0,0,0,ninguno,0,0,0
+Petén,San Andrés,M,42,28.9,88.6,4.61,1,1,0,0,0,ninguno,0,0,0
+Alta Verapaz,San Cristóbal Verapaz,M,63,23.2,147.9,6.57,0,0,0,0,0,primer_grado,1,0,0
+Huehuetenango,La Democracia,H,53,23.5,91.5,4.66,1,0,1,0,0,ninguno,0,0,0
+Izabal,El Estor,H,35,27.1,86.6,4.5,0,0,1,0,0,ninguno,0,0,0
+Escuintla,San José,M,39,24.3,111.9,5.17,0,1,1,0,0,ninguno,0,0,0
+Chimaltenango,Tecpán Guatemala,M,42,26.7,108.4,4.88,1,0,0,0,0,ninguno,0,0,1
+Escuintla,Escuintla,H,78,24.5,78.0,5.04,1,0,0,0,0,parientes_segundo,0,0,0
+Guatemala,Mixco,H,55,21.2,83.1,4.66,1,1,0,0,0,parientes_segundo,0,0,0
+Baja Verapaz,Salamá,M,38,23.7,82.2,4.5,0,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,San Juan Bautista,H,24,27.6,81.3,4.99,1,0,0,0,0,ninguno,0,0,0
+Guatemala,Villa Nueva,M,67,27.3,108.5,5.5,0,1,1,0,1,ninguno,0,0,0
+San Marcos,Concepción Tutuapa,H,35,21.8,109.0,4.85,1,0,0,0,0,parientes_segundo,0,0,1
+Totonicapán,Santa Lucía la Reforma,M,36,33.2,105.4,5.19,0,0,1,0,1,primer_grado,0,1,0
+Alta Verapaz,Tamahú,H,51,22.0,88.9,5.11,1,0,1,0,0,primer_grado,0,0,0
+Quetzaltenango,Concepción Chiquirichapa,H,37,18.0,89.9,5.03,0,1,1,0,0,ninguno,0,0,0
+Santa Rosa,Casillas,M,31,31.5,132.0,5.8,1,0,0,0,0,parientes_segundo,1,1,1
+Petén,Sayaxché,H,48,26.9,91.7,5.6,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Villa Nueva,M,49,31.5,129.8,6.63,0,0,1,1,0,parientes_segundo,1,1,0
+Guatemala,Villa Nueva,H,36,24.0,99.6,5.22,1,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,San Cristóbal Verapaz,M,48,20.7,78.9,4.5,1,0,1,0,0,ninguno,0,0,0
+Izabal,Morales,M,42,24.4,186.5,6.81,0,0,0,0,0,ninguno,1,0,0
+Zacapa,San Jorge,M,47,21.4,121.6,5.8,0,1,1,0,0,ninguno,0,0,1
+Totonicapán,Momostenango,H,36,27.0,92.4,5.18,1,1,1,0,0,parientes_segundo,0,0,0
+Alta Verapaz,San Juan Chamelco,M,52,31.3,103.7,5.62,1,0,0,0,0,ninguno,0,1,1
+Quiché,Joyabaj,M,23,18.5,97.5,6.07,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,56,22.8,93.9,4.63,1,1,1,0,0,parientes_segundo,0,0,0
+Sololá,San Juan La Laguna,H,40,23.4,79.4,4.79,1,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,San Miguel Tucurú,H,33,29.6,195.1,7.59,1,0,1,1,0,primer_grado,1,0,0
+Suchitepéquez,Río Bravo,H,52,20.7,91.7,5.01,1,0,1,0,0,parientes_segundo,0,0,0
+San Marcos,San José Ojetenam,M,42,29.3,96.5,5.55,1,1,1,0,0,parientes_segundo,0,0,0
+Chimaltenango,Patzún,M,48,22.0,110.5,5.75,0,0,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,San Pedro Carchá,H,30,28.5,85.1,5.5,1,1,0,0,0,ninguno,0,0,0
+San Marcos,San Cristóbal Cucho,M,30,28.7,101.5,6.04,1,1,0,0,0,ninguno,0,0,1
+Chiquimula,Chiquimula,M,47,29.1,248.2,8.12,0,1,0,0,0,primer_grado,1,0,0
+Izabal,Morales,H,47,22.6,119.0,5.07,0,1,1,0,0,ninguno,0,0,0
+Sololá,Sololá,H,64,25.0,103.9,5.16,1,1,1,0,0,ninguno,0,0,1
+Jutiapa,Agua Blanca,M,40,21.8,158.1,7.15,0,0,0,0,0,parientes_segundo,1,0,0
+Guatemala,Villa Canales,M,41,25.2,89.7,4.66,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Concepción Huista,H,42,18.0,104.0,5.59,1,0,1,0,0,ninguno,0,0,1
+Alta Verapaz,San Pedro Carchá,M,44,23.5,102.3,4.5,1,1,1,0,0,ninguno,0,0,1
+Totonicapán,San Cristóbal Totonicapán,M,44,25.4,93.9,4.76,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,18,21.4,106.5,5.77,1,1,1,0,0,parientes_segundo,0,0,1
+Escuintla,Escuintla,M,51,23.4,115.3,5.63,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,72,25.0,118.7,5.54,0,0,1,0,0,ninguno,0,0,0
+Totonicapán,Momostenango,M,40,31.9,84.1,4.77,1,1,0,0,0,ninguno,0,1,0
+Baja Verapaz,Salamá,H,23,25.7,102.7,4.69,1,1,0,0,0,parientes_segundo,0,0,1
+San Marcos,Tejutla,M,28,28.0,115.2,5.86,1,1,1,0,0,ninguno,0,0,1
+Quiché,Patzité,H,48,24.5,108.0,5.39,1,0,1,0,0,ninguno,0,0,1
+San Marcos,Nuevo Progreso,M,57,19.1,147.9,5.67,0,1,0,0,0,parientes_segundo,0,0,0
+Totonicapán,Santa María Chiquimula,H,51,32.2,272.0,8.45,0,0,0,0,1,ninguno,1,1,0
+San Marcos,San Miguel Ixtahuacán,M,46,18.0,114.6,5.81,0,1,1,0,0,parientes_segundo,0,0,1
+Suchitepéquez,San Francisco Zapotitlán,H,24,24.8,97.7,5.23,0,1,0,0,0,ninguno,0,0,0
+Chimaltenango,San Juan Comalapa,H,30,18.0,85.3,5.12,1,0,0,0,0,ninguno,0,0,0
+Sacatepéquez,Sumpango,H,46,27.6,89.2,5.16,1,1,0,0,0,ninguno,0,0,0
+Jalapa,Jalapa,M,34,24.8,89.1,4.9,1,1,1,0,0,primer_grado,0,0,0
+Jalapa,Jalapa,M,45,27.8,113.6,5.6,0,0,0,0,0,ninguno,0,0,0
+Sololá,Nahualá,H,44,26.3,93.7,5.48,1,1,1,0,0,ninguno,0,0,0
+Totonicapán,San Francisco El Alto,M,43,30.7,91.4,5.55,1,1,1,0,0,ninguno,0,1,0
+Quiché,Joyabaj,M,36,23.7,93.0,5.49,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,San Mateo Ixtatán,H,50,31.8,103.4,5.16,1,1,1,1,1,parientes_segundo,0,1,1
+Huehuetenango,Huehuetenango,M,18,22.2,76.0,5.13,1,0,1,0,0,primer_grado,0,0,0
+Guatemala,San Pedro Sacatepéquez,H,48,28.4,85.3,5.24,1,1,1,0,1,ninguno,0,0,0
+Guatemala,San Juan Sacatepéquez,H,51,27.9,159.7,6.17,1,0,0,0,1,ninguno,1,0,1
+Guatemala,Santa Catarina Pinula,M,37,25.2,121.7,5.57,1,0,1,0,0,ninguno,0,0,1
+Baja Verapaz,Purulhá,H,39,24.6,62.9,4.91,0,0,0,0,0,primer_grado,0,0,0
+Alta Verapaz,Senahú,M,18,28.6,109.4,5.99,0,0,1,0,0,ninguno,0,0,1
+Sacatepéquez,Ciudad Vieja,M,57,27.4,101.7,4.74,1,0,1,0,1,ninguno,0,0,1
+Huehuetenango,Cuilco,M,23,33.4,129.7,6.45,0,1,0,0,0,primer_grado,0,1,0
+Suchitepéquez,Mazatenango,M,27,24.0,120.8,6.12,0,1,0,0,0,primer_grado,0,0,1
+Petén,Melchor de Mencos,M,28,24.5,100.5,5.42,1,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,San Agustín Lanquín,M,54,18.0,115.4,5.53,0,0,0,0,0,ninguno,0,0,0
+Chiquimula,Concepción Las Minas,H,43,24.2,121.7,5.87,0,1,1,0,0,parientes_segundo,0,0,1
+Escuintla,Nueva Concepción,H,62,30.7,84.4,4.84,1,0,1,0,0,parientes_segundo,0,1,0
+Totonicapán,Santa María Chiquimula,M,31,29.9,100.6,5.29,1,1,1,0,0,ninguno,0,0,1
+Escuintla,Santa Lucía Cotzumalguapa,H,37,28.2,108.3,4.97,1,0,1,0,0,ninguno,0,0,1
+Huehuetenango,Todos Santos Cuchumatán,H,38,24.1,94.5,4.63,1,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,Río Bravo,H,35,29.7,129.9,6.69,0,0,1,0,0,ninguno,1,0,0
+Totonicapán,Santa María Chiquimula,M,18,22.0,88.4,5.15,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Amatitlán,H,24,24.8,84.9,5.14,1,1,0,0,0,parientes_segundo,0,0,0
+Alta Verapaz,San Pedro Carchá,H,33,23.0,135.7,5.97,0,0,0,0,0,ninguno,0,0,1
+Chiquimula,Chiquimula,H,58,21.3,118.1,5.38,0,0,0,0,0,ninguno,0,0,0
+Alta Verapaz,Santa Catalina La Tinta,H,38,18.0,103.7,5.3,1,0,1,0,0,parientes_segundo,0,0,1
+Escuintla,La Democracia,M,55,26.6,104.3,5.45,0,0,1,0,0,ninguno,0,0,0
+Jutiapa,Asunción Mita,H,46,19.8,112.2,5.49,1,1,0,0,1,ninguno,0,0,1
+Sololá,Santa Lucía Utatlán,M,42,27.8,86.1,4.83,1,0,1,0,0,primer_grado,0,0,0
+Izabal,Puerto Barrios,M,30,28.9,95.4,5.42,1,1,1,0,0,ninguno,0,0,0
+Petén,San Luis,H,33,26.8,68.4,4.84,0,0,1,0,0,primer_grado,0,0,0
+Escuintla,Masagua,M,51,22.9,105.9,5.58,1,1,1,0,0,ninguno,0,0,1
+San Marcos,Ayutla,M,67,21.6,96.2,5.52,1,1,1,0,0,ninguno,0,0,0
+Petén,San Andrés,M,55,19.5,77.5,4.88,1,1,1,0,0,parientes_segundo,0,0,0
+San Marcos,Tajumulco,H,48,26.1,122.8,5.69,0,0,1,0,0,ninguno,0,0,0
+Suchitepéquez,San Miguel Panán,H,47,20.5,99.4,5.85,1,1,0,0,0,ninguno,0,0,1
+Guatemala,Palencia,M,43,24.2,85.2,4.74,1,0,0,0,0,ninguno,0,0,0
+Baja Verapaz,Rabinal,M,25,22.9,115.1,4.96,0,1,1,0,1,ninguno,0,0,0
+Escuintla,Siquinalá,M,46,23.9,127.6,6.03,0,1,0,0,0,ninguno,0,0,1
+Huehuetenango,Chiantla,M,53,25.4,82.3,4.8,1,0,0,0,1,parientes_segundo,0,0,0
+Suchitepéquez,San José La Máquina,H,26,28.3,77.7,4.56,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,San Miguel Petapa,M,46,23.2,106.9,5.77,1,1,0,0,1,ninguno,0,0,1
+Retalhuleu,San Felipe,H,43,24.1,86.7,5.05,1,0,1,0,0,ninguno,0,0,0
+Izabal,Puerto Barrios,M,43,27.6,98.3,4.87,1,1,1,1,0,ninguno,0,0,0
+El Progreso,Sansare,H,62,20.8,152.8,6.97,0,1,1,0,0,ninguno,1,0,0
+Guatemala,Mixco,H,45,22.5,100.8,4.79,1,0,0,0,0,ninguno,0,0,1
+Quetzaltenango,El Palmar,M,43,23.3,119.3,5.66,0,1,0,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Quetzaltenango,M,18,22.0,96.6,4.62,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Aguacatán,M,53,26.1,112.7,5.66,0,0,1,0,0,ninguno,0,0,0
+Escuintla,Tiquisate,H,26,18.0,98.0,5.08,1,1,1,0,0,parientes_segundo,0,0,0
+Quiché,San Bartolomé Jocotenango,H,52,23.2,98.8,5.61,1,0,0,0,0,ninguno,0,0,0
+Chiquimula,Quezaltepeque,M,31,18.0,96.4,5.27,1,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,Samayac,H,60,26.0,177.5,7.21,1,0,1,0,0,parientes_segundo,1,0,0
+Escuintla,Escuintla,H,33,23.6,87.4,4.96,1,1,0,0,0,parientes_segundo,0,0,0
+Chimaltenango,Chimaltenango,M,40,18.1,86.5,4.54,1,0,1,1,0,ninguno,0,0,0
+Huehuetenango,San Sebastián Huehuetenango,H,57,25.7,97.6,5.38,0,1,1,1,1,ninguno,0,0,0
+Izabal,El Estor,M,25,18.0,94.0,5.14,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Santa Cruz Barillas,H,35,18.0,93.7,4.59,1,1,1,0,1,parientes_segundo,0,0,0
+Huehuetenango,Chiantla,M,52,20.1,99.3,4.96,1,1,1,0,0,ninguno,0,0,0
+Zacapa,Teculután,M,62,18.0,127.4,5.57,0,1,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,San Pedro Necta,M,32,29.2,106.0,5.99,1,1,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,San Juan Atitán,M,31,26.1,98.4,5.56,1,0,0,0,0,primer_grado,0,0,0
+Guatemala,Villa Nueva,H,53,18.8,86.9,4.98,1,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,Santa Cruz Verapaz,M,56,23.3,73.2,5.02,1,1,0,0,0,ninguno,0,0,0
+Jutiapa,Pasaco,M,55,31.3,87.3,4.5,1,1,1,0,1,ninguno,0,1,0
+Escuintla,Tiquisate,M,26,28.9,81.6,4.81,1,1,0,0,0,ninguno,0,0,0
+Quetzaltenango,Cajolá,M,40,28.5,110.9,5.68,1,0,1,0,0,ninguno,0,0,1
+Alta Verapaz,San Pedro Carchá,M,28,25.8,105.4,5.49,0,0,0,0,0,primer_grado,0,0,0
+Totonicapán,Totonicapán,M,37,24.3,87.7,4.93,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Nentón,M,18,26.3,97.4,5.28,1,1,1,0,0,ninguno,0,0,0
+Sololá,Nahualá,H,45,25.5,95.8,5.38,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,San Ildefonso Ixtahuacán,H,30,18.0,156.1,6.35,0,0,1,0,0,primer_grado,0,0,1
+Alta Verapaz,San Pedro Carchá,M,43,24.8,109.4,5.81,0,1,0,0,0,ninguno,0,0,1
+San Marcos,La Reforma,H,52,21.7,105.1,5.54,1,0,0,0,1,parientes_segundo,0,0,1
+Quetzaltenango,Coatepeque,M,43,18.9,124.3,5.96,0,1,0,0,1,parientes_segundo,0,0,1
+Sacatepéquez,Jocotenango,H,70,31.7,113.6,6.18,1,1,1,0,1,ninguno,0,1,1
+Guatemala,Villa Nueva,H,30,21.3,99.8,5.63,1,0,0,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Cajolá,M,40,20.1,114.1,6.2,1,1,0,0,0,ninguno,0,0,1
+San Marcos,Sipacapa,M,41,24.8,255.5,7.9,0,0,1,0,1,ninguno,1,0,0
+Petén,Sayaxché,M,37,25.6,102.2,4.82,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Palencia,H,42,20.5,105.9,5.4,1,1,0,0,0,ninguno,0,0,1
+Quetzaltenango,Quetzaltenango,M,52,25.7,91.4,5.11,1,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Quetzaltenango,M,69,22.1,84.3,5.57,1,1,1,0,0,parientes_segundo,0,0,0
+Totonicapán,Momostenango,M,44,24.8,158.3,5.99,0,1,0,0,0,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,H,20,22.7,90.5,5.14,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Villa Nueva,M,60,26.6,109.0,5.64,0,0,1,1,0,ninguno,0,0,0
+San Marcos,Concepción Tutuapa,M,57,25.6,94.9,5.28,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Santa Cruz Barillas,M,48,27.0,118.1,5.61,0,1,0,0,0,parientes_segundo,0,0,0
+Quiché,Santa Cruz del Quiché,M,57,21.9,89.3,5.27,0,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Jacaltenango,M,68,28.1,88.7,5.51,1,1,0,1,1,parientes_segundo,0,0,0
+Escuintla,San Vicente Pacaya,M,54,23.0,85.0,5.61,1,0,1,0,0,ninguno,0,0,0
+Quiché,Santo Tomás Chichicastenango,H,51,26.2,99.2,5.34,1,0,0,1,0,parientes_segundo,0,0,0
+Chimaltenango,San Martín Jilotepeque,M,56,26.2,84.9,4.78,1,1,1,0,0,ninguno,0,0,0
+Escuintla,La Gomera,M,49,24.5,79.7,5.51,1,1,1,0,0,ninguno,0,0,0
+Petén,San Luis,M,40,19.2,120.1,5.33,0,1,1,0,0,parientes_segundo,0,0,0
+Quiché,Santo Tomás Chichicastenango,M,39,30.0,83.8,5.67,1,1,0,0,1,ninguno,0,0,0
+Sololá,Nahualá,M,43,23.2,92.7,5.68,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,45,23.0,85.1,5.59,1,0,1,0,0,parientes_segundo,0,0,0
+Chimaltenango,El Tejar,M,51,28.6,92.7,5.45,1,1,0,0,0,ninguno,0,0,0
+Totonicapán,Momostenango,H,32,28.2,101.0,4.62,1,1,0,0,0,ninguno,0,0,1
+Chiquimula,Chiquimula,M,33,22.5,100.7,4.99,1,1,1,0,0,ninguno,0,0,1
+Escuintla,La Gomera,M,35,18.0,97.0,5.39,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,48,25.8,88.4,4.89,1,1,1,0,0,parientes_segundo,0,0,0
+Izabal,Los Amates,M,58,19.6,82.0,4.9,1,1,1,0,0,parientes_segundo,0,0,0
+Santa Rosa,Oratorio,H,47,21.5,89.2,5.36,1,1,1,1,0,parientes_segundo,0,0,0
+Retalhuleu,Retalhuleu,H,51,31.1,101.6,5.31,1,0,1,0,1,ninguno,0,1,1
+Quiché,Patzité,M,42,18.0,103.9,4.98,1,1,1,0,0,ninguno,0,0,1
+El Progreso,Morazán,H,44,23.1,98.5,5.62,1,0,1,0,0,ninguno,0,0,0
+Guatemala,San Juan Sacatepéquez,H,39,23.8,162.3,6.64,1,1,0,0,0,parientes_segundo,1,0,0
+Huehuetenango,San Juan Atitán,H,59,23.8,181.1,6.71,0,1,0,1,0,ninguno,1,0,0
+Chiquimula,Camotán,M,45,26.1,107.0,5.72,1,0,1,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,M,46,32.0,112.3,5.59,1,0,1,0,0,parientes_segundo,0,1,1
+Guatemala,Guatemala,H,46,25.1,97.7,5.76,0,1,1,0,0,parientes_segundo,0,0,1
+Chimaltenango,San Juan Comalapa,H,47,20.0,125.9,5.86,0,0,1,0,0,ninguno,0,0,1
+Jalapa,Jalapa,H,48,24.5,90.2,5.63,1,0,1,0,1,ninguno,0,0,0
+Quiché,Joyabaj,H,39,24.0,92.1,4.54,0,1,1,0,0,primer_grado,0,0,0
+Alta Verapaz,Santa María Cahabón,M,37,18.0,125.9,5.97,0,0,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,San Mateo Ixtatán,M,59,20.4,109.9,5.38,1,0,0,0,0,ninguno,0,0,1
+Sacatepéquez,Magdalena Milpas Altas,H,30,22.4,92.4,4.9,1,1,1,0,0,parientes_segundo,0,0,0
+Quiché,Santo Tomás Chichicastenango,M,55,25.6,105.2,5.84,1,0,0,0,0,primer_grado,0,0,1
+San Marcos,El Tumbador,H,62,19.8,102.1,5.69,1,1,1,0,0,ninguno,0,0,1
+Huehuetenango,Cuilco,H,26,27.6,111.8,4.85,0,1,1,0,0,primer_grado,0,0,0
+San Marcos,La Blanca,M,60,28.7,102.5,5.64,1,0,0,0,0,ninguno,0,0,1
+Guatemala,Chinautla,M,56,23.8,75.2,5.1,1,1,1,0,1,primer_grado,0,0,0
+Guatemala,San Juan Sacatepéquez,M,41,23.3,85.3,4.82,1,0,0,0,0,ninguno,0,0,0
+El Progreso,San Agustín Acasaguastlán,H,37,30.1,82.8,4.74,1,0,0,0,0,ninguno,0,1,0
+Huehuetenango,Malacatancito,H,20,29.8,80.3,4.5,0,0,0,0,0,ninguno,0,0,0
+Guatemala,Santa Catarina Pinula,H,53,20.8,77.2,4.81,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Chinautla,H,37,19.0,103.8,5.35,1,0,1,0,0,primer_grado,0,0,1
+Quiché,Zacualpa,M,62,24.9,115.7,5.9,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,54,20.5,134.6,6.06,0,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,41,24.1,115.6,5.25,0,1,1,0,0,ninguno,0,0,0
+Chimaltenango,San Martín Jilotepeque,M,18,28.8,92.4,5.29,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Chiantla,M,33,27.6,103.5,5.31,1,1,0,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,H,30,22.4,109.8,5.19,1,1,1,0,0,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,M,73,20.7,97.1,4.73,1,1,1,1,0,primer_grado,0,0,0
+Guatemala,Amatitlán,H,24,23.7,94.7,5.46,1,0,0,0,0,primer_grado,0,0,0
+Retalhuleu,Retalhuleu,M,44,23.3,92.5,5.36,1,0,0,1,0,ninguno,0,0,0
+Suchitepéquez,Mazatenango,M,68,22.2,117.1,5.84,0,1,1,0,0,ninguno,0,0,1
+Huehuetenango,San Sebastián Huehuetenango,M,41,27.5,90.8,4.92,1,1,1,0,0,primer_grado,0,0,0
+Quetzaltenango,Coatepeque,M,52,20.6,100.4,5.41,1,0,0,0,0,parientes_segundo,0,0,1
+San Marcos,Tejutla,M,57,23.3,128.1,5.36,0,1,0,0,0,parientes_segundo,0,0,0
+Zacapa,Zacapa,M,53,24.1,103.7,5.06,1,0,0,0,0,ninguno,0,0,1
+Petén,Poptún,H,26,21.5,137.0,6.02,0,1,1,0,0,ninguno,0,0,1
+Santa Rosa,Santa Rosa de Lima,M,46,29.7,96.6,5.37,1,1,1,1,0,parientes_segundo,0,0,0
+Sololá,Santa Catarina Ixtahuacán,H,69,23.6,113.6,5.02,0,1,1,0,0,ninguno,0,0,0
+Sacatepéquez,Santa María de Jesús,M,34,29.9,99.6,4.96,1,0,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,La Democracia,M,45,32.6,121.1,5.59,0,1,0,0,0,parientes_segundo,0,1,0
+Alta Verapaz,Tamahú,M,65,20.8,116.7,5.98,0,0,1,0,0,ninguno,0,0,1
+Alta Verapaz,Cobán,H,62,19.7,99.3,5.04,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,San Juan Atitán,M,25,30.0,94.5,5.29,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,San Rafael Petzal,H,33,20.3,79.1,5.05,1,0,0,0,0,primer_grado,0,0,0
+Guatemala,Villa Nueva,M,48,27.1,104.0,5.32,1,1,0,1,0,ninguno,0,0,1
+Jutiapa,Agua Blanca,H,18,25.0,103.8,5.5,0,1,0,0,0,ninguno,0,0,0
+Jalapa,Jalapa,H,41,27.5,82.2,4.55,1,0,1,0,0,primer_grado,0,0,0
+San Marcos,San José Ojetenam,H,25,19.0,166.9,6.32,0,0,1,0,0,parientes_segundo,0,0,1
+Chimaltenango,Chimaltenango,H,70,29.9,101.2,5.86,1,1,1,1,0,ninguno,0,0,1
+Escuintla,Siquinalá,H,28,31.7,102.6,5.91,1,1,0,0,1,parientes_segundo,0,1,1
+Sacatepéquez,Santiago Sacatepéquez,M,67,19.1,163.8,6.78,0,0,0,0,0,ninguno,1,0,0
+San Marcos,San Pedro Sacatepéquez,H,42,27.3,83.6,5.43,1,0,1,0,0,primer_grado,0,0,0
+Zacapa,Teculután,M,54,26.6,88.9,4.5,1,0,1,1,0,parientes_segundo,0,0,0
+Santa Rosa,Chiquimulilla,H,21,25.4,116.2,5.3,1,0,1,0,0,ninguno,0,0,1
+Santa Rosa,Santa Rosa de Lima,M,38,25.7,94.2,5.13,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,37,25.8,146.1,7.02,1,1,0,0,0,ninguno,1,0,0
+Guatemala,Villa Canales,H,62,24.6,82.8,4.92,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,M,38,32.1,103.0,5.65,1,0,0,0,0,parientes_segundo,0,1,1
+Petén,La Libertad,M,19,28.6,81.5,5.14,0,0,1,0,0,ninguno,0,0,0
+Suchitepéquez,San Antonio Suchitepéquez,M,52,18.0,128.3,5.97,1,0,1,0,0,primer_grado,1,0,1
+Guatemala,Mixco,H,70,24.3,104.3,5.41,1,0,1,0,0,ninguno,0,0,1
+Jalapa,Mataquescuintla,H,44,31.4,87.3,4.69,1,1,0,0,0,parientes_segundo,0,1,0
+Guatemala,Guatemala,M,59,25.5,75.8,4.5,1,1,1,0,1,parientes_segundo,0,0,0
+Chiquimula,Quezaltepeque,H,38,26.0,113.9,6.04,0,0,1,0,0,ninguno,0,0,1
+Escuintla,La Democracia,M,38,22.0,100.2,5.13,1,1,1,0,0,ninguno,0,0,1
+Alta Verapaz,San Pedro Carchá,H,18,21.4,85.8,4.5,1,0,0,0,0,parientes_segundo,0,0,0
+Suchitepéquez,San Pablo Jocopilas,M,45,18.7,98.2,5.46,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Villa Canales,H,49,23.5,86.9,5.25,1,1,0,0,0,ninguno,0,0,0
+San Marcos,San Antonio Sacatepéquez,H,53,21.6,155.8,6.61,1,0,0,0,0,parientes_segundo,1,0,0
+Quetzaltenango,San Juan Ostuncalco,M,35,26.5,102.1,5.77,1,0,0,0,0,ninguno,0,0,1
+Escuintla,Escuintla,M,61,20.7,96.8,4.96,1,0,1,0,0,ninguno,0,0,0
+El Progreso,San Agustín Acasaguastlán,M,30,23.0,130.2,5.58,1,1,0,0,0,parientes_segundo,1,0,0
+San Marcos,Concepción Tutuapa,M,54,27.7,69.1,4.67,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,38,28.8,98.8,5.61,1,1,0,0,1,parientes_segundo,0,0,0
+Sololá,Santiago Atitlán,H,47,27.9,92.1,4.5,1,0,0,0,0,parientes_segundo,0,0,0
+Chimaltenango,Tecpán Guatemala,H,46,26.5,109.2,5.55,1,1,0,0,0,ninguno,0,0,1
+Quetzaltenango,San Francisco La Unión,H,48,18.0,99.0,5.65,1,0,1,0,0,ninguno,0,0,0
+San Marcos,El Tumbador,H,45,30.8,102.6,5.7,1,0,0,0,0,ninguno,0,1,1
+Guatemala,Amatitlán,M,24,25.8,87.9,5.37,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,43,34.2,87.1,5.48,1,0,0,0,1,parientes_segundo,0,1,0
+Totonicapán,San Andrés Xecul,H,40,18.0,94.7,4.5,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,49,33.3,91.4,5.75,1,0,1,0,0,primer_grado,0,1,1
+Guatemala,Villa Nueva,H,27,21.7,108.4,5.61,1,1,1,0,0,ninguno,0,0,1
+Huehuetenango,Aguacatán,H,52,33.4,93.5,5.69,1,0,0,0,1,ninguno,0,1,0
+Guatemala,Guatemala,M,37,26.2,82.8,4.62,1,1,0,0,0,primer_grado,0,0,0
+Sacatepéquez,Antigua Guatemala,H,51,20.2,86.7,4.5,1,0,0,0,0,ninguno,0,0,0
+Retalhuleu,San Martín Zapotitlán,M,45,24.1,104.7,6.05,1,1,0,0,0,parientes_segundo,0,0,1
+Guatemala,San Miguel Petapa,M,42,24.0,93.3,4.9,1,0,1,0,0,parientes_segundo,0,0,0
+San Marcos,San Cristóbal Cucho,M,64,23.0,92.8,5.1,1,0,1,1,0,primer_grado,0,0,0
+Escuintla,San José,M,40,23.9,134.8,6.15,0,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,Chisec,M,43,18.8,146.3,6.44,0,1,1,1,0,ninguno,0,0,0
+Jutiapa,Asunción Mita,H,18,24.6,105.6,5.82,1,0,0,0,0,primer_grado,0,0,1
+Zacapa,San Jorge,H,59,23.1,165.1,6.59,1,0,0,0,0,ninguno,1,0,0
+Alta Verapaz,San Cristóbal Verapaz,M,32,24.7,85.9,4.72,1,1,0,0,0,parientes_segundo,0,0,0
+Escuintla,Palín,M,37,28.3,120.5,5.96,0,1,1,0,0,parientes_segundo,0,0,1
+Izabal,El Estor,H,30,22.7,72.6,5.1,1,1,0,0,0,ninguno,0,0,0
+San Marcos,Concepción Tutuapa,H,43,21.2,110.6,4.9,1,0,1,0,0,parientes_segundo,0,0,1
+Baja Verapaz,Purulhá,M,20,28.2,90.8,5.67,0,0,1,0,0,primer_grado,0,0,0
+Guatemala,Villa Canales,M,85,24.6,120.1,4.83,1,1,1,0,0,ninguno,0,0,1
+Quiché,Santo Tomás Chichicastenango,M,22,26.8,86.5,5.46,1,0,1,0,0,parientes_segundo,0,0,0
+Guatemala,San Juan Sacatepéquez,M,46,27.6,97.4,5.07,1,0,0,0,0,parientes_segundo,0,0,0
+Escuintla,Escuintla,M,45,18.0,113.5,5.83,1,0,0,0,0,ninguno,0,0,1
+Escuintla,La Democracia,M,46,30.5,227.3,7.81,0,1,1,0,0,primer_grado,1,1,0
+Guatemala,Villa Nueva,H,32,25.1,92.5,5.19,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,San Juan Ixcoy,H,35,24.5,79.4,5.13,1,1,1,0,0,ninguno,0,0,0
+San Marcos,Tajumulco,M,35,21.4,119.5,5.66,1,1,0,0,0,parientes_segundo,0,0,1
+Quetzaltenango,Coatepeque,M,50,30.0,105.2,5.68,1,1,0,0,0,primer_grado,0,1,1
+Quiché,Chajul,H,66,23.7,131.1,6.67,0,1,0,0,0,ninguno,1,0,0
+Totonicapán,Totonicapán,M,43,25.7,297.4,8.42,0,1,1,0,0,parientes_segundo,1,0,0
+Guatemala,Villa Nueva,H,36,18.0,129.8,4.76,0,0,1,1,0,ninguno,0,0,0
+Guatemala,Villa Canales,M,24,29.2,104.4,5.27,0,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,Chicacao,H,56,22.1,96.6,5.11,1,0,0,0,0,ninguno,0,0,0
+Guatemala,Chuarrancho,M,54,19.4,174.5,6.55,1,1,1,0,0,parientes_segundo,1,0,0
+Quiché,San Pedro Jocopilas,M,34,25.1,98.9,5.0,1,1,1,0,0,ninguno,0,0,0
+Retalhuleu,Champerico,H,33,26.1,99.2,5.63,1,1,1,0,0,ninguno,0,0,0
+Baja Verapaz,San Jerónimo,H,58,31.9,180.1,6.3,1,0,0,1,1,parientes_segundo,1,1,1
+Huehuetenango,Malacatancito,M,59,22.2,82.0,5.17,1,0,1,0,0,ninguno,0,0,0
+Escuintla,Masagua,H,48,19.6,110.3,5.75,1,1,0,0,0,ninguno,0,0,1
+Escuintla,Escuintla,H,44,28.5,72.3,4.95,0,0,0,0,0,ninguno,0,0,0
+Huehuetenango,La Libertad,M,42,28.4,98.0,5.48,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,H,28,27.3,104.1,5.75,1,0,1,0,0,parientes_segundo,0,0,1
+Sacatepéquez,Sumpango,H,39,23.1,128.3,5.87,0,1,1,0,0,parientes_segundo,0,0,1
+Sololá,Santa Catarina Ixtahuacán,H,41,26.2,106.4,5.33,1,1,1,0,0,ninguno,0,0,1
+San Marcos,Catarina,M,27,28.8,102.2,5.55,1,1,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,70,20.7,100.1,5.55,1,0,0,0,0,parientes_segundo,0,0,1
+Guatemala,Guatemala,H,38,23.0,93.0,5.53,0,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,54,24.3,142.1,5.5,0,0,1,0,0,ninguno,0,0,0
+Chimaltenango,San Pedro Yepocapa,H,65,22.9,77.6,4.87,1,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,San Francisco Zapotitlán,H,48,18.0,94.9,4.87,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Villa Canales,H,23,26.7,85.4,5.27,1,1,0,0,0,ninguno,0,0,0
+Escuintla,Siquinalá,H,47,27.3,107.8,5.74,1,0,0,0,0,primer_grado,0,0,1
+San Marcos,San Pablo,H,31,26.9,130.7,5.8,0,0,0,1,0,ninguno,0,0,1
+Guatemala,Villa Canales,M,52,23.8,106.3,5.2,1,1,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,San Agustín Lanquín,H,30,23.1,105.9,5.66,0,0,1,0,0,ninguno,0,0,0
+Chiquimula,Ipala,H,33,25.5,118.3,5.62,0,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Cantel,M,38,18.0,85.5,5.58,1,1,0,0,0,ninguno,0,0,0
+Sacatepéquez,Pastores,M,55,25.7,153.6,6.93,0,1,0,0,0,primer_grado,1,0,0
+Escuintla,Palín,M,68,27.1,94.5,5.59,1,1,0,0,0,ninguno,0,0,0
+Sololá,Sololá,H,28,23.4,97.5,5.38,1,1,1,0,0,parientes_segundo,0,0,0
+San Marcos,San Pedro Sacatepéquez,H,53,23.1,128.0,6.48,0,0,1,0,0,ninguno,0,0,0
+San Marcos,San Pedro Sacatepéquez,H,28,21.8,104.0,5.5,1,1,0,0,0,parientes_segundo,0,0,1
+Escuintla,Tiquisate,H,34,28.0,114.3,5.43,0,0,1,0,0,primer_grado,0,0,0
+Alta Verapaz,San Pedro Carchá,H,52,28.8,78.2,4.71,1,0,0,0,0,parientes_segundo,0,0,0
+San Marcos,Tejutla,M,23,21.3,72.9,4.61,1,0,1,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,H,37,28.6,162.0,6.45,0,0,0,0,0,primer_grado,0,0,0
+Petén,San Andrés,M,59,34.0,95.4,5.42,1,0,1,0,0,primer_grado,0,1,0
+Retalhuleu,Nuevo San Carlos,H,39,21.9,69.7,4.5,1,1,0,0,0,ninguno,0,0,0
+Chimaltenango,San Martín Jilotepeque,H,45,32.6,96.6,5.12,1,0,1,0,0,ninguno,0,1,0
+Sacatepéquez,Jocotenango,M,48,26.9,100.9,5.43,1,1,1,0,1,ninguno,0,0,1
+Suchitepéquez,San Antonio Suchitepéquez,M,38,22.8,107.4,5.7,1,0,1,0,0,primer_grado,0,0,1
+Quiché,San Miguel Uspantán,H,21,27.4,112.1,5.55,0,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Chiantla,M,39,24.0,88.8,5.22,1,1,0,0,0,ninguno,0,0,0
+Santa Rosa,Cuilapa,H,46,26.8,120.5,5.28,0,0,0,0,0,parientes_segundo,0,0,0
+Izabal,Los Amates,H,74,25.6,93.1,4.9,0,1,0,0,0,ninguno,0,0,0
+Quiché,Santo Tomás Chichicastenango,M,50,24.7,103.0,5.37,1,0,0,0,0,ninguno,0,0,1
+San Marcos,La Blanca,H,29,27.6,96.6,5.46,1,1,0,1,0,ninguno,0,0,0
+Quiché,Santo Tomás Chichicastenango,H,34,24.0,101.5,5.45,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,24,32.8,138.9,5.74,0,1,0,0,0,parientes_segundo,0,1,1
+Chimaltenango,Patzún,H,45,22.0,83.2,4.96,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Chinautla,H,32,18.4,104.2,5.94,1,1,0,1,0,ninguno,0,0,1
+Huehuetenango,Santa Cruz Barillas,H,83,29.3,79.9,5.17,0,1,1,0,1,ninguno,0,0,0
+Huehuetenango,Santa Cruz Barillas,M,18,28.3,97.7,5.24,1,1,0,0,0,ninguno,0,0,0
+Jutiapa,Jutiapa,M,45,21.1,88.9,4.78,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Villa Canales,H,44,25.0,104.8,5.18,0,0,1,0,0,ninguno,0,0,0
+Sacatepéquez,San Lucas Sacatepéquez,H,54,24.0,96.4,5.28,1,0,1,0,0,ninguno,0,0,0
+Sololá,Santiago Atitlán,M,45,25.5,93.6,5.32,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Fraijanes,H,39,31.3,190.5,7.17,1,0,1,0,0,ninguno,1,1,0
+Quiché,Santa Cruz del Quiché,M,36,24.5,110.7,5.67,0,0,1,0,0,ninguno,0,0,0
+Quetzaltenango,San Francisco La Unión,M,33,27.8,115.9,5.5,0,0,1,0,0,ninguno,0,0,0
+Izabal,Livingston,H,50,18.0,148.8,6.04,0,1,0,0,0,ninguno,0,0,1
+Escuintla,Escuintla,H,42,23.0,84.4,5.78,0,1,1,0,0,ninguno,0,0,1
+Sacatepéquez,Santo Domingo Xenacoj,H,77,26.6,102.8,5.2,1,0,0,0,0,ninguno,0,0,1
+Totonicapán,Momostenango,H,21,29.0,91.4,4.73,1,0,1,0,0,ninguno,0,0,0
+Quiché,San Bartolomé Jocotenango,H,40,21.3,97.3,4.72,1,1,0,0,0,ninguno,0,0,0
+Sololá,Sololá,M,25,30.0,114.8,5.48,0,0,1,1,0,primer_grado,0,1,0
+Totonicapán,Totonicapán,H,51,23.2,124.6,6.11,0,1,1,0,0,ninguno,0,0,1
+Guatemala,San José Pinula,M,38,18.6,88.8,4.94,1,1,1,0,0,ninguno,0,0,0
+Quetzaltenango,Cajolá,M,38,26.4,121.9,6.25,0,0,1,0,0,ninguno,0,0,1
+Huehuetenango,San Ildefonso Ixtahuacán,H,33,18.3,85.6,5.08,1,0,1,0,0,ninguno,0,0,0
+Zacapa,Gualán,H,39,18.3,96.7,5.67,1,1,1,0,0,parientes_segundo,0,0,0
+Baja Verapaz,Salamá,H,27,18.0,86.0,4.82,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Villa Nueva,M,26,29.8,95.1,4.99,0,0,1,0,1,ninguno,0,0,0
+Santa Rosa,Chiquimulilla,H,37,24.9,108.2,5.52,1,1,1,0,0,primer_grado,0,0,1
+Guatemala,Guatemala,M,79,21.3,103.0,5.56,1,0,0,0,0,ninguno,0,0,1
+Sacatepéquez,San Lucas Sacatepéquez,M,45,32.4,265.2,8.25,0,0,1,0,0,ninguno,1,1,0
+Guatemala,San Pedro Ayampuc,M,56,23.5,100.9,5.46,1,1,0,0,1,parientes_segundo,0,0,1
+Totonicapán,Totonicapán,M,38,27.9,108.1,5.69,1,0,1,0,1,primer_grado,0,0,1
+Santa Rosa,Oratorio,M,41,27.3,121.0,5.22,0,0,1,0,1,parientes_segundo,0,0,0
+Guatemala,Guatemala,M,57,20.4,87.3,4.99,1,1,1,1,0,parientes_segundo,0,0,0
+Retalhuleu,San Felipe,M,27,27.9,97.1,5.11,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Mixco,M,18,23.6,87.3,4.95,1,0,1,0,0,parientes_segundo,0,0,0
+Petén,La Libertad,M,29,26.0,126.8,5.97,0,0,0,0,0,ninguno,0,0,1
+Quetzaltenango,Génova,M,30,18.7,79.0,4.78,1,1,0,0,0,parientes_segundo,0,0,0
+San Marcos,Nuevo Progreso,H,32,25.2,89.0,4.5,1,1,1,1,0,ninguno,0,0,0
+Alta Verapaz,Fray Bartolomé de Las Casas,M,38,21.4,102.9,5.31,0,0,1,0,0,ninguno,0,0,0
+Escuintla,Santa Lucía Cotzumalguapa,M,18,30.0,94.5,4.87,1,1,0,0,0,ninguno,0,1,0
+Quiché,Playa Grande Ixcán,M,37,33.3,92.7,5.38,0,1,1,0,0,parientes_segundo,0,1,0
+Jalapa,San Pedro Pinula,H,78,19.8,137.8,6.3,0,0,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,San Sebastián Coatán,M,47,25.2,125.7,5.04,0,0,0,0,1,parientes_segundo,0,0,0
+Alta Verapaz,San Pedro Carchá,M,65,21.9,117.0,5.37,1,0,1,0,1,primer_grado,0,0,1
+Guatemala,Palencia,M,45,27.8,100.2,5.47,1,0,1,0,0,ninguno,0,0,1
+San Marcos,Tejutla,H,24,26.4,120.0,5.21,1,1,1,0,0,parientes_segundo,0,0,1
+Alta Verapaz,Panzós,M,52,30.1,216.2,7.71,0,0,1,0,0,ninguno,1,1,0
+Guatemala,Villa Canales,M,55,21.1,112.7,5.94,0,1,1,0,0,primer_grado,0,0,1
+Suchitepéquez,San José el Ídolo,M,32,21.0,96.5,5.22,1,1,0,0,0,parientes_segundo,0,0,0
+Alta Verapaz,San Pedro Carchá,M,36,18.0,104.1,5.14,1,0,1,0,0,ninguno,0,0,1
+Quiché,Santo Tomás Chichicastenango,M,60,26.5,85.2,4.5,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,38,25.5,91.2,5.47,1,0,1,0,0,parientes_segundo,0,0,0
+San Marcos,Tejutla,H,30,28.9,306.4,9.76,0,1,0,1,0,parientes_segundo,1,0,0
+Quiché,Santo Tomás Chichicastenango,M,24,33.8,191.6,7.62,0,0,1,0,0,parientes_segundo,1,1,0
+Santa Rosa,San Juan Tecuaco,H,43,20.5,111.4,5.48,1,0,0,1,0,ninguno,0,0,1
+Escuintla,San Vicente Pacaya,M,48,25.4,136.4,5.61,0,0,1,0,0,ninguno,0,0,0
+Izabal,Morales,M,47,24.8,75.7,5.2,1,0,1,0,0,primer_grado,0,0,0
+Sacatepéquez,Ciudad Vieja,H,22,26.6,90.5,5.12,1,1,1,0,0,parientes_segundo,0,0,0
+Guatemala,Chuarrancho,H,20,26.2,84.3,5.22,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Amatitlán,H,18,27.3,93.0,5.32,1,0,1,0,0,parientes_segundo,0,0,0
+Alta Verapaz,Panzós,M,28,26.8,111.5,5.58,0,0,0,0,0,parientes_segundo,0,0,0
+Totonicapán,Momostenango,M,36,18.0,120.3,6.07,1,0,0,0,0,parientes_segundo,0,0,1
+Quiché,Playa Grande Ixcán,H,45,26.6,90.7,5.54,1,0,0,0,0,ninguno,0,0,0
+Quetzaltenango,Almolonga,M,33,30.0,101.0,5.18,1,1,1,0,0,primer_grado,0,1,1
+Quiché,Santo Tomás Chichicastenango,H,47,19.9,108.5,5.17,1,1,1,0,0,parientes_segundo,0,0,1
+Izabal,Morales,M,77,23.5,97.6,4.5,1,0,1,0,1,ninguno,0,0,0
+Huehuetenango,San Ildefonso Ixtahuacán,H,43,22.7,81.9,4.89,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Huehuetenango,H,65,25.4,89.1,4.76,1,0,0,1,0,parientes_segundo,0,0,0
+Quetzaltenango,Cantel,H,52,23.4,95.0,5.4,1,1,0,0,0,parientes_segundo,0,0,0
+Escuintla,Masagua,H,77,20.5,98.8,5.2,0,1,1,0,1,ninguno,0,0,0
+Santa Rosa,Santa Cruz Naranjo,H,69,22.5,223.2,7.48,1,0,0,0,0,primer_grado,1,0,0
+San Marcos,Concepción Tutuapa,M,27,26.2,102.4,5.67,1,0,0,1,0,ninguno,0,0,1
+Guatemala,Palencia,H,65,19.2,119.3,5.83,1,1,1,0,0,ninguno,0,0,1
+Jutiapa,Jalpatagua,H,21,23.6,100.7,5.31,1,0,0,0,0,parientes_segundo,0,0,1
+Chimaltenango,Tecpán Guatemala,H,72,19.9,102.0,5.97,1,1,1,0,0,primer_grado,0,0,1
+Totonicapán,San Francisco El Alto,H,54,18.1,84.9,5.33,1,1,1,0,0,ninguno,0,0,0
+Sololá,San Juan La Laguna,M,18,18.8,92.0,5.05,0,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,Chicacao,H,38,25.7,94.1,5.1,1,1,0,0,0,ninguno,0,0,0
+Guatemala,Mixco,M,36,29.4,96.8,5.56,1,1,1,0,0,ninguno,0,0,0
+Chiquimula,Quezaltepeque,H,57,25.4,108.1,5.56,0,0,0,1,0,ninguno,0,0,0
+Escuintla,San José,H,49,25.5,175.2,6.3,1,0,1,0,1,ninguno,1,0,1
+Baja Verapaz,Purulhá,H,35,18.0,89.8,5.47,1,0,1,0,0,ninguno,0,0,0
+Chimaltenango,San Andrés Itzapa,H,44,20.9,99.7,5.77,1,1,0,0,0,parientes_segundo,0,0,1
+Alta Verapaz,Santa María Cahabón,M,67,26.3,72.3,5.25,1,1,1,0,1,parientes_segundo,0,0,0
+Zacapa,La Unión,M,72,29.4,100.5,5.89,1,1,0,1,0,parientes_segundo,0,0,1
+Alta Verapaz,Senahú,H,48,25.8,123.9,6.49,0,0,1,0,0,ninguno,0,0,0
+Chimaltenango,San Martín Jilotepeque,M,54,26.1,90.2,5.77,1,1,0,0,1,ninguno,0,0,1
+San Marcos,Malacatán,H,32,32.1,135.0,6.09,0,0,0,1,0,ninguno,0,1,1
+Jutiapa,Jerez,M,39,29.6,178.5,6.68,0,0,1,0,0,primer_grado,1,0,0
+Retalhuleu,Santa Cruz Muluá,M,19,26.9,93.9,4.59,1,0,1,0,0,ninguno,0,0,0
+Petén,Sayaxché,M,57,26.1,109.7,5.52,1,1,1,0,0,parientes_segundo,0,0,1
+Santa Rosa,Nueva Santa Rosa,M,43,18.0,82.4,5.2,1,1,0,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Cajolá,M,24,20.3,113.4,5.6,1,1,0,0,0,primer_grado,0,0,1
+Izabal,El Estor,H,18,19.9,110.4,4.87,0,1,1,0,1,ninguno,0,0,0
+Quiché,Playa Grande Ixcán,M,27,24.5,97.7,5.2,1,0,1,0,1,ninguno,0,0,0
+Huehuetenango,Cuilco,H,33,23.0,131.8,6.14,0,0,0,0,0,parientes_segundo,0,0,1
+Guatemala,Mixco,M,39,25.6,102.9,5.03,1,0,1,0,0,ninguno,0,0,1
+Huehuetenango,Malacatancito,M,55,22.7,96.7,5.34,1,1,0,0,0,parientes_segundo,0,0,0
+Chiquimula,Quezaltepeque,H,21,25.0,78.9,5.11,1,0,0,0,0,ninguno,0,0,0
+Sacatepéquez,Sumpango,M,37,31.7,155.6,6.73,1,0,1,0,0,primer_grado,1,1,0
+Guatemala,Guatemala,M,42,22.3,108.5,6.09,1,1,1,0,0,parientes_segundo,0,0,1
+Chiquimula,Chiquimula,H,26,24.0,150.8,6.12,1,0,1,0,0,ninguno,1,0,1
+Guatemala,Fraijanes,M,39,21.1,92.9,5.28,1,1,1,0,0,parientes_segundo,0,0,0
+San Marcos,San Miguel Ixtahuacán,M,35,33.3,89.7,5.23,1,0,0,0,1,parientes_segundo,0,1,0
+Guatemala,Mixco,M,18,27.7,106.1,5.68,0,0,0,0,0,ninguno,0,0,0
+Quetzaltenango,San Mateo,H,58,22.1,91.9,5.38,1,0,0,0,0,ninguno,0,0,0
+San Marcos,Sipacapa,H,41,22.7,91.2,5.68,1,0,1,0,0,ninguno,0,0,0
+Alta Verapaz,Senahú,M,44,26.4,95.9,4.5,0,1,1,0,0,parientes_segundo,0,0,0
+Retalhuleu,Retalhuleu,H,53,25.0,111.4,5.69,0,0,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,43,21.4,86.5,5.27,0,0,1,0,0,parientes_segundo,0,0,0
+Escuintla,Santa Lucía Cotzumalguapa,H,37,22.1,100.9,5.27,0,1,1,1,0,ninguno,0,0,0
+Quiché,Canillá,H,47,28.5,83.1,4.5,1,1,1,1,0,parientes_segundo,0,0,0
+Sololá,Santa Catarina Ixtahuacán,M,36,20.8,96.6,5.26,1,0,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,M,47,23.8,89.0,4.89,1,0,0,0,0,parientes_segundo,0,0,0
+Jutiapa,Asunción Mita,H,46,22.1,148.6,6.8,1,0,1,1,0,ninguno,1,0,0
+Guatemala,Guatemala,M,34,27.8,87.2,5.24,0,0,0,0,0,ninguno,0,0,0
+Jalapa,Jalapa,H,29,34.3,101.7,5.09,1,0,1,1,1,ninguno,0,1,1
+Petén,San Benito,H,23,24.4,146.2,5.45,0,1,1,0,0,parientes_segundo,0,0,0
+Petén,Las Cruces,H,44,20.3,117.9,5.87,0,1,1,1,0,ninguno,0,0,1
+Petén,San Luis,H,51,21.4,114.8,5.85,1,0,0,0,0,parientes_segundo,0,0,1
+Chimaltenango,San Pedro Yepocapa,H,35,29.4,100.2,5.27,1,0,1,0,0,ninguno,0,0,1
+Quiché,Chicamán,H,41,20.5,108.3,5.7,0,0,1,0,0,ninguno,0,0,1
+Quetzaltenango,Salcajá,H,33,22.4,141.0,5.96,0,0,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,San Juan Ostuncalco,H,40,25.3,215.3,7.79,0,0,0,0,0,ninguno,1,0,0
+Alta Verapaz,Senahú,M,40,21.4,86.6,5.45,0,0,0,0,0,ninguno,0,0,0
+Huehuetenango,Cuilco,H,44,27.6,122.3,5.17,1,0,1,1,0,ninguno,0,0,1
+Guatemala,Villa Nueva,M,19,34.8,111.3,5.05,1,1,0,0,0,parientes_segundo,0,1,1
+Baja Verapaz,Purulhá,M,60,22.3,103.2,6.11,1,0,1,0,0,primer_grado,0,0,1
+Escuintla,Santa Lucía Cotzumalguapa,M,63,21.3,92.9,5.54,1,1,1,0,0,ninguno,0,0,0
+Huehuetenango,Chiantla,H,47,21.5,103.3,4.96,1,1,0,0,0,parientes_segundo,0,0,1
+Quiché,Santo Tomás Chichicastenango,M,36,29.7,87.0,4.56,1,0,0,0,0,parientes_segundo,0,0,0
+Guatemala,Amatitlán,H,39,23.4,107.5,5.55,0,0,1,0,0,parientes_segundo,0,0,0
+San Marcos,Nuevo Progreso,H,41,32.6,117.6,5.26,1,0,0,0,0,ninguno,0,1,1
+Jalapa,Jalapa,H,35,23.2,146.0,6.06,0,0,1,0,0,primer_grado,0,0,1
+Retalhuleu,Retalhuleu,H,36,23.6,80.3,4.97,1,1,0,1,0,ninguno,0,0,0
+Huehuetenango,San Antonio Huista,H,21,28.6,116.9,5.61,1,1,0,1,0,parientes_segundo,0,0,1
+Huehuetenango,Santa Bárbara,M,36,23.5,101.6,5.76,1,1,0,0,0,ninguno,0,0,1
+Petén,San Benito,M,38,23.3,107.4,6.12,0,1,1,0,0,parientes_segundo,0,0,1
+Suchitepéquez,Mazatenango,M,27,19.2,154.0,6.15,0,0,1,0,0,primer_grado,0,0,1
+Huehuetenango,San Pedro Soloma,M,43,28.5,88.1,4.73,1,0,1,0,0,primer_grado,0,0,0
+Izabal,Los Amates,M,44,21.0,111.9,5.69,1,0,1,0,0,ninguno,0,0,1
+Petén,Flores,H,58,26.0,105.9,6.02,1,1,1,0,0,parientes_segundo,0,0,1
+Quiché,Santa María Nebaj,M,29,21.1,108.6,5.35,1,1,0,0,0,ninguno,0,0,1
+Alta Verapaz,Santa María Cahabón,M,31,19.7,105.5,5.74,1,1,1,1,0,parientes_segundo,0,0,1
+Huehuetenango,Todos Santos Cuchumatán,H,46,22.0,81.5,4.71,1,0,0,0,0,ninguno,0,0,0
+Huehuetenango,San Mateo Ixtatán,H,79,22.5,124.1,5.78,0,1,1,0,0,parientes_segundo,0,0,1
+Suchitepéquez,Chicacao,M,38,24.9,133.5,5.54,0,1,0,0,0,ninguno,0,0,0
+Huehuetenango,San Rafael La Independencia,M,18,28.3,87.5,5.12,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Nentón,M,53,24.0,134.0,5.91,0,0,0,0,0,ninguno,0,0,1
+Totonicapán,Momostenango,M,23,26.4,93.7,5.44,1,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Huehuetenango,H,27,22.0,110.0,6.14,0,1,1,0,0,ninguno,0,0,1
+El Progreso,Sanarate,H,41,24.9,84.3,4.92,1,0,0,0,0,parientes_segundo,0,0,0
+Escuintla,Santa Lucía Cotzumalguapa,H,63,21.5,94.0,4.53,1,0,0,0,0,parientes_segundo,0,0,0
+Baja Verapaz,Salamá,H,34,18.5,144.7,6.07,0,1,1,1,0,parientes_segundo,0,0,1
+Alta Verapaz,Chahal,M,36,26.8,102.1,5.48,1,0,1,0,0,parientes_segundo,0,0,1
+Guatemala,Villa Nueva,H,20,30.2,101.2,5.43,0,0,0,0,0,ninguno,0,1,0
+Retalhuleu,San Andrés Villa Seca,M,30,27.5,107.9,5.43,0,1,0,0,0,ninguno,0,0,0
+Quiché,Santa Cruz del Quiché,H,44,28.0,81.3,5.52,1,1,1,0,1,ninguno,0,0,0
+Alta Verapaz,Raxruhá,M,39,24.8,97.9,5.35,1,1,0,0,0,ninguno,0,0,0
+Jutiapa,Asunción Mita,H,58,34.7,106.7,5.42,1,1,1,1,0,parientes_segundo,0,1,1
+Chiquimula,Chiquimula,M,29,21.9,99.0,5.05,1,1,1,0,0,parientes_segundo,0,0,0
+Suchitepéquez,San Antonio Suchitepéquez,H,34,24.2,94.2,4.63,1,0,0,0,0,parientes_segundo,0,0,0
+Chiquimula,Olopa,M,69,20.9,92.2,5.32,0,1,1,0,0,parientes_segundo,0,0,0
+Petén,San Luis,H,46,35.1,88.3,5.22,1,0,1,0,0,ninguno,0,1,0
+Guatemala,Mixco,M,33,27.2,122.5,5.37,1,0,1,0,0,parientes_segundo,0,0,1
+Quetzaltenango,Coatepeque,M,22,25.5,103.3,5.38,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,H,61,18.5,108.8,5.45,0,1,1,0,0,primer_grado,0,0,0
+Retalhuleu,Nuevo San Carlos,H,44,27.2,109.9,5.3,0,0,0,1,1,ninguno,0,0,0
+Guatemala,Amatitlán,H,41,29.6,83.2,4.76,1,0,0,0,1,ninguno,0,0,0
+Sololá,San Pedro La Laguna,H,39,28.9,97.4,5.44,1,0,0,0,0,ninguno,0,0,0
+Huehuetenango,Santa Bárbara,H,83,23.4,140.4,5.99,0,1,0,0,0,ninguno,0,0,1
+Retalhuleu,El Asintal,H,45,22.9,95.3,5.05,1,1,1,0,0,ninguno,0,0,0
+San Marcos,San Pedro Sacatepéquez,H,18,20.8,120.7,5.41,0,1,1,0,0,ninguno,0,0,0
+Zacapa,Zacapa,H,34,22.5,152.5,6.24,0,0,0,0,0,parientes_segundo,0,0,1
+Escuintla,Sipacate,M,18,23.6,71.1,5.14,0,1,1,0,0,primer_grado,0,0,0
+Guatemala,Guatemala,H,28,26.0,106.3,5.52,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,M,44,22.4,88.1,5.04,0,1,0,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,49,23.1,103.6,5.51,0,1,0,0,0,parientes_segundo,0,0,0
+Jutiapa,Jutiapa,H,42,26.6,96.3,5.75,1,0,0,0,0,ninguno,0,0,1
+Zacapa,San Jorge,H,45,18.3,141.7,6.26,0,1,1,0,0,parientes_segundo,0,0,1
+Zacapa,La Unión,M,42,23.9,89.2,5.24,1,0,1,0,0,ninguno,0,0,0
+Izabal,Livingston,H,53,22.5,136.9,6.23,0,0,1,0,0,ninguno,0,0,1
+Quetzaltenango,Cantel,M,45,25.1,101.7,5.31,1,0,0,1,0,ninguno,0,0,1
+San Marcos,Tacaná,H,42,29.2,90.0,5.22,1,1,1,0,0,ninguno,0,0,0
+Suchitepéquez,Patulul,M,42,19.1,82.6,4.86,1,0,1,1,0,parientes_segundo,0,0,0
+Escuintla,Nueva Concepción,H,40,23.4,99.4,4.79,1,0,1,0,0,parientes_segundo,0,0,0
+Izabal,Los Amates,M,36,23.8,90.8,5.29,1,1,1,0,0,ninguno,0,0,0
+San Marcos,Río Blanco,M,42,29.3,126.9,5.95,0,1,0,0,0,primer_grado,0,0,1
+Guatemala,Guatemala,H,28,23.0,130.6,5.79,1,0,1,1,0,ninguno,1,0,1
+Huehuetenango,Chiantla,H,44,28.1,156.4,6.72,0,1,1,0,0,ninguno,1,0,0
+Zacapa,Estanzuela,H,47,24.5,86.4,4.84,1,1,1,0,0,primer_grado,0,0,0
+Zacapa,Cabañas,H,25,28.4,87.3,4.5,1,1,1,0,1,primer_grado,0,0,0
+Sololá,San Pedro La Laguna,M,36,30.0,108.0,5.24,0,1,1,0,0,ninguno,0,1,0
+San Marcos,Ayutla,M,54,21.3,100.4,4.81,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,62,25.5,83.6,5.16,0,0,0,0,0,ninguno,0,0,0
+Guatemala,Mixco,M,29,18.4,119.1,5.42,0,1,0,0,0,ninguno,0,0,0
+Jalapa,Jalapa,H,53,20.8,84.0,5.4,1,0,0,0,0,parientes_segundo,0,0,0
+Jalapa,San Luis Jilotepeque,H,49,22.1,105.6,5.78,0,1,0,0,0,ninguno,0,0,1
+Huehuetenango,Santa Cruz Barillas,M,44,25.7,84.9,4.74,1,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Cabricán,M,46,23.6,104.0,5.13,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,M,24,30.1,93.3,5.41,1,0,1,0,0,ninguno,0,1,0
+Quiché,Santo Tomás Chichicastenango,H,36,30.5,88.4,5.47,0,0,0,0,0,ninguno,0,1,0
+Guatemala,Mixco,M,32,25.3,104.6,4.72,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Mixco,H,42,22.2,91.4,5.28,1,1,1,0,0,ninguno,0,0,0
+Chimaltenango,San Juan Comalapa,M,29,25.2,126.2,5.04,0,1,1,0,0,primer_grado,0,0,0
+Escuintla,Escuintla,M,35,21.4,95.0,5.06,1,1,1,0,0,primer_grado,0,0,0
+San Marcos,San Pedro Sacatepéquez,M,18,30.0,155.6,6.72,0,0,0,1,0,parientes_segundo,1,1,0
+Huehuetenango,Cuilco,H,60,22.8,96.6,6.33,1,1,0,0,1,ninguno,0,0,1
+Escuintla,Tiquisate,H,40,20.9,108.9,5.42,1,0,1,0,0,primer_grado,0,0,1
+Retalhuleu,Nuevo San Carlos,M,48,22.0,108.1,5.05,1,1,0,0,0,primer_grado,0,0,1
+Jalapa,Jalapa,M,66,33.5,130.7,5.71,1,1,1,1,0,primer_grado,1,1,1
+Alta Verapaz,Cobán,M,26,20.9,106.5,5.48,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Mixco,M,57,26.2,84.9,4.83,0,1,1,0,1,ninguno,0,0,0
+El Progreso,San Agustín Acasaguastlán,M,34,31.3,203.4,6.88,0,0,0,0,0,parientes_segundo,1,1,0
+Quetzaltenango,Flores Costa Cuca,H,37,27.8,103.9,5.26,1,1,0,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,31,19.3,88.7,5.28,1,0,1,0,0,ninguno,0,0,0
+Alta Verapaz,Santa Catalina La Tinta,H,57,23.9,85.1,5.01,1,0,0,0,0,ninguno,0,0,0
+Alta Verapaz,San Pedro Carchá,H,18,23.6,102.6,5.08,1,1,1,0,0,ninguno,0,0,1
+Jutiapa,Jutiapa,H,43,23.1,108.8,5.26,1,0,1,0,0,ninguno,0,0,1
+Alta Verapaz,Cobán,M,26,21.7,106.6,5.31,1,1,1,0,0,parientes_segundo,0,0,1
+San Marcos,San Pedro Sacatepéquez,M,41,23.0,217.2,7.1,0,1,0,0,0,parientes_segundo,1,0,0
+Chiquimula,Chiquimula,M,39,26.5,146.0,5.92,0,0,0,0,0,ninguno,0,0,1
+Petén,La Libertad,H,19,21.0,103.7,5.63,0,1,0,0,0,ninguno,0,0,0
+Huehuetenango,Concepción Huista,M,45,23.5,95.1,5.17,1,0,1,0,0,primer_grado,0,0,0
+Huehuetenango,Colotenango,M,67,25.0,102.3,4.77,1,0,1,0,0,ninguno,0,0,1
+Alta Verapaz,Santa María Cahabón,M,45,31.8,102.5,5.74,1,0,0,0,0,ninguno,0,1,1
+San Marcos,Catarina,H,35,26.9,96.5,5.42,1,1,1,0,0,ninguno,0,0,0
+Santa Rosa,Taxisco,M,31,22.6,118.7,5.19,1,1,1,0,0,ninguno,0,0,1
+Alta Verapaz,Cobán,M,34,23.9,113.1,5.45,0,0,0,0,0,parientes_segundo,0,0,0
+El Progreso,San Antonio La Paz,H,41,20.3,96.9,5.01,1,1,1,0,0,ninguno,0,0,0
+Sololá,San Lucas Tolimán,M,52,35.1,96.0,5.5,1,1,1,0,0,primer_grado,0,1,0
+Jalapa,Jalapa,H,59,19.4,147.2,6.06,1,1,0,0,0,ninguno,1,0,1
+Chiquimula,Chiquimula,H,73,23.1,108.3,5.46,0,1,0,0,0,primer_grado,0,0,0
+Escuintla,Nueva Concepción,H,63,27.9,87.1,5.04,1,0,0,0,0,parientes_segundo,0,0,0
+Quetzaltenango,La Esperanza,H,44,22.9,105.5,4.92,0,0,0,0,0,ninguno,0,0,0
+Quiché,San Miguel Uspantán,H,43,26.0,88.1,5.62,1,0,1,0,0,ninguno,0,0,0
+Petén,Dolores,M,36,32.3,88.0,5.36,1,0,0,1,0,ninguno,0,1,0
+Suchitepéquez,Santo Domingo Suchitepéquez,H,27,32.3,94.9,4.99,0,1,1,0,0,primer_grado,0,1,0
+Huehuetenango,San Rafael Petzal,H,42,18.0,79.0,5.03,1,1,0,0,0,parientes_segundo,0,0,0
+Guatemala,Guatemala,M,43,26.8,158.6,6.74,0,1,1,0,0,ninguno,1,0,0
+Huehuetenango,San Juan Atitán,H,36,22.8,108.9,5.52,1,0,0,0,0,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,M,32,34.9,96.4,5.82,1,1,1,1,0,primer_grado,0,1,1
+Escuintla,Sipacate,H,18,26.3,132.1,6.94,1,0,0,0,0,parientes_segundo,1,0,0
+Alta Verapaz,San Miguel Tucurú,M,28,26.0,104.4,5.38,0,1,1,0,0,ninguno,0,0,0
+Guatemala,San José Pinula,M,26,28.6,116.1,5.43,0,0,1,0,0,ninguno,0,0,0
+Quiché,Playa Grande Ixcán,M,18,30.1,135.4,5.63,1,0,1,1,0,ninguno,1,1,0
+Alta Verapaz,Cobán,H,54,23.9,94.6,4.5,1,0,1,0,0,parientes_segundo,0,0,0
+Huehuetenango,Chiantla,M,51,27.4,102.6,5.82,1,1,0,0,0,ninguno,0,0,1
+Quetzaltenango,Coatepeque,M,50,27.3,107.6,5.35,1,0,1,1,0,parientes_segundo,0,0,1
+Petén,Las Cruces,M,55,22.9,108.2,5.79,1,1,1,0,0,parientes_segundo,0,0,1
+Sacatepéquez,Antigua Guatemala,M,47,26.5,109.2,5.88,1,1,1,0,1,parientes_segundo,0,0,1
+San Marcos,Concepción Tutuapa,H,27,29.7,124.1,5.4,0,1,1,0,0,ninguno,0,0,0
+Quiché,Playa Grande Ixcán,H,54,20.4,87.4,4.79,1,1,0,0,0,parientes_segundo,0,0,0
+Chimaltenango,Acatenango,H,18,25.3,80.7,5.6,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,San Ildefonso Ixtahuacán,H,29,23.8,135.5,5.96,0,1,1,0,0,parientes_segundo,0,0,1
+Petén,Flores,M,58,18.0,104.3,5.19,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Chuarrancho,M,27,22.2,127.1,5.46,0,0,1,0,0,parientes_segundo,0,0,0
+Alta Verapaz,San Juan Chamelco,H,38,25.8,112.7,5.52,1,0,0,0,0,primer_grado,0,0,1
+Escuintla,Sipacate,H,34,19.2,108.8,6.03,1,0,1,0,0,parientes_segundo,0,0,1
+Huehuetenango,Huehuetenango,H,35,26.9,110.6,5.77,1,0,1,0,0,ninguno,0,0,1
+Guatemala,Villa Nueva,H,26,22.7,99.8,5.4,1,1,0,0,0,parientes_segundo,0,0,0
+El Progreso,San Agustín Acasaguastlán,M,32,29.3,88.1,5.68,0,0,1,0,0,ninguno,0,0,0
+San Marcos,Malacatán,H,63,32.4,107.4,5.96,1,1,0,1,1,ninguno,0,1,1
+Suchitepéquez,Cuyotenango,M,28,21.7,118.6,5.79,1,1,1,1,0,parientes_segundo,0,0,1
+Escuintla,Masagua,H,34,23.1,75.0,5.86,1,1,0,0,0,parientes_segundo,0,0,1
+Suchitepéquez,Mazatenango,H,43,25.4,98.7,5.23,1,0,1,0,0,ninguno,0,0,0
+Alta Verapaz,Cobán,M,53,28.7,100.6,5.73,1,1,1,0,0,primer_grado,0,0,1
+Suchitepéquez,Cuyotenango,H,64,21.9,144.6,6.01,0,0,0,0,0,ninguno,0,0,1
+Suchitepéquez,Santo Domingo Suchitepéquez,H,46,20.7,214.0,7.71,1,1,0,1,0,primer_grado,1,0,0
+Alta Verapaz,Cobán,M,22,20.7,107.5,5.39,1,1,1,0,0,parientes_segundo,0,0,1
+Retalhuleu,Retalhuleu,M,79,23.7,109.3,5.67,1,1,0,0,1,primer_grado,0,0,1
+Totonicapán,San Francisco El Alto,M,44,25.8,104.1,6.25,1,1,1,0,0,parientes_segundo,0,0,1
+Sololá,San Pedro La Laguna,H,22,29.3,143.7,6.46,1,1,0,0,0,primer_grado,1,0,0
+Totonicapán,San Francisco El Alto,M,58,25.9,127.8,6.01,0,0,0,0,0,parientes_segundo,0,0,1
+Jalapa,Jalapa,M,49,19.3,118.6,5.4,0,1,1,0,0,ninguno,0,0,0
+Alta Verapaz,Tactic,M,51,28.4,157.0,6.43,1,1,1,1,1,ninguno,1,0,0
+San Marcos,San Pedro Sacatepéquez,H,65,29.7,89.1,4.79,1,0,1,0,0,parientes_segundo,0,0,0
+Petén,Poptún,H,44,27.4,84.7,5.38,1,1,0,0,0,ninguno,0,0,0
+Petén,Poptún,H,33,24.1,98.8,5.62,0,1,1,0,0,primer_grado,0,0,0
+Guatemala,Villa Nueva,H,59,27.5,106.5,5.39,1,1,1,0,0,ninguno,0,0,1
+Jutiapa,Atescatempa,M,26,25.7,100.3,5.93,1,1,0,0,0,primer_grado,0,0,1
+Chiquimula,Chiquimula,H,42,29.9,124.4,6.31,0,1,0,0,0,ninguno,0,0,1
+Quiché,Santa María Nebaj,H,62,22.6,87.1,5.16,1,0,1,1,0,parientes_segundo,0,0,0
+Alta Verapaz,Senahú,H,59,22.3,136.1,6.19,0,1,0,1,0,primer_grado,0,0,1
+Quiché,San Pedro Jocopilas,M,35,25.6,104.3,5.21,1,0,1,0,0,ninguno,0,0,1
+San Marcos,San Pedro Sacatepéquez,H,40,25.4,109.8,5.42,1,1,0,0,0,parientes_segundo,0,0,1
+Huehuetenango,San Antonio Huista,H,55,25.7,78.0,4.57,1,0,1,0,0,ninguno,0,0,0
+Huehuetenango,Santa Eulalia,H,46,31.8,100.7,5.18,1,0,1,0,0,parientes_segundo,0,1,1
+Guatemala,Guatemala,M,31,18.7,98.2,5.27,1,1,1,0,0,parientes_segundo,0,0,0
+Totonicapán,San Francisco El Alto,H,52,23.4,92.9,4.63,1,1,1,1,0,ninguno,0,0,0
+Quiché,Santa Cruz del Quiché,M,60,21.4,113.3,5.78,0,1,1,0,0,ninguno,0,0,1
+Guatemala,San Juan Sacatepéquez,H,21,33.2,128.1,6.2,1,0,1,0,0,ninguno,1,1,1
+El Progreso,Morazán,H,61,24.9,156.1,6.35,1,0,0,0,1,ninguno,1,0,1
+Escuintla,Santa Lucía Cotzumalguapa,H,54,23.1,110.3,4.58,1,1,0,0,0,parientes_segundo,0,0,1
+Huehuetenango,La Libertad,H,18,20.5,85.7,4.99,1,0,0,0,0,ninguno,0,0,0
+Suchitepéquez,San Bernardino,H,23,22.0,257.9,7.7,0,1,0,0,0,primer_grado,1,0,0
+Quiché,Santa Cruz del Quiché,M,29,26.1,103.2,5.19,1,1,0,0,0,primer_grado,0,0,1
+Escuintla,San Vicente Pacaya,M,45,26.6,120.3,6.21,0,0,1,0,0,primer_grado,0,0,1
+San Marcos,Tacaná,H,38,18.9,164.7,5.65,1,1,1,0,0,parientes_segundo,1,0,0
+Guatemala,San Miguel Petapa,H,42,25.3,74.4,4.59,1,0,0,1,0,ninguno,0,0,0
+San Marcos,San Pedro Sacatepéquez,H,47,31.9,228.8,7.95,0,0,0,0,0,parientes_segundo,1,1,0
+Guatemala,Chinautla,H,25,24.4,89.7,4.91,1,1,0,0,0,parientes_segundo,0,0,0
+Petén,San Andrés,H,32,20.0,89.9,4.89,1,0,0,0,0,primer_grado,0,0,0
+Suchitepéquez,Cuyotenango,H,74,21.3,106.1,6.16,1,1,1,0,0,ninguno,0,0,1
+Guatemala,Guatemala,H,61,27.7,110.8,5.67,0,1,0,0,1,ninguno,0,0,0
+Quiché,Chicamán,H,58,32.0,87.2,5.44,1,1,0,0,1,primer_grado,0,1,0
+Zacapa,Gualán,M,44,24.0,99.5,5.5,1,0,0,0,0,parientes_segundo,0,0,0
+Chiquimula,Chiquimula,M,22,20.0,95.1,5.31,1,1,0,0,0,ninguno,0,0,0
+Baja Verapaz,Purulhá,M,63,26.1,82.1,5.46,1,1,1,0,0,parientes_segundo,0,0,0
+Quetzaltenango,Quetzaltenango,M,52,28.3,118.6,6.34,0,0,0,0,0,ninguno,0,0,1
+Guatemala,Mixco,H,44,18.8,99.8,4.75,1,0,1,0,0,ninguno,0,0,0
+Alta Verapaz,Santa María Cahabón,H,37,24.3,72.6,4.83,1,0,0,0,0,ninguno,0,0,0
+Huehuetenango,San Ildefonso Ixtahuacán,H,18,25.7,116.0,5.61,1,0,1,0,0,ninguno,0,0,1
+Retalhuleu,Champerico,H,60,22.6,93.6,5.07,1,1,1,0,0,ninguno,0,0,0
+Guatemala,Guatemala,H,39,28.6,94.5,5.58,0,0,1,0,1,ninguno,0,0,0
+Guatemala,Mixco,H,46,23.0,67.1,4.84,1,0,1,0,0,ninguno,0,0,0
+San Marcos,San Pablo,H,38,22.1,142.9,6.79,0,0,1,0,0,ninguno,1,0,0
+Izabal,El Estor,H,43,22.5,87.8,5.51,1,0,0,0,0,ninguno,0,0,0

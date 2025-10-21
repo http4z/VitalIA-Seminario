@@ -1,0 +1,16 @@
+{
+  "target": "diabetes",
+  "algo": "xgb",
+  "created_at": "2025-10-21T10:46:22",
+  "decision_thresholds": {
+    "binary_optimal": {
+      "youden": 0.0378473661839962,
+      "f1": 0.33239999413490295
+    },
+    "bands": {
+      "p33": 0.0002698347088880837,
+      "p66": 0.00036797282518818974
+    }
+  },
+  "notes": "Umbrales; 'bands' definen BAJO/MEDIO/ALTO."
+}

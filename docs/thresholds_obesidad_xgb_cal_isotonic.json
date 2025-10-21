@@ -1,0 +1,16 @@
+{
+  "target": "obesidad",
+  "algo": "xgb_cal_isotonic",
+  "created_at": "2025-10-21T10:46:51",
+  "decision_thresholds": {
+    "binary_optimal": {
+      "youden": 0.4023667097091675,
+      "f1": 0.3704
+    },
+    "bands": {
+      "p33": 0.0,
+      "p66": 0.001
+    }
+  },
+  "notes": "Umbrales en OOF calibrado; 'bands' definen BAJO/MEDIO/ALTO."
+}

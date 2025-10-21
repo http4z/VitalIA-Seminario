@@ -1,0 +1,16 @@
+# ---- EXCLUIR SOLO ENTORNOS Y MODELOS ----
+env/
+ENV/
+venv/
+.venv/
+venv_vitalia/
+modelos/
+# (opcional) cachés típicos de Python
+__pycache__/
+*.py[cod]
+*.class
+.ipynb_checkpoints
+.pytest_cache/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "predictions_since_train": 0,
+  "runs_total": 28,
+  "last_train_local": "2025-10-21T10:46:55",
+  "last_start_local": null,
+  "autotrain_in_progress": false,
+  "autotrain_pid": null,
+  "last_spawn_try_local": "2025-10-21T10:45:55"
+}
